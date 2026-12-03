@@ -5,10 +5,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: virt-v2v 2.13.10\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
-"component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-04-29 12:01+0100\n"
-"PO-Revision-Date: 2026-11-23 19:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:49+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/virt-v2v-master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. common/mltools/tools_utils.ml:239
 #: input/input_ova.ml:340 input/input_ova.ml:145
@@ -58,7 +58,7 @@ msgid ""
 "If you don’t know what the %s mount point should be then you can also find "
 "this out through the oVirt user interface."
 msgstr ""
-"%s neeksistē vai nav direktorija.\n"
+"%s neeksistē vai nav mape.\n"
 "\n"
 "Visticamākais iemesls: vai nu %s (%s) nav pievienots nevienam datu centram, "
 "vai ceļš %s vispār nav %s.\n"
@@ -74,7 +74,7 @@ msgstr "%s ignorēts viesim, kas nav Windows"
 
 #: common/mlcustomize/customize_run.ml:191
 msgid "%s is not a regular file in the guest"
-msgstr "%s viesī nav parasts fails"
+msgstr "%s viesī nav parasta datne"
 
 #. open/open.ml:39
 #. inspector/inspector.ml:159
@@ -103,7 +103,7 @@ msgstr ""
 
 #: common/mlcustomize/inject_virtio_win.ml:98
 msgid "%s: cannot open virtio-win ISO file: %s"
-msgstr "%s: nevar atvērt virtio-win ISO failu: %s"
+msgstr "%s: nevar atvērt virtio-win ISO datni: %s"
 
 #: common/mlcustomize/customize_run.ml:66
 msgid "%s: command exited with an error"
@@ -218,7 +218,7 @@ msgid ""
 "Formats which we currently understand for '-i ova' are: tar (uncompressed, "
 "compress with gzip or xz), zip"
 msgstr ""
-"%s: neatbalstīts faila formāts\n"
+"%s: neatbalstīts datnes formāts\n"
 "\n"
 "Formāti, ko pašlaik saprotam opcijai „-i ova”: tar (nesaspiests, saspiests "
 "ar gzip vai xz), zip"
@@ -276,7 +276,7 @@ msgstr "parametram --parallel jābūt >= 1"
 
 #: input/input_disk.ml:43
 msgid "-i disk: expecting a disk image (filename) on the command line"
-msgstr "-i disk: komandrindā gaidīts diska attēls (faila nosaukums)"
+msgstr "-i disk: komandrindā gaidīts diska attēls (datnes nosaukums)"
 
 #: input/input_xen_ssh.ml:65
 msgid "-i libvirt: expecting -ic parameter for Xen over SSH connection"
@@ -294,7 +294,7 @@ msgstr ""
 
 #: input/input_vcenter_https.ml:78
 msgid "-i libvirt: expecting -ip passwordfile parameter for vCenter connection"
-msgstr "-i libvirt: vCenter savienojumam gaidīts parametrs -ip paroles_fails"
+msgstr "-i libvirt: vCenter savienojumam gaidīts parametrs -ip paroles_datne"
 
 #. input/input_vcenter_https.ml:70
 #. input/input_nfc.ml:89
@@ -305,7 +305,7 @@ msgstr "-i libvirt: komandrindā gaidīts libvirt viesa nosaukums"
 
 #: input/input_libvirt.ml:59
 msgid "-i libvirtxml: expecting a libvirt XML filename on the command line"
-msgstr "-i libvirtxml: komandrindā gaidīts libvirt XML faila nosaukums"
+msgstr "-i libvirtxml: komandrindā gaidīts libvirt XML datnes nosaukums"
 
 #: input/input_libvirt.ml:78
 msgid "-i libvirtxml: ‘-io %s’ is not a valid input option"
@@ -313,7 +313,7 @@ msgstr "-i libvirtxml: „-io %s” nav derīga ievades opcija"
 
 #: input/input_ova.ml:437
 msgid "-i ova: OVF references file ‘%s’ which was not found in the OVA archive"
-msgstr "-i ova: OVF atsaucas uz failu „%s”, kas OVA arhīvā netika atrasts"
+msgstr "-i ova: OVF atsaucas uz datni „%s”, kas OVA arhīvā netika atrasta"
 
 #: input/input_ova.ml:248
 msgid "-i ova: chunk number ‘%s’ of disk ‘%s’ is too large"
@@ -344,12 +344,12 @@ msgstr ""
 
 #: input/input_ova.ml:60
 msgid "-i ova: expecting an OVA file name on the command line"
-msgstr "-i ova: komandrindā gaidīts OVA faila nosaukums"
+msgstr "-i ova: komandrindā gaidīts OVA datnes nosaukums"
 
 #: input/OVA.ml:361
 msgid ""
 "-i ova: invalid OVA file: path ‘%s’ references a file outside the archive"
-msgstr "-i ova: nederīgs OVA fails: ceļš „%s” atsaucas uz failu ārpus arhīva"
+msgstr "-i ova: nederīga OVA datne: ceļš „%s” atsaucas uz datni ārpus arhīva"
 
 #: input/input_vmx.ml:57
 msgid "-i vmx: cannot use -it nfc|vddk in this input mode"
@@ -357,16 +357,16 @@ msgstr "-i vmx: šajā ievades režīmā nevar izmantot -it nfc|vddk"
 
 #: input/input_vmx.ml:61
 msgid "-i vmx: expecting a VMX file or ssh:// URI"
-msgstr "-i vmx: gaidīts VMX fails vai ssh:// URI"
+msgstr "-i vmx: gaidīta VMX datne vai ssh:// URI"
 
 #: input/input_libvirt.ml:75
 msgid "-io nbd-tls-certificates: missing directory path"
-msgstr "-io nbd-tls-certificates: trūkst direktorijas ceļa"
+msgstr "-io nbd-tls-certificates: trūkst mapes ceļa"
 
 #: input/vCenter.ml:159
 msgid ""
 "-ip PASSWORD_FILE parameter ignored because 'user@' was not given in the URL"
-msgstr "parametrs -ip PAROLES_FAILS ignorēts, jo URL nebija norādīts „user@”"
+msgstr "parametrs -ip PAROLES_DATNE ignorēts, jo URL nebija norādīts „user@”"
 
 #: input/input_nfc.ml:76
 msgid "-it nfc: ‘-io %s’ is not a valid input option"
@@ -382,7 +382,7 @@ msgstr "-o %s: opciju %s šajā izvades režīmā nevar izmantot"
 
 #: output/output_disk.ml:66
 msgid "-o disk: output directory was not specified, use '-os /dir'"
-msgstr "-o disk: izvades direktorija netika norādīta, izmantojiet „-os /dir”"
+msgstr "-o disk: izvades mape netika norādīta, izmantojiet „-os /dir”"
 
 #: output/output_libvirt.ml:59 output/output_disk.ml:56
 msgid "-o disk: unknown output option ‘-oo %s’"
@@ -390,8 +390,7 @@ msgstr "-o disk: nezināma izvades opcija „-oo %s”"
 
 #: output/output_kubevirt.ml:81
 msgid "-o kubevirt: output directory was not specified, use '-os /dir'"
-msgstr ""
-"-o kubevirt: izvades direktorija netika norādīta, izmantojiet „-os /dir”"
+msgstr "-o kubevirt: izvades mape netika norādīta, izmantojiet „-os /dir”"
 
 #: output/output_kubevirt.ml:91
 msgid ""
@@ -422,15 +421,15 @@ msgid ""
 "element is not a local directory.  See virt-v2v-output-local(1)"
 msgstr ""
 "-o libvirt: izvades pūlam „%s” ir type='dir', bet elements /pool/target/path "
-"nav lokāla direktorija.  Skatiet virt-v2v-output-local(1)"
+"nav lokāla mape.  Skatiet virt-v2v-output-local(1)"
 
 #: output/output_libvirt.ml:116
 msgid ""
 "-o libvirt: output pool ‘%s’ is not a directory (type='dir').  See virt-v2v-"
 "output-local(1)"
 msgstr ""
-"-o libvirt: izvades pūls „%s” nav direktorija (type='dir').  Skatiet virt-"
-"v2v-output-local(1)"
+"-o libvirt: izvades pūls „%s” nav mape (type='dir').  Skatiet virt-v2v-"
+"output-local(1)"
 
 #: output/output_openstack.ml:88
 msgid "-o openstack mode only supports -oa sparse -of raw"
@@ -457,8 +456,8 @@ msgid ""
 "-o ovirt-upload: output password file was not specified, use ‘-op’ to point "
 "to a file which contains the password used to connect to the oVirt server"
 msgstr ""
-"-o ovirt-upload: nav norādīts izvades paroles fails; ar „-op” norādiet "
-"failu, kas satur paroli savienojumam ar oVirt serveri"
+"-o ovirt-upload: nav norādīta izvades paroles datne; ar „-op” norādiet "
+"datni, kas satur paroli savienojumam ar oVirt serveri"
 
 #: output/output_ovirt_upload.ml:83
 msgid "-o ovirt-upload: output storage was not specified, use ‘-os’"
@@ -482,7 +481,7 @@ msgstr "-o ovirt: opcija -os netika norādīta"
 
 #: output/output_qemu.ml:72
 msgid "-o qemu: output directory was not specified, use '-os /dir'"
-msgstr "-o qemu: izvades direktorija netika norādīta, izmantojiet „-os /dir”"
+msgstr "-o qemu: izvades mape netika norādīta, izmantojiet „-os /dir”"
 
 #: output/output_qemu.ml:63
 msgid "-o qemu: unknown output option ‘-oo %s’"
@@ -520,7 +519,7 @@ msgstr "-o vdsm: nezināms vdsm-compat līmenis „%s”"
 #. output/output_disk.ml:68
 #: output/output_vdsm.ml:112 output/output_qemu.ml:74
 msgid "-os %s: output directory does not exist or is not a directory"
-msgstr "-os %s: izvades direktorija neeksistē vai nav direktorija"
+msgstr "-os %s: izvades mape neeksistē vai nav mape"
 
 #: input/parse_libvirt_xml.ml:279
 msgid "<checksum> missing 'method' attribute, ignoring"
@@ -574,7 +573,7 @@ msgstr "Pievienot pirmajā sāknēšanā instalējamo(-s) pakotni(-es)"
 
 #: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
-msgstr "Pievienot failam rindu(-as)"
+msgstr "Pievienot datnei rindu(-as)"
 
 #: common/mlcustomize/customize_run.ml:142
 msgid "Appending line to %s"
@@ -582,11 +581,11 @@ msgstr "Pievieno rindu %s"
 
 #: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
-msgstr "Mainīt faila vai direktorijas īpašnieka lietotāja un grupas ID"
+msgstr "Mainīt datnes vai mapes īpašnieka lietotāja un grupas ID"
 
 #: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
-msgstr "Mainīt faila atļaujas"
+msgstr "Mainīt datnes atļaujas"
 
 #: common/mlcustomize/customize_run.ml:160
 msgid "Changing owner of %s to %d:%d"
@@ -598,7 +597,7 @@ msgstr "Maina %s atļaujas uz %s"
 
 #: v2v/v2v.ml:217 inspector/inspector.ml:171 in-place/in_place.ml:181
 msgid "Check filesystems before and after conversion"
-msgstr "Pārbaudīt failu sistēmas pirms un pēc pārveidošanas"
+msgstr "Pārbaudīt datņu sistēmas pirms un pēc pārveidošanas"
 
 #: input/input_libvirt.ml:207 input/input_libvirt.ml:190
 msgid "Checking %s checksum of disk %d/%d"
@@ -606,7 +605,7 @@ msgstr "Pārbauda %s kontrolsummu diskam %d/%d"
 
 #: v2v/v2v.ml:215 inspector/inspector.ml:169 in-place/in_place.ml:179
 msgid "Collect output to .tar.xz file"
-msgstr "Savākt izvadi .tar.xz failā"
+msgstr "Savākt izvadi .tar.xz datnē"
 
 #: v2v/v2v.ml:213 inspector/inspector.ml:167 in-place/in_place.ml:177
 msgid "Collect pre-conversion information"
@@ -618,15 +617,15 @@ msgstr "Saderības opcija, neko nedara"
 
 #: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
-msgstr "Kopēt failus diska attēlā"
+msgstr "Kopēt datnes diska attēlā"
 
 #: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
-msgstr "Kopēt lokālus failus vai direktorijas no tar arhīva attēlā"
+msgstr "Kopēt lokālas datnes vai mapes no tar arhīva attēlā"
 
 #: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
-msgstr "Kopēt lokālus failus vai direktorijas attēlā"
+msgstr "Kopēt lokālas datnes vai mapes attēlā"
 
 #: common/mlcustomize/customize_run.ml:173
 msgid "Copying (in image): %s to %s"
@@ -642,7 +641,7 @@ msgstr "Kopē: %s uz %s"
 
 #: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
-msgstr "Izveidot direktoriju"
+msgstr "Izveidot mapi"
 
 #: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
@@ -663,7 +662,7 @@ msgstr "Atlikt SELinux pārmarķēšanu līdz sāknēšanai"
 
 #: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
-msgstr "Dzēst failu vai direktoriju"
+msgstr "Dzēst datni vai mapi"
 
 #: common/mlcustomize/customize_run.ml:181
 msgid "Deleting: %s"
@@ -679,11 +678,11 @@ msgstr "Parādīt versiju un iziet"
 
 #: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
-msgstr "Nepārmarķēt failus ar pareizām SELinux etiķetēm"
+msgstr "Nepārmarķēt datnes ar pareizām SELinux etiķetēm"
 
 #: v2v/v2v.ml:255 inspector/inspector.ml:189 in-place/in_place.ml:201
 msgid "Don't trim filesystems before conversion"
-msgstr "Neapgriezt failu sistēmas pirms pārveidošanas"
+msgstr "Neapgriezt datņu sistēmas pirms pārveidošanas"
 
 #: common/mltools/tools_utils.ml:393
 msgid "Don’t print progress messages"
@@ -695,7 +694,7 @@ msgstr "Neizslēgt paroles frāžu atbalsi"
 
 #: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
-msgstr "Rediģēt failu ar Perl izteiksmi"
+msgstr "Rediģēt datni ar Perl izteiksmi"
 
 #: common/mlcustomize/customize_run.ml:185
 msgid "Editing: %s"
@@ -711,7 +710,7 @@ msgstr "Iespējot libguestfs izsaukumu izsekošanu"
 
 #: common/mlcustomize/customize_cmdline.ml:528
 msgid "Exclude directories from SELinux relabelling"
-msgstr "Izslēgt direktorijas no SELinux pārmarķēšanas"
+msgstr "Izslēgt mapes no SELinux pārmarķēšanas"
 
 #: output/output_ovirt.ml:77
 msgid "Export Storage Domain"
@@ -725,33 +724,31 @@ msgstr "Palaižamā ārējā komanda"
 #. common/mlcustomize/customize_cmdline.ml:387
 #: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
-msgstr "FAILS"
+msgstr "DATNE"
 
 #: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
-msgstr "FAILS:SATURS"
+msgstr "DATNE:SATURS"
 
 #: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
-msgstr "FAILS:MĒRĶIS"
+msgstr "DATNE:MĒRĶIS"
 
 #: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
-msgstr "FAILS:IZTEIKSME"
+msgstr "DATNE:IZTEIKSME"
 
 #: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
-msgstr "FAILS:RINDA"
+msgstr "DATNE:RINDA"
 
 #: common/mlcustomize/customize_cmdline.ml:394
-#, fuzzy
-#| msgid "FILENAME"
 msgid "FILE:NAME:VALUE"
-msgstr "FAILA_NOSAUKUMS"
+msgstr "DATNE:NOSAUKUMS:VĒRTĪBA"
 
 #: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
-msgstr "FAILA_NOSAUKUMS"
+msgstr "DATNES_NOSAUKUMS"
 
 #. in-place/in_place.ml:389
 #: v2v/v2v.ml:579 open/open.ml:220 inspector/inspector.ml:353
@@ -764,7 +761,7 @@ msgstr "RESURSDATORA_NOSAUKUMS"
 
 #: v2v/v2v.ml:261 inspector/inspector.ml:195 in-place/in_place.ml:205
 msgid "How to choose root filesystem"
-msgstr "Kā izvēlēties saknes failu sistēmu"
+msgstr "Kā izvēlēties saknes datņu sistēmu"
 
 #: common/mltools/tools_utils.ml:178
 msgid ""
@@ -836,7 +833,7 @@ msgstr ""
 "Ievades opcijas (-io), ko var izmantot ar -it nfc\n"
 "(visi iestatījumi ir neobligāti):\n"
 "\n"
-"  -io nfc-cookie=COOKIE        NFC sīkfails\n"
+"  -io nfc-cookie=COOKIE        NFC sīkdatne\n"
 "  -io nfc-file=FILE            Aizstāt nbdkit-nfc-plugin parametru file=\n"
 "  -io nfc-nfchostport=PORT     NFC nfchostport\n"
 "  -io nfc-port=PORT            NFC ports\n"
@@ -876,10 +873,10 @@ msgstr ""
 "\n"
 "  -io vddk-compression=COMPR   Iestatīt VDDK saspiešanas režīmu (skatiet\n"
 "                                 nbdkit-vddk-plugin dokumentāciju)\n"
-"  -io vddk-config=FILE         VDDK konfigurācijas fails\n"
-"  -io vddk-cookie=COOKIE       VDDK sīkfails\n"
+"  -io vddk-config=FILE         VDDK konfigurācijas datne\n"
+"  -io vddk-cookie=COOKIE       VDDK sīkdatne\n"
 "  -io vddk-file=FILE           Aizstāt nbdkit-vddk-plugin parametru file=\n"
-"  -io vddk-libdir=LIBDIR       VDDK bibliotēkas vecākdirektorija\n"
+"  -io vddk-libdir=LIBDIR       VDDK bibliotēkas vecākmape\n"
 "  -io vddk-nfchostport=PORT    VDDK nfchostport\n"
 "  -io vddk-port=PORT           VDDK ports\n"
 "  -io vddk-snapshot=SNAPSHOT-MOREF\n"
@@ -915,7 +912,7 @@ msgstr "Instalē pakotnes: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
-msgstr "LOKĀLAIS_CEĻŠ:ATTĀLĀ_DIREKTORIJA"
+msgstr "LOKĀLAIS_CEĻŠ:ATTĀLĀ_MAPE"
 
 #. in-place/in_place.ml:185
 #: v2v/v2v.ml:221 open/open.ml:78 inspector/inspector.ml:175
@@ -938,7 +935,7 @@ msgstr "Padarīt izvadi mašīnlasāmu"
 
 #: common/mlcustomize/customize_run.ml:265
 msgid "Making directory: %s"
-msgstr "Veido direktoriju: %s"
+msgstr "Veido mapi: %s"
 
 #: v2v/v2v.ml:233 inspector/inspector.ml:185 in-place/in_place.ml:193
 msgid "Map NIC to network or bridge or assign static IP"
@@ -954,7 +951,7 @@ msgstr "Kartēt tīklu „in” uz „out”"
 
 #: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
-msgstr "Pārvietot failus diska attēlā"
+msgstr "Pārvietot datnes diska attēlā"
 
 #: common/mlcustomize/customize_run.ml:269
 msgid "Moving: %s -> %s"
@@ -975,7 +972,7 @@ msgstr "Šajā režīmā nevar izmantot izvades opcijas.\n"
 
 #: output/output_vdsm.ml:166
 msgid "OVF (metadata) directory (%s) does not exist or is not a directory"
-msgstr "OVF (metadatu) direktorija (%s) neeksistē vai nav direktorija"
+msgstr "OVF (metadatu) mape (%s) neeksistē vai nav mape"
 
 #: common/mlcustomize/firstboot.ml:268
 msgid ""
@@ -989,7 +986,7 @@ msgstr ""
 
 #: common/mlcustomize/customize_cmdline.ml:534
 msgid "Only relabel FHS directories"
-msgstr "Pārmarķēt tikai FHS direktorijas"
+msgstr "Pārmarķēt tikai FHS mapes"
 
 #: v2v/v2v.ml:243
 msgid "Output hypervisor connection"
@@ -1015,7 +1012,7 @@ msgstr ""
 "Izvades opcijas (-oo), ko var izmantot ar -o ovirt-upload:\n"
 "\n"
 "  -oo ovirt-cafile=CA.PEM       Iestatīt „ca.pem” sertifikātu komplekta "
-"faila nosaukumu.\n"
+"datnes nosaukumu.\n"
 "  -oo ovirt-cluster=CLUSTERNAME Iestatīt oVirt klastera nosaukumu.\n"
 "  -oo ovirt-proxy               Savienoties caur oVirt Engine "
 "starpniekserveri (noklusējums: false).\n"
@@ -1037,7 +1034,7 @@ msgid ""
 msgstr ""
 "Izvades opcijas (-oo), ko var izmantot ar -o qemu:\n"
 "\n"
-"  -oo compressed      Saspiest izvades failu (izmanto tikai ar -of qcow2)\n"
+"  -oo compressed      Saspiest izvades datni (izmanto tikai ar -of qcow2)\n"
 "  -oo qemu-boot       Pēc pārveidošanas sāknēt viesi qemu\n"
 
 #: output/output_vdsm.ml:43
@@ -1062,14 +1059,14 @@ msgstr ""
 "  -oo vdsm-compat=0.10|1.1     Rakstīt qcow2 ar compat=0.10|1.1\n"
 "                                   (noklusējums: 0.10)\n"
 "  -oo vdsm-vm-uuid=UUID        VM UUID (obligāts)\n"
-"  -oo vdsm-ovf-output=DIR      OVF metadatu direktorija (obligāta)\n"
+"  -oo vdsm-ovf-output=DIR      OVF metadatu mape (obligāta)\n"
 "  -oo vdsm-ovf-flavour=%s\n"
 "                               Iestatīt ģenerētā OVF tipu (noklusējums: "
 "ovirtexp)\n"
 "\n"
 "Katram diskam jānorāda pa vienai katrai no šīm opcijām:\n"
 "\n"
-"  -oo vdsm-image-uuid=UUID     Attēla direktorijas UUID\n"
+"  -oo vdsm-image-uuid=UUID     Attēla mapes UUID\n"
 "  -oo vdsm-vol-uuid=UUID       Diska sējuma UUID\n"
 
 #: output/output_disk.ml:44
@@ -1080,7 +1077,7 @@ msgid ""
 msgstr ""
 "Izvades opcijas, ko var izmantot ar -o disk:\n"
 "\n"
-"  -oo compressed      Saspiest izvades failu (izmanto tikai ar -of qcow2)\n"
+"  -oo compressed      Saspiest izvades datni (izmanto tikai ar -of qcow2)\n"
 
 #: output/output_kubevirt.ml:51
 msgid ""
@@ -1093,12 +1090,12 @@ msgid ""
 msgstr ""
 "Izvades opcijas, ko var izmantot ar -o kubevirt:\n"
 "\n"
-"  -oo compressed      Saspiest izvades failu (izmanto tikai ar -of qcow2)\n"
+"  -oo compressed      Saspiest izvades datni (izmanto tikai ar -of qcow2)\n"
 "  -oo create=false    Neveidot izvades diskus\n"
-"  -oo disk=disk1      Norādīt izvades diska faila nosaukumu (ja izmanto, "
+"  -oo disk=disk1      Norādīt izvades diska datnes nosaukumu (ja izmanto, "
 "jānorāda\n"
-"                          vienreiz katram diskam, citādi tiek izmantots ceļš "
-"-os)\n"
+"                          vienreiz katram diskam, citādi tiek izmantots "
+"ceļš -os)\n"
 
 #: output/output_libvirt.ml:47
 msgid ""
@@ -1108,7 +1105,7 @@ msgid ""
 msgstr ""
 "Izvades opcijas, ko var izmantot ar -o libvirt:\n"
 "\n"
-"  -oo compressed      Saspiest izvades failu (izmanto tikai ar -of qcow2)\n"
+"  -oo compressed      Saspiest izvades datni (izmanto tikai ar -of qcow2)\n"
 
 #. common/mlcustomize/customize_cmdline.ml:249
 #: common/mlcustomize/customize_cmdline.ml:445
@@ -1117,7 +1114,7 @@ msgstr "PATH"
 
 #: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
-msgstr "ATĻAUJAS:FAILS"
+msgstr "ATĻAUJAS:DATNE"
 
 #. common/mlcustomize/customize_cmdline.ml:314
 #. common/mlcustomize/customize_cmdline.ml:279
@@ -1135,7 +1132,7 @@ msgstr "Izvadīt avotu un apstāties"
 
 #: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
-msgstr "Nolasīt pielāgošanas komandas no faila"
+msgstr "Nolasīt pielāgošanas komandas no datnes"
 
 #: common/mltools/tools_utils.ml:429
 msgid "Read passphrases from stdin"
@@ -1143,7 +1140,7 @@ msgstr "Nolasīt paroles frāzes no stdin"
 
 #: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
-msgstr "Rekursīvi saīsināt visus direktorijas failus"
+msgstr "Rekursīvi saīsināt visas mapes datnes"
 
 #: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
@@ -1171,7 +1168,7 @@ msgstr "Palaist skriptu diska attēlā"
 
 #: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
-msgstr "Izpildīt touch failam"
+msgstr "Izpildīt touch datnei"
 
 #: v2v/v2v.ml:257
 msgid "Run up to N instances of nbdcopy in parallel"
@@ -1227,15 +1224,15 @@ msgstr "SSH atslēgas injicēšana: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
-msgstr "Attīrīt failu"
+msgstr "Attīrīt datni"
 
 #: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
-msgstr "Attīrīt būvēšanas žurnāla failu"
+msgstr "Attīrīt būvēšanas žurnāla datni"
 
 #: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
-msgstr "Attīra žurnāla failu"
+msgstr "Attīra žurnāla datni"
 
 #: common/mlcustomize/customize_run.ml:284
 msgid "Scrubbing: %s"
@@ -1243,11 +1240,11 @@ msgstr "Attīra: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:399
 msgid "Set an extended attribute, including SELinux label"
-msgstr ""
+msgstr "Iestatīt paplašināto atribūtu, arī SELinux etiķeti"
 
 #: common/mlcustomize/customize_run.ml:288
 msgid "Set extended attribute %s on %s"
-msgstr ""
+msgstr "Iestata paplašināto atribūtu %s datnei %s"
 
 #. in-place/in_place.ml:183
 #: v2v/v2v.ml:219 open/open.ml:76 inspector/inspector.ml:173
@@ -1305,11 +1302,11 @@ msgstr "Iestatīt noklusējuma laika joslu"
 
 #: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
-msgstr "Resursdatora nosaukuma iestatīšana"
+msgstr "Iestatīt resursdatora nosaukumu"
 
 #: inspector/inspector.ml:193 in-place/in_place.ml:199
 msgid "Set the output filename"
-msgstr "Iestatīt izvades faila nosaukumu"
+msgstr "Iestatīt izvades datnes nosaukumu"
 
 #: common/mlcustomize/customize_cmdline.ml:359
 msgid "Set user password"
@@ -1358,7 +1355,7 @@ msgstr "Norādīt LUKS atslēgu"
 
 #: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
-msgstr "TAR_FAILS:ATTĀLĀ_DIREKTORIJA"
+msgstr "TAR_DATNE:ATTĀLĀ_MAPE"
 
 #: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
@@ -1413,7 +1410,7 @@ msgstr ""
 
 #: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
-msgstr "Saīsināt failu līdz nulles izmēram"
+msgstr "Saīsināt datni līdz nulles izmēram"
 
 #: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
@@ -1441,7 +1438,7 @@ msgstr "Atinstalē pakotnes: %s"
 
 #: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
-msgstr "Izpako tar failu: %s uz %s"
+msgstr "Izpako tar datni: %s uz %s"
 
 #: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
@@ -1453,7 +1450,7 @@ msgstr "Atjaunina pakotnes"
 
 #: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
-msgstr "Augšupielādēt lokālu failu mērķī"
+msgstr "Augšupielādēt lokālu datni mērķī"
 
 #: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
@@ -1466,11 +1463,11 @@ msgstr "Izmantot ANSI krāsu secības arī tad, ja nav tty"
 #. in-place/in_place.ml:191
 #: v2v/v2v.ml:227 open/open.ml:84 inspector/inspector.ml:181
 msgid "Use password from file to connect to input hypervisor"
-msgstr "Izmantot paroli no faila, lai savienotos ar ievades hipervizoru"
+msgstr "Izmantot paroli no datnes, lai savienotos ar ievades hipervizoru"
 
 #: v2v/v2v.ml:251
 msgid "Use password from file to connect to output hypervisor"
-msgstr "Izmantot paroli no faila, lai savienotos ar izvades hipervizoru"
+msgstr "Izmantot paroli no datnes, lai savienotos ar izvades hipervizoru"
 
 #: v2v/v2v.ml:231
 msgid "Use virt-v2v-in-place instead"
@@ -1482,7 +1479,7 @@ msgstr "Aplauzt žurnāla ziņojumus arī tad, ja nav tty"
 
 #: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
-msgstr "Ierakstīt failu"
+msgstr "Ierakstīt datni"
 
 #: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
@@ -1517,7 +1514,7 @@ msgstr ""
 
 #: common/mlcustomize/append_line.ml:44
 msgid "append_line: %s is not a file"
-msgstr "append_line: %s nav fails"
+msgstr "append_line: %s nav datne"
 
 #: input/input_libvirt.ml:239
 msgid ""
@@ -1614,10 +1611,10 @@ msgid ""
 "You will have to chown the files that virt-v2v creates after the run, "
 "otherwise oVirt will not be able to import the VM."
 msgstr ""
-"nevar rakstīt failus NFS serverī kā %d:%d, lai gan šķiet, ka darbojamies kā "
+"nevar rakstīt datnes NFS serverī kā %d:%d, lai gan šķiet, ka darbojamies kā "
 "root. Iespējams, NFS klients vai idmapd nav pareizi konfigurēts.\n"
 "\n"
-"Pēc palaišanas jums būs jāizpilda chown failiem, ko izveido virt-v2v, citādi "
+"Pēc palaišanas jums būs jāizpilda chown datnēm, ko izveido virt-v2v, citādi "
 "oVirt nevarēs importēt VM."
 
 #: output/output_ovirt.ml:99
@@ -1625,12 +1622,12 @@ msgid ""
 "cannot write files to the NFS server as %d:%d. You might want to stop virt-"
 "v2v (^C) and rerun it as root."
 msgstr ""
-"nevar rakstīt failus NFS serverī kā %d:%d. Iespējams, vēlēsieties apturēt "
+"nevar rakstīt datnes NFS serverī kā %d:%d. Iespējams, vēlēsieties apturēt "
 "virt-v2v (^C) un palaist to atkārtoti kā root."
 
 #: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
-msgstr "komandu „%s” nevar izmantot komandu failos, skatiet rokasgrāmatas lapu"
+msgstr "komandu „%s” nevar izmantot komandu datnēs, skatiet rokasgrāmatas lapu"
 
 #: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
@@ -1645,7 +1642,7 @@ msgid ""
 "could not copy the VMX file from the remote server, see earlier error "
 "messages"
 msgstr ""
-"neizdevās nokopēt VMX failu no attālā servera, skatiet iepriekšējos kļūdu "
+"neizdevās nokopēt VMX datni no attālā servera, skatiet iepriekšējos kļūdu "
 "ziņojumus"
 
 #: output/output_libvirt.ml:211
@@ -1732,7 +1729,7 @@ msgid ""
 "output will not be sent to the serial port, but otherwise should be "
 "harmless.  Original error message: %s"
 msgstr ""
-"neizdevās atkārtoti uzbūvēt grub2 konfigurācijas failu (%s).  Tas var "
+"neizdevās atkārtoti uzbūvēt grub2 konfigurācijas datni (%s).  Tas var "
 "nozīmēt, ka grub izvade netiks sūtīta uz seriālo portu, bet citādi tam "
 "vajadzētu būt nekaitīgam.  Sākotnējais kļūdas ziņojums: %s"
 
@@ -1781,11 +1778,11 @@ msgstr "nav zināms, kā pārveidot UEFI viesus arhitektūrai %s"
 
 #: common/mldrivers/linux.ml:158
 msgid "don’t know how to find file owner using %s"
-msgstr "nav zināms, kā atrast faila īpašnieku, izmantojot %s"
+msgstr "nav zināms, kā atrast datnes īpašnieku, izmantojot %s"
 
 #: common/mldrivers/linux.ml:89
 msgid "don’t know how to get list of files from package using %s"
-msgstr "nav zināms, kā iegūt pakotnes failu sarakstu, izmantojot %s"
+msgstr "nav zināms, kā iegūt pakotnes datņu sarakstu, izmantojot %s"
 
 #: common/mltools/curl.ml:82
 msgid "downloading %s"
@@ -1868,7 +1865,7 @@ msgstr "neizdevās pabeigt pārsūtīšanas, skatiet iepriekšējās kļūdas"
 #: common/mldrivers/linux_bootloaders.ml:212
 msgid "failed to find grub2-mkconfig binary (but Grub2 was detected on guest)"
 msgstr ""
-"neizdevās atrast bināro failu grub2-mkconfig (bet viesī tika konstatēts "
+"neizdevās atrast bināro datni grub2-mkconfig (bet viesī tika konstatēts "
 "Grub2)"
 
 #: input/OVA.ml:461
@@ -1889,15 +1886,15 @@ msgstr "kļūme: %s"
 
 #: input/input_ova.ml:339 input/input_ova.ml:144
 msgid "file ‘%s’ not found in the ova"
-msgstr "fails „%s” ova netika atrasts"
+msgstr "datne „%s” ova netika atrasta"
 
 #: common/mlcustomize/firstboot.ml:143
 msgid ""
 "firstboot: unknown version for old firstboot.service file %s (md5=%s), it "
 "will not be removed"
 msgstr ""
-"firstboot: nezināma vecā firstboot.service faila %s versija (md5=%s), tas "
-"netiks noņemts"
+"firstboot: nezināma vecā firstboot.service datnes %s versija (md5=%s), tā "
+"netiks noņemta"
 
 #: common/mltools/tools_utils.ml:262
 msgid "generated by %s %s"
@@ -1950,7 +1947,7 @@ msgstr "sāknētājā ignorē kodolu %s, jo tas neeksistē."
 
 #: output/output_vdsm.ml:160
 msgid "image directory (%s) does not exist or is not a directory"
-msgstr "attēlu direktorija (%s) neeksistē vai nav direktorija"
+msgstr "attēlu mape (%s) neeksistē vai nav mape"
 
 #: input/parse_libvirt_xml.ml:81
 msgid "in the libvirt XML metadata, <domain type='...'> is missing or empty"
@@ -2011,11 +2008,11 @@ msgid ""
 "See also the virt-v2v(1) manual, section \"Minimum free space check in the "
 "host\"."
 msgstr ""
-"pārveidošanas servera pagaidu direktorijā %s (%s) nepietiek brīvas vietas.\n"
+"pārveidošanas servera pagaidu mapē %s (%s) nepietiek brīvas vietas.\n"
 "\n"
-"Vai nu atbrīvojiet vietu šajā direktorijā, vai iestatiet vides mainīgo "
-"LIBGUESTFS_CACHEDIR, lai tas norādītu uz citu direktoriju, kurā ir vairāk "
-"nekā 1GB brīvas vietas.\n"
+"Vai nu atbrīvojiet vietu šajā mapē, vai iestatiet vides mainīgo "
+"LIBGUESTFS_CACHEDIR, lai tas norādītu uz citu mapi, kurā ir vairāk nekā 1GB "
+"brīvas vietas.\n"
 "\n"
 "Skatiet arī virt-v2v(1) rokasgrāmatas sadaļu \"Minimum free space check in "
 "the host\"."
@@ -2076,7 +2073,7 @@ msgstr "nederīga --machine-readable formāta virkne: %s"
 
 #: lib/utils.ml:279
 msgid "invalid input filename (%s)"
-msgstr "nederīgs ievades faila nosaukums (%s)"
+msgstr "nederīgs ievades datnes nosaukums (%s)"
 
 #: input/OVA.ml:445
 msgid "invalid offset returned by tar: %S"
@@ -2120,7 +2117,7 @@ msgstr "kodols %s nav grub kokā %s"
 
 #: common/mltools/tools_utils.ml:547 common/mltools/tools_utils.ml:466
 msgid "killed by signal %d"
-msgstr "nogalināts ar signālu %d"
+msgstr "nobeigts ar signālu %d"
 
 #: common/mltools/tools_utils.ml:241
 msgid "libguestfs error: %s"
@@ -2137,19 +2134,19 @@ msgstr ""
 
 #: common/mlcustomize/customize_run.ml:49
 msgid "log file %s: %s (ignored)"
-msgstr "žurnāla fails %s: %s (ignorēts)"
+msgstr "žurnāla datne %s: %s (ignorēts)"
 
 #: input/OVA.ml:147
 msgid ""
 "making OVA directory public readable to work around libvirt bug https://"
 "bugzilla.redhat.com/1045069"
 msgstr ""
-"padara OVA direktoriju publiski lasāmu, lai apietu libvirt kļūdu https://"
+"padara OVA mapi publiski lasāmu, lai apietu libvirt kļūdu https://"
 "bugzilla.redhat.com/1045069"
 
 #: input/input_ova.ml:94
 msgid "manifest has a checksum for non-existent file %s (ignored)"
-msgstr "manifestā ir kontrolsumma neeksistējošam failam %s (ignorēts)"
+msgstr "manifestā ir kontrolsumma neeksistējošai datnei %s (ignorēts)"
 
 #: common/mlcustomize/customize_cmdline.ml:497
 msgid "md5|sha256|sha512"
@@ -2165,7 +2162,7 @@ msgstr "atslēgai „%s” trūkst vērtības"
 
 #: input/OVA.ml:276
 msgid "more than one .ovf file was found in %s"
-msgstr "%s atrasts vairāk nekā viens .ovf fails"
+msgstr "%s atrasta vairāk nekā viena .ovf datne"
 
 #: common/mltools/JSON_parser.ml:34
 msgid "more than value for the key ‘%s’"
@@ -2206,7 +2203,7 @@ msgstr ""
 "vēlaties izmantot VDDK.\n"
 "\n"
 "Šķiet, ka opcijā „-io vddk-libdir” nenorādījāt pareizo ceļu vai jūsu VDDK "
-"direktorijas kopija ir nepilnīga.  Jābūt bibliotēkai „<libdir>/%s/"
+"mapes kopija ir nepilnīga.  Jābūt bibliotēkai „<libdir>/%s/"
 "libvixDiskLib.so.?”.\n"
 "\n"
 "Skatiet arī virt-v2v-input-vmware(1) rokasgrāmatu."
@@ -2226,7 +2223,7 @@ msgstr ""
 "vēlaties izmantot VDDK.\n"
 "\n"
 "Kompilējot nbdkit, VDDK spraudnis pēc noklusējuma nav iespējots.  Kā "
-"iespējot VDDK spraudni, skatiet norādījumus nbdkit pirmkodā failā „plugins/"
+"iespējot VDDK spraudni, skatiet norādījumus nbdkit pirmkodā datnē „plugins/"
 "vddk/README.VDDK”.\n"
 "\n"
 "Skatiet arī virt-v2v-input-vmware(1) rokasgrāmatu."
@@ -2292,7 +2289,7 @@ msgstr ""
 
 #: input/input_disk.ml:51
 msgid "nbdkit must be >= 1.44.0 for input from local files"
-msgstr "ievadei no lokāliem failiem nbdkit jābūt >= 1.44.0"
+msgstr "ievadei no lokālām datnēm nbdkit jābūt >= 1.44.0"
 
 #: input/input_vddk.ml:285
 msgid "nbdkit must be >= 1.45.11 for input from VDDK"
@@ -2387,7 +2384,7 @@ msgstr "šeit -oo (izvades opcijas) nav atļautas"
 
 #: input/OVA.ml:273
 msgid "no .ovf file was found in %s"
-msgstr "%s netika atrasts neviens .ovf fails"
+msgstr "%s netika atrasta neviena .ovf datne"
 
 #: common/mldrivers/linux_bootloaders.ml:417
 msgid "no bootloader detected"
@@ -2395,7 +2392,7 @@ msgstr "sāknētājs nav konstatēts"
 
 #: input/parse_domain_from_vmx.ml:359
 msgid "no displayName key found in VMX file"
-msgstr "VMX failā nav atrasta atslēga displayName"
+msgstr "VMX datnē nav atrasta atslēga displayName"
 
 #: input/OVF.ml:150
 msgid "no href in ovf:File (id=%s)"
@@ -2428,7 +2425,7 @@ msgstr ""
 
 #: output/python_script.ml:55
 msgid "no python binary called ‘%s’ can be found on the $PATH"
-msgstr "$PATH nav atrodams python binārais fails ar nosaukumu „%s”"
+msgstr "$PATH nav atrodams python binārā datne ar nosaukumu „%s”"
 
 #: input/select_input.ml:110
 msgid ""
@@ -2508,7 +2505,7 @@ msgid ""
 "bug supplying the *.ovf file extracted from the ova"
 msgstr ""
 "ova diskam ir nezināms VMware kontrollera tips (%d), lūdzu, ziņojiet par šo "
-"kļūdu, pievienojot no ova izvilkto *.ovf failu"
+"kļūdu, pievienojot no ova izvilkto *.ovf datni"
 
 #: input/OVF.ml:272
 msgid ""
@@ -2516,7 +2513,7 @@ msgid ""
 "*.ovf file extracted from the ova"
 msgstr ""
 "ova diskam nav vecākkontrollera, lūdzu, ziņojiet par šo kļūdu, pievienojot "
-"no ova izvilkto *.ovf failu"
+"no ova izvilkto *.ovf datni"
 
 #: output/output_ovirt_upload.ml:367
 msgid ""
@@ -2590,7 +2587,7 @@ msgid ""
 "This should not happen and may indicate that virtio-win or virt-v2v is "
 "broken in some way.  Please report this as a bug with a full debug log."
 msgstr ""
-"virtio-win direktorijā vai ISO trūkst saknes direktorijas „/”.\n"
+"virtio-win mapē vai ISO trūkst saknes mapes „/”.\n"
 "\n"
 "Tam nevajadzētu notikt, un tas var norādīt, ka virtio-win vai virt-v2v ir "
 "kaut kā bojāts.  Lūdzu, ziņojiet par šo kļūdu, pievienojot pilnu "
@@ -2653,11 +2650,11 @@ msgstr "ssh-inject: atslēga ir tukša virkne"
 
 #: common/mlcustomize/ssh_key.ml:66
 msgid "ssh-inject: no public key file found in %s"
-msgstr "ssh-inject: %s nav atrasts publiskās atslēgas fails"
+msgstr "ssh-inject: %s nav atrasta publiskās atslēgas datne"
 
 #: common/mlcustomize/ssh_key.ml:83
 msgid "ssh-inject: public key file (%s) is empty"
-msgstr "ssh-inject: publiskās atslēgas fails (%s) ir tukšs"
+msgstr "ssh-inject: publiskās atslēgas datne (%s) ir tukša"
 
 #: common/mlcustomize/ssh_key.ml:112
 msgid "ssh-inject: the user %s does not exist on the guest"
@@ -2865,11 +2862,11 @@ msgstr "šāda tipa viesim laika joslu nevarēja iestatīt"
 
 #: input/OVA.ml:318
 msgid "unable to parse line from manifest file: %S"
-msgstr "nevar parsēt manifesta faila rindu: %S"
+msgstr "nevar parsēt manifesta datnes rindu: %S"
 
 #: common/mltools/urandom.ml:37
 msgid "unexpected end of file while reading /dev/urandom"
-msgstr "negaidītas faila beigas, lasot /dev/urandom"
+msgstr "negaidītas datnes beigas, lasot /dev/urandom"
 
 #: input/input_libvirt.ml:229
 msgid "unexpected output from the %s command"
@@ -3089,8 +3086,8 @@ msgid ""
 "‘-io vddk-libdir=%s’ does not point to a directory.  See the virt-v2v-input-"
 "vmware(1) manual."
 msgstr ""
-"„-io vddk-libdir=%s” nenorāda uz direktoriju.  Skatiet virt-v2v-input-"
-"vmware(1) rokasgrāmatu."
+"„-io vddk-libdir=%s” nenorāda uz mapi.  Skatiet virt-v2v-input-vmware(1) "
+"rokasgrāmatu."
 
 #: output/output.ml:85
 msgid ""
@@ -3098,7 +3095,7 @@ msgid ""
 "format file, i.e. ‘-of qcow2’"
 msgstr ""
 "„-oo compressed” ir atļauts tikai tad, ja izvades formāts ir lokāls qcow2 "
-"formāta fails, t. i., „-of qcow2”"
+"formāta datne, t. i., „-of qcow2”"
 
 #: input/input_vddk.ml:232
 msgid ""
@@ -3141,7 +3138,7 @@ msgstr "Lieks parametrs komandrindā: „%s”.\n"
 #: common/options/config.c:72
 #, c-format
 msgid "%s: line %d: error parsing configuration file: %s"
-msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas failu: %s"
+msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas datni: %s"
 
 #: common/options/decrypt.c:52
 #, c-format
@@ -3194,12 +3191,12 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
 "Ja izmantojat citus virt rīkus, šis diska attēls ar\n"
 "šiem rīkiem nedarbosies.  Izmantojiet atbilstošās guestfish komandas\n"
@@ -3227,12 +3224,12 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
 "Ja izmantojat citus virt rīkus, vairāku sāknējamu operētājsistēmu "
 "konfigurācijas\n"
@@ -3242,7 +3239,7 @@ msgstr ""
 #: common/options/inspect.c:161
 #, c-format
 msgid "%s: some filesystems could not be mounted (ignored)\n"
-msgstr "%s: dažas failu sistēmas nevarēja montēt (ignorēts)\n"
+msgstr "%s: dažas datņu sistēmas nevarēja montēt (ignorēts)\n"
 
 #: common/options/inspect.c:178
 #, c-format
@@ -3286,12 +3283,12 @@ msgid ""
 "%s: are supported by the filesystem that is being mounted.\n"
 msgstr ""
 "%s: Pārbaudiet mount(8) rokasgrāmatas lapā, vai opcijas „%s”\n"
-"%s: atbalsta montējamā failu sistēma.\n"
+"%s: atbalsta montējamā datņu sistēma.\n"
 
 #: common/options/options.c:291
 #, c-format
 msgid "%s: Did you mean to mount one of these filesystems?\n"
-msgstr "%s: Vai vēlējāties montēt kādu no šīm failu sistēmām?\n"
+msgstr "%s: Vai vēlējāties montēt kādu no šīm datņu sistēmām?\n"
 
 #: common/options/options.c:304
 #, c-format
@@ -3328,7 +3325,7 @@ msgstr "%s beidza darbu ar kļūdas statusu %d"
 #: common/utils/utils.c:114
 #, c-format
 msgid "%s killed by signal %d (%s)"
-msgstr "%s nogalināja signāls %d (%s)"
+msgstr "%s nobeidza signāls %d (%s)"
 
 #: common/utils/utils.c:118
 #, c-format
