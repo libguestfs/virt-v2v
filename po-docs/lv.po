@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: virt-v2v 2.13.10\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
-"POT-Creation-Date: 2026-11-16 17:43+0000\n"
+"POT-Creation-Date: 2026-12-01 12:19+0000\n"
 "PO-Revision-Date: 2026-11-23 19:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
@@ -362,8 +362,10 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:88
 #: common/mlcustomize/v2v-customize-options.pod:88
-msgid "See also: I<--upload>."
-msgstr "Skatīt arī: I<--upload>."
+#, fuzzy
+#| msgid "See also I<--install>, I<--update>."
+msgid "See also: I<--setxattr>, I<--upload>."
+msgstr "Skatīt arī I<--install>, I<--update>."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:90
@@ -374,7 +376,8 @@ msgstr "B<--commands-from-file> FILENAME"
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:92
 #: common/mlcustomize/v2v-customize-options.pod:92
-msgid "Read the customize commands from a file, one (and its arguments)  each line."
+msgid ""
+"Read the customize commands from a file, one (and its arguments)  each line."
 msgstr ""
 "Nolasīt pielāgošanas komandas no faila, pa vienai (ar argumentiem) katrā "
 "rindā."
@@ -646,8 +649,8 @@ msgstr ""
 #: common/mlcustomize/v2v-customize-options.pod:182
 #: common/mlcustomize/v2v-customize-options.pod:196
 msgid ""
-"For an overview on the different ways to install packages, see "
-"L<virt-builder(1)/INSTALLING PACKAGES>."
+"For an overview on the different ways to install packages, see L<virt-"
+"builder(1)/INSTALLING PACKAGES>."
 msgstr ""
 "Pārskatu par dažādiem pakotņu instalēšanas veidiem skatiet L<virt-builder(1)/"
 "PAKOTŅU INSTALĒŠANA>."
@@ -687,7 +690,8 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:196
 #: common/mlcustomize/customize-options.pod:210
-msgid "The parameter is the same as used by the I<--inject-virtio-win> operation."
+msgid ""
+"The parameter is the same as used by the I<--inject-virtio-win> operation."
 msgstr "Parametrs ir tāds pats kā darbībai I<--inject-virtio-win>."
 
 #. type: textblock
@@ -752,8 +756,8 @@ msgstr "ISO"
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:230
 msgid ""
-"The path to the ISO image containing the virtio-win drivers "
-"(eg. F</usr/share/virtio-win/virtio-win.iso>)."
+"The path to the ISO image containing the virtio-win drivers (eg. F</usr/"
+"share/virtio-win/virtio-win.iso>)."
 msgstr ""
 "Ceļš uz ISO attēlu ar virtio-win draiveriem (piem., F</usr/share/virtio-win/"
 "virtio-win.iso>)."
@@ -766,8 +770,8 @@ msgstr "DIR"
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:235
 msgid ""
-"The directory containing the unpacked virtio-win drivers "
-"(eg. F</usr/share/virtio-win>)."
+"The directory containing the unpacked virtio-win drivers (eg. F</usr/share/"
+"virtio-win>)."
 msgstr ""
 "Direktorija ar izpakotiem virtio-win draiveriem (piem., F</usr/share/virtio-"
 "win>)."
@@ -977,8 +981,8 @@ msgid ""
 "have support for SHA-512, in which case it will use C<md5>.  You can "
 "override libguestfs by specifying this option."
 msgstr ""
-"Noklusējums ir C<sha512>, ja vien libguestfs nekonstatē vecu viesi bez SHA-"
-"512 atbalsta — tādā gadījumā tiks izmantots C<md5>.  Norādot šo opciju, "
+"Noklusējums ir C<sha512>, ja vien libguestfs nekonstatē vecu viesi bez "
+"SHA-512 atbalsta — tādā gadījumā tiks izmantots C<md5>.  Norādot šo opciju, "
 "varat pārdefinēt libguestfs izvēli."
 
 #. type: textblock
@@ -987,9 +991,8 @@ msgstr ""
 msgid ""
 "Note this does not change the default password encryption used by the guest "
 "when you create new user accounts inside the guest.  If you want to do that, "
-"then you should use the I<--edit> option to modify "
-"C</etc/sysconfig/authconfig> (Fedora, RHEL) or C</etc/pam.d/common-password> "
-"(Debian, Ubuntu)."
+"then you should use the I<--edit> option to modify C</etc/sysconfig/"
+"authconfig> (Fedora, RHEL) or C</etc/pam.d/common-password> (Debian, Ubuntu)."
 msgstr ""
 "Ņemiet vērā, ka tas nemaina noklusējuma paroļu šifrēšanu, ko viesis izmanto, "
 "kad viesī veidojat jaunus lietotāju kontus.  Ja vēlaties to darīt, "
@@ -1250,8 +1253,8 @@ msgstr ""
 #: common/mlcustomize/customize-options.pod:440
 #: common/mlcustomize/v2v-customize-options.pod:386
 msgid ""
-"You can pass the option multiple times, eg.  "
-"I<--selinux-relabel-exclude=/foo> I<--selinux-relabel-exclude=/bar>"
+"You can pass the option multiple times, eg.  I<--selinux-relabel-exclude=/"
+"foo> I<--selinux-relabel-exclude=/bar>"
 msgstr ""
 "Opciju var norādīt vairākkārt, piem.,  I<--selinux-relabel-exclude=/foo> I<--"
 "selinux-relabel-exclude=/bar>"
@@ -1267,8 +1270,8 @@ msgstr "B<--selinux-relabel-fhs>"
 #: common/mlcustomize/v2v-customize-options.pod:391
 msgid ""
 "This option lets you only relabel in Linux Filesystem Hierarchy Standard "
-"(FHS) mountpoints "
-"(L<https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard>)."
+"(FHS) mountpoints (L<https://en.wikipedia.org/wiki/"
+"Filesystem_Hierarchy_Standard>)."
 msgstr ""
 "Šī opcija ļauj atkārtoti piešķirt etiķetes tikai Linux failu sistēmas "
 "hierarhijas standarta (FHS) montēšanas punktos (L<https://en.wikipedia.org/"
@@ -1337,12 +1340,71 @@ msgstr ""
 #. type: =item
 #: common/mlcustomize/customize-options.pod:467
 #: common/mlcustomize/v2v-customize-options.pod:413
-msgid "B<--ssh-inject> USER[:SELECTOR]"
-msgstr "B<--ssh-inject> USER[:SELECTOR]"
+msgid "B<--setxattr> FILE:NAME:VALUE"
+msgstr ""
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:469
 #: common/mlcustomize/v2v-customize-options.pod:415
+msgid "Set an extended attribute on a single file or directory."
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:472
+#: common/mlcustomize/v2v-customize-options.pod:418
+msgid "The most common use is to set the SELinux label of a file:"
+msgstr ""
+
+#. type: verbatim
+#: common/mlcustomize/customize-options.pod:474
+#: common/mlcustomize/v2v-customize-options.pod:420
+#, no-wrap
+msgid ""
+" virt-customize --setxattr /etc/passwd:security.selinux:system_u:object_r:passwd_file_t:s0\n"
+"\n"
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:476
+#: common/mlcustomize/v2v-customize-options.pod:422
+msgid "But other attributes can be set too, eg:"
+msgstr ""
+
+#. type: verbatim
+#: common/mlcustomize/customize-options.pod:478
+#: common/mlcustomize/v2v-customize-options.pod:424
+#, no-wrap
+msgid ""
+" virt-customize --setxattr /home/user/file:user.md5:a1514c9bd...\n"
+"\n"
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:480
+#: common/mlcustomize/v2v-customize-options.pod:426
+msgid ""
+"Note that the parameter has three colon-separated fields, the filename, the "
+"extended attribute name, and the extended attribute value.  The filename and "
+"attribute name cannot contain C<:> but the value can."
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:485
+#: common/mlcustomize/v2v-customize-options.pod:431
+#, fuzzy
+#| msgid "See also: I<--upload>."
+msgid "See also: I<--chown>, I<--upload>."
+msgstr "Skatīt arī: I<--upload>."
+
+#. type: =item
+#: common/mlcustomize/customize-options.pod:487
+#: common/mlcustomize/v2v-customize-options.pod:433
+msgid "B<--ssh-inject> USER[:SELECTOR]"
+msgstr "B<--ssh-inject> USER[:SELECTOR]"
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:489
+#: common/mlcustomize/v2v-customize-options.pod:435
 msgid ""
 "Inject an ssh key so the given C<USER> will be able to log in over ssh "
 "without supplying a password.  The C<USER> must exist already in the guest."
@@ -1351,14 +1413,15 @@ msgstr ""
 "paroles.  C<USER> viesī jau jāeksistē."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:473
-#: common/mlcustomize/v2v-customize-options.pod:419
-msgid "See L<virt-builder(1)/SSH KEYS> for the format of the C<SELECTOR> field."
+#: common/mlcustomize/customize-options.pod:493
+#: common/mlcustomize/v2v-customize-options.pod:439
+msgid ""
+"See L<virt-builder(1)/SSH KEYS> for the format of the C<SELECTOR> field."
 msgstr "Lauka C<SELECTOR> formātu skatiet L<virt-builder(1)/SSH ATSLĒGAS>."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:476
-#: common/mlcustomize/v2v-customize-options.pod:422
+#: common/mlcustomize/customize-options.pod:496
+#: common/mlcustomize/v2v-customize-options.pod:442
 msgid ""
 "You can have multiple I<--ssh-inject> options, for different users and also "
 "for more keys for each user."
@@ -1367,14 +1430,14 @@ msgstr ""
 "vairākas atslēgas katram lietotājam."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:479
-#: common/mlcustomize/v2v-customize-options.pod:425
+#: common/mlcustomize/customize-options.pod:499
+#: common/mlcustomize/v2v-customize-options.pod:445
 msgid "B<--tar-in> TARFILE:REMOTEDIR"
 msgstr "B<--tar-in> TARFILE:REMOTEDIR"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:481
-#: common/mlcustomize/v2v-customize-options.pod:427
+#: common/mlcustomize/customize-options.pod:501
+#: common/mlcustomize/v2v-customize-options.pod:447
 msgid ""
 "Copy local files or directories from a local tar file called C<TARFILE> into "
 "the disk image, placing them in the directory C<REMOTEDIR> (which must "
@@ -1386,14 +1449,14 @@ msgstr ""
 "vērā, ka tar failam jābūt nesaspiestam (faili F<.tar.gz> šeit nedarbosies)"
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:487
-#: common/mlcustomize/v2v-customize-options.pod:433
+#: common/mlcustomize/customize-options.pod:507
+#: common/mlcustomize/v2v-customize-options.pod:453
 msgid "B<--timezone> TIMEZONE"
 msgstr "B<--timezone> TIMEZONE"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:489
-#: common/mlcustomize/v2v-customize-options.pod:435
+#: common/mlcustomize/customize-options.pod:509
+#: common/mlcustomize/v2v-customize-options.pod:455
 msgid ""
 "Set the default timezone of the guest to C<TIMEZONE>.  Use a location string "
 "like C<Europe/London>"
@@ -1402,26 +1465,26 @@ msgstr ""
 "atrašanās vietas virkni, piemēram, C<Europe/London>"
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:492
-#: common/mlcustomize/v2v-customize-options.pod:438
+#: common/mlcustomize/customize-options.pod:512
+#: common/mlcustomize/v2v-customize-options.pod:458
 msgid "B<--touch> FILE"
 msgstr "B<--touch> FILE"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:494
-#: common/mlcustomize/v2v-customize-options.pod:440
+#: common/mlcustomize/customize-options.pod:514
+#: common/mlcustomize/v2v-customize-options.pod:460
 msgid "This command performs a L<touch(1)>-like operation on C<FILE>."
 msgstr "Šī komanda veic failam C<FILE> L<touch(1)> līdzīgu darbību."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:496
-#: common/mlcustomize/v2v-customize-options.pod:442
+#: common/mlcustomize/customize-options.pod:516
+#: common/mlcustomize/v2v-customize-options.pod:462
 msgid "B<--truncate> FILE"
 msgstr "B<--truncate> FILE"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:498
-#: common/mlcustomize/v2v-customize-options.pod:444
+#: common/mlcustomize/customize-options.pod:518
+#: common/mlcustomize/v2v-customize-options.pod:464
 msgid ""
 "This command truncates C<FILE> to a zero-length file. The file must exist "
 "already."
@@ -1429,27 +1492,28 @@ msgstr ""
 "Šī komanda saīsina C<FILE> līdz nulles garuma failam. Failam jau jāeksistē."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:501
-#: common/mlcustomize/v2v-customize-options.pod:447
+#: common/mlcustomize/customize-options.pod:521
+#: common/mlcustomize/v2v-customize-options.pod:467
 msgid "B<--truncate-recursive> PATH"
 msgstr "B<--truncate-recursive> PATH"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:503
-#: common/mlcustomize/v2v-customize-options.pod:449
-msgid "This command recursively truncates all files under C<PATH> to zero-length."
+#: common/mlcustomize/customize-options.pod:523
+#: common/mlcustomize/v2v-customize-options.pod:469
+msgid ""
+"This command recursively truncates all files under C<PATH> to zero-length."
 msgstr ""
 "Šī komanda rekursīvi saīsina visus failus zem C<PATH> līdz nulles garumam."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:505
-#: common/mlcustomize/v2v-customize-options.pod:451
+#: common/mlcustomize/customize-options.pod:525
+#: common/mlcustomize/v2v-customize-options.pod:471
 msgid "B<--uninstall> PKG,PKG.."
 msgstr "B<--uninstall> PKG,PKG.."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:507
-#: common/mlcustomize/v2v-customize-options.pod:453
+#: common/mlcustomize/customize-options.pod:527
+#: common/mlcustomize/v2v-customize-options.pod:473
 msgid ""
 "Uninstall the named packages (a comma-separated list).  These are removed "
 "during the image build using the guest’s package manager (eg. apt, yum, "
@@ -1462,20 +1526,20 @@ msgstr ""
 "arī atkarīgās pakotnes."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:512
-#: common/mlcustomize/v2v-customize-options.pod:458
+#: common/mlcustomize/customize-options.pod:532
+#: common/mlcustomize/v2v-customize-options.pod:478
 msgid "See also I<--install>, I<--update>."
 msgstr "Skatīt arī I<--install>, I<--update>."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:514
-#: common/mlcustomize/v2v-customize-options.pod:460
+#: common/mlcustomize/customize-options.pod:534
+#: common/mlcustomize/v2v-customize-options.pod:480
 msgid "B<--update>"
 msgstr "B<--update>"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:516
-#: common/mlcustomize/v2v-customize-options.pod:462
+#: common/mlcustomize/customize-options.pod:536
+#: common/mlcustomize/v2v-customize-options.pod:482
 msgid ""
 "Do the equivalent of C<yum update>, C<apt-get upgrade>, or whatever command "
 "is required to update the packages already installed in the template to "
@@ -1486,20 +1550,20 @@ msgstr ""
 "uz jaunākajām versijām."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:520
-#: common/mlcustomize/v2v-customize-options.pod:466
+#: common/mlcustomize/customize-options.pod:540
+#: common/mlcustomize/v2v-customize-options.pod:486
 msgid "See also I<--install>, I<--uninstall>."
 msgstr "Skatīt arī I<--install>, I<--uninstall>."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:522
-#: common/mlcustomize/v2v-customize-options.pod:468
+#: common/mlcustomize/customize-options.pod:542
+#: common/mlcustomize/v2v-customize-options.pod:488
 msgid "B<--upload> FILE:DEST"
 msgstr "B<--upload> FILE:DEST"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:524
-#: common/mlcustomize/v2v-customize-options.pod:470
+#: common/mlcustomize/customize-options.pod:544
+#: common/mlcustomize/v2v-customize-options.pod:490
 msgid ""
 "Upload local file C<FILE> to destination C<DEST> in the disk image.  File "
 "owner and permissions from the original are preserved, so you should set "
@@ -1510,8 +1574,8 @@ msgstr ""
 "vēlaties diska attēlā."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:528
-#: common/mlcustomize/v2v-customize-options.pod:474
+#: common/mlcustomize/customize-options.pod:548
+#: common/mlcustomize/v2v-customize-options.pod:494
 msgid ""
 "C<DEST> could be the final filename.  This can be used to rename the file on "
 "upload."
@@ -1520,8 +1584,8 @@ msgstr ""
 "pārdēvēšanai augšupielādes laikā."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:531
-#: common/mlcustomize/v2v-customize-options.pod:477
+#: common/mlcustomize/customize-options.pod:551
+#: common/mlcustomize/v2v-customize-options.pod:497
 msgid ""
 "If C<DEST> is a directory name (which must already exist in the guest)  then "
 "the file is uploaded into that directory, and it keeps the same name as on "
@@ -1532,20 +1596,20 @@ msgstr ""
 "failu sistēmā."
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:535
-#: common/mlcustomize/v2v-customize-options.pod:481
+#: common/mlcustomize/customize-options.pod:555
+#: common/mlcustomize/v2v-customize-options.pod:501
 msgid "See also: I<--mkdir>, I<--delete>, I<--scrub>."
 msgstr "Skatīt arī: I<--mkdir>, I<--delete>, I<--scrub>."
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:537
-#: common/mlcustomize/v2v-customize-options.pod:483
+#: common/mlcustomize/customize-options.pod:557
+#: common/mlcustomize/v2v-customize-options.pod:503
 msgid "B<--write> FILE:CONTENT"
 msgstr "B<--write> FILE:CONTENT"
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:539
-#: common/mlcustomize/v2v-customize-options.pod:485
+#: common/mlcustomize/customize-options.pod:559
+#: common/mlcustomize/v2v-customize-options.pod:505
 msgid "Write C<CONTENT> to C<FILE>."
 msgstr "Ierakstīt C<CONTENT> failā C<FILE>."
 
@@ -1568,10 +1632,10 @@ msgstr "B<--blocksize>"
 #: common/options/blocksize-option.pod:7
 msgid ""
 "This parameter sets the sector size of the disk image.  It affects all "
-"explicitly added subsequent disks after this parameter.  Using "
-"I<--blocksize> with no argument switches the disk sector size to the default "
-"value which is usually 512 bytes.  See also "
-"L<guestfs(3)/guestfs_add_drive_opts>."
+"explicitly added subsequent disks after this parameter.  Using I<--"
+"blocksize> with no argument switches the disk sector size to the default "
+"value which is usually 512 bytes.  See also L<guestfs(3)/"
+"guestfs_add_drive_opts>."
 msgstr ""
 "Šis parametrs iestata diska attēla sektora izmēru.  Tas ietekmē visus "
 "nākamos eksplicīti pievienotos diskus pēc šī parametra.  I<--blocksize> bez "
@@ -1664,8 +1728,8 @@ msgid ""
 "on network-bound disk encryption (NBDE)."
 msgstr ""
 "Mēģināt ierīci atbloķēt bez paroles frāzes ar Clevis, caur tīklu.  Plašāku "
-"informāciju par tīklam piesaistītu disku šifrēšanu (NBDE) skatiet L<guestfs"
-"(3)/ŠIFRĒTI DISKI>."
+"informāciju par tīklam piesaistītu disku šifrēšanu (NBDE) skatiet "
+"L<guestfs(3)/ŠIFRĒTI DISKI>."
 
 #. type: textblock
 #: common/options/key-option.pod:38
@@ -2100,8 +2164,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:67
 msgid ""
-"This transport is incompatible with guests that have snapshots; refer to "
-"L</NOTES>."
+"This transport is incompatible with guests that have snapshots; refer to L</"
+"NOTES>."
 msgstr ""
 "Šis transports nav saderīgs ar viesiem, kuriem ir momentuzņēmumi; skatiet L</"
 "PIEZĪMES>."
@@ -2252,8 +2316,8 @@ msgstr "2."
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:130
 msgid ""
-"You have enabled SSH access to the VMware ESXi hypervisor and there is a "
-"C</vmfs/volumes> folder containing the virtual machines."
+"You have enabled SSH access to the VMware ESXi hypervisor and there is a C</"
+"vmfs/volumes> folder containing the virtual machines."
 msgstr ""
 "VMware ESXi hipervizoram ir iespējota SSH piekļuve, un tajā ir mape C</vmfs/"
 "volumes> ar virtuālajām mašīnām."
@@ -2266,10 +2330,10 @@ msgid ""
 "this method.  The SSH transport is not usable if the guest has snapshots; "
 "refer to L</NOTES>."
 msgstr ""
-"Ja atrodat mapi ar failiem F<I<guest>.vmx>, F<I<guest>.vmxf>, F<I<guest>"
-".nvram> un vienu vai vairākiem F<.vmdk> diska attēliem, varat izmantot šo "
-"metodi.  SSH transports nav izmantojams, ja viesim ir momentuzņēmumi; "
-"skatiet L</PIEZĪMES>."
+"Ja atrodat mapi ar failiem F<I<guest>.vmx>, F<I<guest>.vmxf>, "
+"F<I<guest>.nvram> un vienu vai vairākiem F<.vmdk> diska attēliem, varat "
+"izmantot šo metodi.  SSH transports nav izmantojams, ja viesim ir "
+"momentuzņēmumi; skatiet L</PIEZĪMES>."
 
 #. type: =head2
 #: docs/virt-v2v-input-vmware.pod:140
@@ -2324,11 +2388,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:161
 msgid ""
-"If you are not using password authentication, an alternative is to use "
-"ssh-agent, and add your ssh public key to "
-"F</etc/ssh/keys-root/authorized_keys> (on the ESXi hypervisor).  After doing "
-"this, you should check that passwordless access works from the virt-v2v "
-"server to the ESXi hypervisor.  For example:"
+"If you are not using password authentication, an alternative is to use ssh-"
+"agent, and add your ssh public key to F</etc/ssh/keys-root/authorized_keys> "
+"(on the ESXi hypervisor).  After doing this, you should check that "
+"passwordless access works from the virt-v2v server to the ESXi hypervisor.  "
+"For example:"
 msgstr ""
 "Ja neizmantojat paroles autentifikāciju, alternatīva ir izmantot ssh-agent "
 "un pievienot savu ssh publisko atslēgu failam F</etc/ssh/keys-root/"
@@ -2378,12 +2442,10 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:180
 #, no-wrap
 msgid ""
-" "
-"ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/my%20guest.vmx\n"
+" ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/my%20guest.vmx\n"
 "\n"
 msgstr ""
-" ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/"
-"my%20guest.vmx\n"
+" ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/my%20guest.vmx\n"
 "\n"
 
 #. type: textblock
@@ -2427,14 +2489,14 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:193
 msgid ""
 "Subsequently, on the virt-v2v command line, L<percent-encode any reserved "
-"characters|https://en.wikipedia.org/wiki/Percent-encoding#Reserved_characters> "
-"that you find in the individual pathname components.  For example, space "
-"characters must be specified as C<%20>:"
+"characters|https://en.wikipedia.org/wiki/Percent-"
+"encoding#Reserved_characters> that you find in the individual pathname "
+"components.  For example, space characters must be specified as C<%20>:"
 msgstr ""
-"Pēc tam virt-v2v komandrindā L<procentkodējiet visas rezervētās "
-"rakstzīmes|https://en.wikipedia.org/wiki/Percent-"
-"encoding#Reserved_characters>, ko atrodat atsevišķajās ceļa nosaukuma "
-"komponentēs.  Piemēram, atstarpes rakstzīmes jānorāda kā C<%20>:"
+"Pēc tam virt-v2v komandrindā L<procentkodējiet visas rezervētās rakstzīmes|"
+"https://en.wikipedia.org/wiki/Percent-encoding#Reserved_characters>, ko "
+"atrodat atsevišķajās ceļa nosaukuma komponentēs.  Piemēram, atstarpes "
+"rakstzīmes jānorāda kā C<%20>:"
 
 #. type: verbatim
 #: docs/virt-v2v-input-vmware.pod:199
@@ -2486,15 +2548,13 @@ msgstr ""
 msgid ""
 " $ virt-v2v \\\n"
 "     -i vmx -it ssh \\\n"
-"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" "
-"\\\n"
+"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "     -o local -os /var/tmp\n"
 "\n"
 msgstr ""
 " $ virt-v2v \\\n"
 "     -i vmx -it ssh \\\n"
-"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" "
-"\\\n"
+"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "     -o local -os /var/tmp\n"
 "\n"
 
@@ -2606,9 +2666,8 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:262
 msgid ""
 "These can be caused by resource limits set on the VMware server.  You can "
-"increase the limit for the NFC service by editing "
-"F</etc/vmware/hostd/config.xml> and adjusting the C<E<lt>maxMemoryE<gt>> "
-"setting:"
+"increase the limit for the NFC service by editing F</etc/vmware/hostd/"
+"config.xml> and adjusting the C<E<lt>maxMemoryE<gt>> setting:"
 msgstr ""
 "Tās var izraisīt VMware serverī iestatīti resursu ierobežojumi.  NFC "
 "pakalpojuma ierobežojumu var palielināt, rediģējot F</etc/vmware/hostd/"
@@ -2656,7 +2715,8 @@ msgstr "Plašāku informāciju skatiet L<https://bugzilla.redhat.com/1614276>."
 
 #. type: =head2
 #: docs/virt-v2v-input-vmware.pod:280
-msgid "VDDK: \"error: VixDiskLibVim: Failed to open disk using NFC. VixError 1\""
+msgid ""
+"VDDK: \"error: VixDiskLibVim: Failed to open disk using NFC. VixError 1\""
 msgstr ""
 "VDDK: \"error: VixDiskLibVim: Failed to open disk using NFC. VixError 1\""
 
@@ -2669,12 +2729,10 @@ msgstr "Ja redzat kļūdu, kas līdzīga šai:"
 #: docs/virt-v2v-input-vmware.pod:284
 #, no-wrap
 msgid ""
-" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using "
-"NFC. VixError 1 at 1166.\n"
+" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using NFC. VixError 1 at 1166.\n"
 "\n"
 msgstr ""
-" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using NFC. "
-"VixError 1 at 1166.\n"
+" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using NFC. VixError 1 at 1166.\n"
 "\n"
 
 #. type: textblock
@@ -2773,12 +2831,10 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:315 docs/virt-v2v-input-vmware.pod:564
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"list --all\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' list --all\n"
 "\n"
 msgstr ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"list --all\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' list --all\n"
 "\n"
 
 #. type: textblock
@@ -2793,8 +2849,7 @@ msgstr "Jāmēģina arī izmest metadatus no jebkura servera viesa, šādi:"
 #: docs/virt-v2v-input-vmware.pod:320
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
@@ -2802,8 +2857,7 @@ msgid ""
 " </domain>\n"
 "\n"
 msgstr ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
@@ -2834,7 +2888,8 @@ msgstr "VDDK: viesa importēšana"
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:336
-msgid "The I<-it vddk> parameter selects VDDK as the input transport for disks."
+msgid ""
+"The I<-it vddk> parameter selects VDDK as the input transport for disks."
 msgstr "Parametrs I<-it vddk> izvēlas VDDK kā disku ievades transportu."
 
 #. type: textblock
@@ -2871,8 +2926,8 @@ msgstr ""
 msgid ""
 "Other options that you might need to add in rare circumstances include I<-io "
 "vddk-compression>, I<-io vddk-config>, I<-io vddk-cookie>, I<-io vddk-file>, "
-"I<-io vddk-nfchostport>, I<-io vddk-port>, I<-io vddk-snapshot>, I<-io "
-"vddk-thumbprint> and I<-io vddk-transports>, which are all explained in the "
+"I<-io vddk-nfchostport>, I<-io vddk-port>, I<-io vddk-snapshot>, I<-io vddk-"
+"thumbprint> and I<-io vddk-transports>, which are all explained in the "
 "L<nbdkit-vddk-plugin(1)> documentation.  Do not use these options unless you "
 "know what you are doing."
 msgstr ""
@@ -2891,9 +2946,9 @@ msgstr "VDDK: nospiedums"
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:357
 msgid ""
-"You may specify the thumbprint of the VMware server using the I<-io "
-"vddk-thumbprint=XX:XX...> parameter.  Doing so increases security against "
-"some man-in-the-middle attacks."
+"You may specify the thumbprint of the VMware server using the I<-io vddk-"
+"thumbprint=XX:XX...> parameter.  Doing so increases security against some "
+"man-in-the-middle attacks."
 msgstr ""
 "VMware servera nospiedumu var norādīt ar parametru I<-io vddk-"
 "thumbprint=XX:XX...>.  Tas palielina drošību pret dažiem starpnieka "
@@ -3000,10 +3055,10 @@ msgid ""
 "commands like C<tar tf VM.ova> to view their contents."
 msgstr ""
 "Lai izveidotu OVA vSphere, izmantojiet opciju „Export OVF Template” (no VM "
-"konteksta izvēlnes vai izvēlnes File).  Darbosies gan „Folder of files” (OVF)"
-", gan „Single file” (OVA), taču ar OVA, iespējams, ir vieglāk strādāt.  OVA "
-"faili patiesībā ir tikai nesaspiesti tar faili, tāpēc to satura apskatei var "
-"izmantot tādas komandas kā C<tar tf VM.ova>."
+"konteksta izvēlnes vai izvēlnes File).  Darbosies gan „Folder of files” "
+"(OVF), gan „Single file” (OVA), taču ar OVA, iespējams, ir vieglāk strādāt.  "
+"OVA faili patiesībā ir tikai nesaspiesti tar faili, tāpēc to satura apskatei "
+"var izmantot tādas komandas kā C<tar tf VM.ova>."
 
 #. type: =head3
 #: docs/virt-v2v-input-vmware.pod:405
@@ -3119,8 +3174,8 @@ msgstr "OVA: atļauju problēmas ar oVirt importēšanu"
 msgid ""
 "oVirt provides a graphical user interface for importing from OVA files which "
 "uses this method.  It requires that oVirt is able to access the OVA file "
-"which can be a problem if the file is owned by root (oVirt runs as a "
-"non-root user)."
+"which can be a problem if the file is owned by root (oVirt runs as a non-"
+"root user)."
 msgstr ""
 "oVirt nodrošina grafisku lietotāja saskarni importēšanai no OVA failiem, kas "
 "izmanto šo metodi.  Tai nepieciešams, lai oVirt varētu piekļūt OVA failam, "
@@ -3130,8 +3185,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:444
 msgid ""
-"The suggested workaround is to copy the OVA to a public directory such as "
-"F</var/tmp> before doing the import and perhaps change the user and group "
+"The suggested workaround is to copy the OVA to a public directory such as F</"
+"var/tmp> before doing the import and perhaps change the user and group "
 "ownership of the file."
 msgstr ""
 "Ieteicamais apiešanas risinājums ir pirms importēšanas nokopēt OVA publiskā "
@@ -3145,7 +3200,10 @@ msgstr "Plašāku informāciju skatiet šajās saitēs:"
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:454
-msgid "L<https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/html-single/virtual_machine_management_guide/index#Importing_a_virtual_machine_from_a_host>"
+msgid ""
+"L<https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/"
+"html-single/virtual_machine_management_guide/"
+"index#Importing_a_virtual_machine_from_a_host>"
 msgstr ""
 "L<https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/"
 "html-single/virtual_machine_management_guide/"
@@ -3238,11 +3296,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:493
 msgid ""
-"The user's password must be supplied in a local file using the separate "
-"I<-ip> parameter."
+"The user's password must be supplied in a local file using the separate I<-"
+"ip> parameter."
 msgstr ""
-"Lietotāja parole jānorāda lokālā failā, izmantojot atsevišķu parametru I<-ip>"
-"."
+"Lietotāja parole jānorāda lokālā failā, izmantojot atsevišķu parametru I<-"
+"ip>."
 
 #. type: =item
 #: docs/virt-v2v-input-vmware.pod:496
@@ -3266,7 +3324,8 @@ msgstr "ir datu centra nosaukums."
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:504
-msgid "If the name contains a space, replace it with the URI-escape code C<%20>."
+msgid ""
+"If the name contains a space, replace it with the URI-escape code C<%20>."
 msgstr "Ja nosaukumā ir atstarpe, aizstājiet to ar URI atsoļa kodu C<%20>."
 
 #. type: =item
@@ -3300,7 +3359,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:518
-msgid "For full details of libvirt URIs, see: L<http://libvirt.org/drvesx.html>"
+msgid ""
+"For full details of libvirt URIs, see: L<http://libvirt.org/drvesx.html>"
 msgstr ""
 "Pilnu informāciju par libvirt URI skatiet: L<http://libvirt.org/drvesx.html>"
 
@@ -3351,16 +3411,14 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:569
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
 " </domain>\n"
 "\n"
 msgstr ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
@@ -3408,15 +3466,13 @@ msgstr "Lai importētu konkrētu viesi no vCenter Server, izpildiet:"
 #: docs/virt-v2v-input-vmware.pod:590
 #, no-wrap
 msgid ""
-" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"\\\n"
+" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' \\\n"
 "   -ip passwordfile \\\n"
 "   \"Windows 2003\" \\\n"
 "   -o local -os /var/tmp\n"
 "\n"
 msgstr ""
-" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"\\\n"
+" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' \\\n"
 "   -ip passwordfile \\\n"
 "   \"Windows 2003\" \\\n"
 "   -o local -os /var/tmp\n"
@@ -3424,7 +3480,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:595
-msgid "where C<Windows 2003> is the name of the guest (which must be shut down)."
+msgid ""
+"where C<Windows 2003> is the name of the guest (which must be shut down)."
 msgstr "kur C<Windows 2003> ir viesa nosaukums (viesim jābūt izslēgtam)."
 
 #. type: textblock
@@ -3446,10 +3503,10 @@ msgstr "vCenter: loma, kas nav administratora"
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:604
 msgid ""
-"Instead of using the vCenter Administrator role, you can create a custom "
-"non-administrator role to perform the conversion.  You will however need "
-"enable the following permissions (or as many as are available, older "
-"versions of VMware were missing some of these settings):"
+"Instead of using the vCenter Administrator role, you can create a custom non-"
+"administrator role to perform the conversion.  You will however need enable "
+"the following permissions (or as many as are available, older versions of "
+"VMware were missing some of these settings):"
 msgstr ""
 "vCenter administratora lomas vietā pārveidošanas veikšanai varat izveidot "
 "pielāgotu lomu, kas nav administratora.  Tomēr būs jāiespējo šādas atļaujas "
@@ -3658,11 +3715,10 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:690
 msgid ""
-"(You may need to enable debugging with ‘virt-v2v -v -x’ to see this "
-"message)."
+"(You may need to enable debugging with ‘virt-v2v -v -x’ to see this message)."
 msgstr ""
-"(Lai redzētu šo ziņojumu, iespējams, jāiespējo atkļūdošana ar ‘virt-v2v -v -x"
-"’.)"
+"(Lai redzētu šo ziņojumu, iespējams, jāiespējo atkļūdošana ar ‘virt-v2v -v "
+"-x’.)"
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:693
@@ -3672,8 +3728,8 @@ msgid ""
 "instead of C<vpx://11.22.33.44/...>"
 msgstr ""
 "To var izraisīt IP adreses izmantošana vCenter servera pilnībā kvalificētā "
-"DNS domēna nosaukuma vietā, t. i., izmantojiet C<vpx://vcenter.example.com/"
-"...>, nevis C<vpx://11.22.33.44/...>"
+"DNS domēna nosaukuma vietā, t. i., izmantojiet C<vpx://"
+"vcenter.example.com/...>, nevis C<vpx://11.22.33.44/...>"
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:697
@@ -3702,16 +3758,17 @@ msgstr "vCenter: \"Out of HTTP sessions: Limited to ...\""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:707
 msgid ""
-"VMware vCenter appears to limit HTTP sessions and in some circumstances "
-"virt-v2v may exceed this number.  You can adjust or remove the limit by "
-"editing F</etc/vmware-vpx/vpxd.cfg> on the vCenter server.  Increase the "
+"VMware vCenter appears to limit HTTP sessions and in some circumstances virt-"
+"v2v may exceed this number.  You can adjust or remove the limit by editing "
+"F</etc/vmware-vpx/vpxd.cfg> on the vCenter server.  Increase the "
 "C<E<lt>maxSessionCountE<gt>> field, or set it to C<0> which makes it "
 "unlimited:"
 msgstr ""
 "Šķiet, ka VMware vCenter ierobežo HTTP sesijas, un dažos apstākļos virt-v2v "
 "var šo skaitu pārsniegt.  Ierobežojumu var pielāgot vai noņemt, rediģējot F</"
-"etc/vmware-vpx/vpxd.cfg> vCenter serverī.  Palieliniet lauku C<E<lt>"
-"maxSessionCountE<gt>> vai iestatiet to uz C<0>, kas padara to neierobežotu:"
+"etc/vmware-vpx/vpxd.cfg> vCenter serverī.  Palieliniet lauku "
+"C<E<lt>maxSessionCountE<gt>> vai iestatiet to uz C<0>, kas padara to "
+"neierobežotu:"
 
 #. type: verbatim
 #: docs/virt-v2v-input-vmware.pod:713
@@ -3800,9 +3857,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-xen.pod:26
 msgid ""
-"If you are not using password authentication, an alternative is to use "
-"ssh-agent, and add your ssh public key to F</root/.ssh/authorized_keys> (on "
-"the Xen host).  After doing this, you should check that passwordless access "
+"If you are not using password authentication, an alternative is to use ssh-"
+"agent, and add your ssh public key to F</root/.ssh/authorized_keys> (on the "
+"Xen host).  After doing this, you should check that passwordless access "
 "works from the virt-v2v server to the Xen host.  For example:"
 msgstr ""
 "Ja neizmantojat paroles autentifikāciju, alternatīva ir izmantot ssh-agent "
@@ -3857,10 +3914,10 @@ msgstr ""
 #: docs/virt-v2v-input-xen.pod:51
 msgid ""
 "(C<PubkeyAcceptedKeyTypes> and C<PubkeyAcceptedAlgorithms> have identical "
-"meaning; the former is the old option name, the latter is the new "
-"one. Virt-v2v uses both C<libssh> and C<ssh> when converting a guest from "
-"Xen, and on some operating systems, C<libssh> and C<ssh> may not both accept "
-"the same option variant.)"
+"meaning; the former is the old option name, the latter is the new one. Virt-"
+"v2v uses both C<libssh> and C<ssh> when converting a guest from Xen, and on "
+"some operating systems, C<libssh> and C<ssh> may not both accept the same "
+"option variant.)"
 msgstr ""
 "(C<PubkeyAcceptedKeyTypes> un C<PubkeyAcceptedAlgorithms> nozīme ir "
 "identiska; pirmais ir vecais opcijas nosaukums, otrais — jaunais. Virt-v2v, "
@@ -4020,8 +4077,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-xen.pod:112
 msgid ""
-"where C<rhel49-x86_64-pv> is the name of the guest (which must be shut "
-"down)."
+"where C<rhel49-x86_64-pv> is the name of the guest (which must be shut down)."
 msgstr "kur C<rhel49-x86_64-pv> ir viesa nosaukums (viesim jābūt izslēgtam)."
 
 #. type: =head2
@@ -4166,8 +4222,8 @@ msgstr "B<-os> C<POOL>"
 #: docs/virt-v2v-output-local.pod:28
 msgid ""
 "This converts the guest to a libvirt directory pool call C<POOL>, and "
-"instantiates the guest in libvirt (but does not start it running).  See "
-"L</OUTPUT TO LIBVIRT> below."
+"instantiates the guest in libvirt (but does not start it running).  See L</"
+"OUTPUT TO LIBVIRT> below."
 msgstr ""
 "Tas pārveido viesi libvirt direktoriju pūlā C<POOL> un instancē viesi "
 "libvirt (bet nepalaiž to).  Skatiet L</IZVADE UZ LIBVIRT> tālāk."
@@ -4175,8 +4231,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-local.pod:32
 msgid ""
-"I<-o libvirt> is the default if no I<-o> option is given, so you can omit "
-"it."
+"I<-o libvirt> is the default if no I<-o> option is given, so you can omit it."
 msgstr ""
 "I<-o libvirt> ir noklusējums, ja opcija I<-o> nav norādīta, tāpēc to var "
 "izlaist."
@@ -4264,8 +4319,8 @@ msgstr "IZVADE UZ LIBVIRT"
 #. type: textblock
 #: docs/virt-v2v-output-local.pod:66
 msgid ""
-"The I<-o libvirt> option lets you upload the converted guest to a "
-"libvirt-managed host.  There are several limitations:"
+"The I<-o libvirt> option lets you upload the converted guest to a libvirt-"
+"managed host.  There are several limitations:"
 msgstr ""
 "Opcija I<-o libvirt> ļauj augšupielādēt pārveidoto viesi libvirt pārvaldītā "
 "resursdatorā.  Ir vairāki ierobežojumi:"
@@ -4396,9 +4451,9 @@ msgid ""
 "C<type='volume'>, and the C<E<lt>sourceE<gt>> element must be changed to "
 "include C<pool> and C<volume> attributes:"
 msgstr ""
-"un mainiet divas lietas: atribūts C<type='file'> jāmaina uz C<type='volume'>"
-", un elements C<E<lt>sourceE<gt>> jāmaina, lai ietvertu atribūtus C<pool> un "
-"C<volume>:"
+"un mainiet divas lietas: atribūts C<type='file'> jāmaina uz "
+"C<type='volume'>, un elements C<E<lt>sourceE<gt>> jāmaina, lai ietvertu "
+"atribūtus C<pool> un C<volume>:"
 
 #. type: verbatim
 #: docs/virt-v2v-output-local.pod:129
@@ -4435,7 +4490,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:3
-msgid "virt-v2v-output-openstack - Using virt-v2v to convert guests to OpenStack"
+msgid ""
+"virt-v2v-output-openstack - Using virt-v2v to convert guests to OpenStack"
 msgstr ""
 "virt-v2v-output-openstack - virt-v2v izmantošana viesu pārveidošanai uz "
 "OpenStack"
@@ -4534,9 +4590,9 @@ msgid ""
 "really know what you are doing.  ')"
 msgstr ""
 "Šī ir vecā augšupielādes metode uz Glance.  Diemžēl Glance nav īsti "
-"piemērots pārveidotu viesu glabāšanai (jo virt-v2v strādā ar „mājdzīvniekiem"
-"”, nevis veidņotiem „ganāmpulkiem”), tāpēc šī metode nav ieteicama, ja vien "
-"tiešām nezināt, ko darāt.  ')"
+"piemērots pārveidotu viesu glabāšanai (jo virt-v2v strādā ar "
+"„mājdzīvniekiem”, nevis veidņotiem „ganāmpulkiem”), tāpēc šī metode nav "
+"ieteicama, ja vien tiešām nezināt, ko darāt.  ')"
 
 #. type: =head1
 #: docs/virt-v2v-output-openstack.pod:50
@@ -4559,8 +4615,7 @@ msgid ""
 "When virt-v2v is converting to OpenStack, it is unusual in that virt-v2v "
 "B<must> be running inside a virtual machine running on top of the OpenStack "
 "overcloud.  This virtual machine is called the \"conversion appliance\".  "
-"Note this virtual machine is unrelated to the guest which is being "
-"converted."
+"Note this virtual machine is unrelated to the guest which is being converted."
 msgstr ""
 "Kad virt-v2v pārveido uz OpenStack, tas ir neparasti ar to, ka virt-v2v "
 "B<jādarbojas> virtuālajā mašīnā, kas darbojas virs OpenStack overcloud.  Šo "
@@ -4720,9 +4775,9 @@ msgstr ""
 msgid ""
 "If you need to copy F<overcloudrc> to another machine, check if it "
 "references the C<OS_CLOUD> environment variable.  If so, you may have to "
-"copy the F<clouds.yaml> file from F</etc/openstack/> or "
-"F<$HOME/.config/openstack/> to the other machine as well.  See the section "
-"\"CLOUD CONFIGURATION\" in the openstack CLI manual."
+"copy the F<clouds.yaml> file from F</etc/openstack/> or F<$HOME/.config/"
+"openstack/> to the other machine as well.  See the section \"CLOUD "
+"CONFIGURATION\" in the openstack CLI manual."
 msgstr ""
 "Ja F<overcloudrc> jākopē uz citu datoru, pārbaudiet, vai tas atsaucas uz "
 "vides mainīgo C<OS_CLOUD>.  Ja tā, uz otru datoru, iespējams, jākopē arī "
@@ -4738,8 +4793,8 @@ msgstr "OpenStack: darbība kā root"
 #: docs/virt-v2v-output-openstack.pod:123
 msgid ""
 "Because virt-v2v must access Cinder volumes which are presented as F</dev> "
-"devices to the conversion appliance, virt-v2v must usually run as root in "
-"I<-o openstack> mode."
+"devices to the conversion appliance, virt-v2v must usually run as root in I<-"
+"o openstack> mode."
 msgstr ""
 "Tā kā virt-v2v jāpiekļūst Cinder sējumiem, kas pārveidošanas palīgsistēmai "
 "tiek piedāvāti kā F</dev> ierīces, režīmā I<-o openstack> virt-v2v parasti "
@@ -4909,7 +4964,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:185
-msgid "The following options are B<not> supported with OpenStack: I<-oa>, I<-of>."
+msgid ""
+"The following options are B<not> supported with OpenStack: I<-oa>, I<-of>."
 msgstr "Ar OpenStack B<netiek> atbalstītas šādas opcijas: I<-oa>, I<-of>."
 
 #. type: =head1
@@ -4934,8 +4990,8 @@ msgstr "Lai izvadītu uz OpenStack Glance, izmantojiet opciju I<-o glance>."
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:197
 msgid ""
-"This runs the L<glance(1)> CLI program which must be installed on the "
-"virt-v2v conversion host.  For authentication to work, you will need to set "
+"This runs the L<glance(1)> CLI program which must be installed on the virt-"
+"v2v conversion host.  For authentication to work, you will need to set "
 "C<OS_*> environment variables.  See L</OpenStack: Authentication> above."
 msgstr ""
 "Tas izpilda CLI programmu L<glance(1)>, kurai jābūt instalētai virt-v2v "
@@ -5006,8 +5062,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:230
 msgid ""
-"L<virt-v2v(1)>, ifelse(ENABLE_GLANCE, yes, L<glance(1)>,)  "
-"L<https://docs.openstack.org/python-openstackclient/latest/cli/man/openstack.html>."
+"L<virt-v2v(1)>, ifelse(ENABLE_GLANCE, yes, L<glance(1)>,)  L<https://"
+"docs.openstack.org/python-openstackclient/latest/cli/man/openstack.html>."
 msgstr ""
 "L<virt-v2v(1)>, ifelse(ENABLE_GLANCE, yes, L<glance(1)>,)  L<https://"
 "docs.openstack.org/python-openstackclient/latest/cli/man/openstack.html>."
@@ -5122,10 +5178,10 @@ msgid ""
 "form) or if you have already NFS-mounted it somewhere specify the path to "
 "the mountpoint as I<-os /path>."
 msgstr ""
-"Šī ir vecā metode augšupielādei uz oVirt caur eksporta krātuves domēnu (ESD)"
-".  ESD var piekļūt caur NFS (izmantojot formu I<-os esd:/path>), vai, ja tas "
-"jau ir kaut kur montēts caur NFS, norādiet ceļu uz montēšanas punktu kā I<-"
-"os /path>."
+"Šī ir vecā metode augšupielādei uz oVirt caur eksporta krātuves domēnu "
+"(ESD).  ESD var piekļūt caur NFS (izmantojot formu I<-os esd:/path>), vai, "
+"ja tas jau ir kaut kur montēts caur NFS, norādiet ceļu uz montēšanas punktu "
+"kā I<-os /path>."
 
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:50
@@ -5179,9 +5235,9 @@ msgstr "I<-oc> C<https://ovirt-engine.example.com/ovirt-engine/api>"
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:72
 msgid ""
-"The URL of the REST API which is usually the server name with "
-"C</ovirt-engine/api> appended, but might be different if you installed oVirt "
-"Engine on a different path."
+"The URL of the REST API which is usually the server name with C</ovirt-"
+"engine/api> appended, but might be different if you installed oVirt Engine "
+"on a different path."
 msgstr ""
 "REST API URL, kas parasti ir servera nosaukums ar pievienotu C</ovirt-engine/"
 "api>, bet var atšķirties, ja oVirt Engine instalējāt citā ceļā."
@@ -5204,7 +5260,8 @@ msgstr "I<-of raw>"
 
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:83
-msgid "Currently you must use I<-of raw> and you cannot use I<-oa preallocated>."
+msgid ""
+"Currently you must use I<-of raw> and you cannot use I<-oa preallocated>."
 msgstr "Pašlaik jāizmanto I<-of raw>, un nevar izmantot I<-oa preallocated>."
 
 #. type: textblock
@@ -5247,8 +5304,8 @@ msgstr "I<-oo ovirt-cafile=>F<ca.pem>"
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:100
 msgid ""
-"The F<ca.pem> file (Certificate Authority), copied from "
-"F</etc/pki/ovirt-engine/ca.pem> on the oVirt engine."
+"The F<ca.pem> file (Certificate Authority), copied from F</etc/pki/ovirt-"
+"engine/ca.pem> on the oVirt engine."
 msgstr ""
 "Fails F<ca.pem> (sertificēšanas iestāde), kas nokopēts no F</etc/pki/ovirt-"
 "engine/ca.pem> oVirt engine."
@@ -5343,8 +5400,8 @@ msgstr "IZVADE UZ EKSPORTA KRĀTUVES DOMĒNU"
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:146
 msgid ""
-"This section only applies to the I<-o ovirt> output mode.  If you use "
-"virt-v2v from the oVirt user interface, then behind the scenes the import is "
+"This section only applies to the I<-o ovirt> output mode.  If you use virt-"
+"v2v from the oVirt user interface, then behind the scenes the import is "
 "managed by VDSM using the I<-o vdsm> output mode (which end users should not "
 "try to use directly)."
 msgstr ""
@@ -5359,9 +5416,9 @@ msgid ""
 "You have to specify I<-o ovirt> and an I<-os> option that points to the "
 "oVirt Export Storage Domain.  You can either specify the NFS server and "
 "mountpoint, eg. S<C<-os ovirt-storage:/ovirt/export>>, or you can mount that "
-"first and point to the directory where it is mounted, eg. S<C<-os "
-"/tmp/mnt>>.  Be careful not to point to the Data Storage Domain by accident "
-"as that will not work."
+"first and point to the directory where it is mounted, eg. S<C<-os /tmp/"
+"mnt>>.  Be careful not to point to the Data Storage Domain by accident as "
+"that will not work."
 msgstr ""
 "Jānorāda I<-o ovirt> un opcija I<-os>, kas norāda uz oVirt eksporta krātuves "
 "domēnu.  Varat norādīt NFS serveri un montēšanas punktu, piem., S<C<-os "
@@ -5659,9 +5716,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:51
 msgid ""
-"Check RHV cluster exists before trying to convert when using I<-o "
-"rhv-upload> mode.  Also allows us to detect and reject various other "
-"conditions early.  (Pino Toscano)."
+"Check RHV cluster exists before trying to convert when using I<-o rhv-"
+"upload> mode.  Also allows us to detect and reject various other conditions "
+"early.  (Pino Toscano)."
 msgstr ""
 "Režīmā I<-o rhv-upload> pirms pārveidošanas mēģinājuma pārbaudīt, vai RHV "
 "klasteris eksistē.  Tas ļauj arī agri konstatēt un noraidīt dažādus citus "
@@ -5887,11 +5944,10 @@ msgstr "Iekšējā darbība"
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:128
 msgid ""
-"When converting SUSE guests, always try to install QXL driver (Mike "
-"Latimer)."
+"When converting SUSE guests, always try to install QXL driver (Mike Latimer)."
 msgstr ""
-"Pārveidojot SUSE viesus, vienmēr mēģināt instalēt QXL draiveri (Mike Latimer)"
-"."
+"Pārveidojot SUSE viesus, vienmēr mēģināt instalēt QXL draiveri (Mike "
+"Latimer)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:131
@@ -5950,8 +6006,10 @@ msgstr "L<https://bugzilla.redhat.com/1791257>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:155
-msgid "update-crypto-policies command example is incorrect in virt-v2v-input-xen"
-msgstr "update-crypto-policies komandas piemērs virt-v2v-input-xen ir nepareizs"
+msgid ""
+"update-crypto-policies command example is incorrect in virt-v2v-input-xen"
+msgstr ""
+"update-crypto-policies komandas piemērs virt-v2v-input-xen ir nepareizs"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-1.42.pod:157
@@ -5971,8 +6029,8 @@ msgstr "L<https://bugzilla.redhat.com/1785528>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:163
 msgid ""
-"Should remove info about \"Remove VMware tools from Windows guests\" in "
-"virt-v2v-input-vmware man page"
+"Should remove info about \"Remove VMware tools from Windows guests\" in virt-"
+"v2v-input-vmware man page"
 msgstr ""
 "Jānoņem informācija par „Remove VMware tools from Windows guests” virt-v2v-"
 "input-vmware rokasgrāmatas lapā"
@@ -6009,8 +6067,8 @@ msgstr "L<https://bugzilla.redhat.com/1723305>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:175
 msgid ""
-"Delete info \"export PATH=/path/to/nbdkit-1.1.x:$PATH\" in "
-"virt-v2v-input-vmware manual page"
+"Delete info \"export PATH=/path/to/nbdkit-1.1.x:$PATH\" in virt-v2v-input-"
+"vmware manual page"
 msgstr ""
 "Dzēst informāciju „export PATH=/path/to/nbdkit-1.1.x:$PATH” virt-v2v-input-"
 "vmware rokasgrāmatas lapā"
@@ -6191,7 +6249,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:10
-msgid "No release notes were published for 1.44, so that release is covered here."
+msgid ""
+"No release notes were published for 1.44, so that release is covered here."
 msgstr ""
 "Versijai 1.44 laidiena piezīmes netika publicētas, tāpēc tā aptverta šeit."
 
@@ -6251,8 +6310,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:41
 msgid ""
-"There is a new L<virt-v2v-in-place(1)> tool which replaces the existing "
-"virt-v2v I<--in-place> option."
+"There is a new L<virt-v2v-in-place(1)> tool which replaces the existing virt-"
+"v2v I<--in-place> option."
 msgstr ""
 "Ir jauns rīks L<virt-v2v-in-place(1)>, kas aizstāj esošo virt-v2v opciju I<--"
 "in-place>."
@@ -6282,11 +6341,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:52
 msgid ""
-"The following command line options were removed: I<--print-estimate>, "
-"I<--debug-overlays>, I<--no-copy>."
+"The following command line options were removed: I<--print-estimate>, I<--"
+"debug-overlays>, I<--no-copy>."
 msgstr ""
-"Noņemtas šādas komandrindas opcijas: I<--print-estimate>, I<--debug-overlays>"
-", I<--no-copy>."
+"Noņemtas šādas komandrindas opcijas: I<--print-estimate>, I<--debug-"
+"overlays>, I<--no-copy>."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:55
@@ -6430,8 +6489,8 @@ msgstr ""
 #: docs/virt-v2v-release-notes-2.0.pod:105
 msgid ""
 "When virt-v2v prints messages to a pipe or file it no longer wraps them, "
-"making parsing simpler.  You can enable wrapping in this mode using "
-"I<--wrap> (Laszlo Ersek)."
+"making parsing simpler.  You can enable wrapping in this mode using I<--"
+"wrap> (Laszlo Ersek)."
 msgstr ""
 "Kad virt-v2v drukā ziņojumus kanālā vai failā, tas tos vairs neaplauž, "
 "vienkāršojot parsēšanu.  Šajā režīmā aplaušanu var iespējot ar I<--wrap> "
@@ -6548,8 +6607,8 @@ msgid ""
 "'model='virtio-transitional' is wrongly added when converting windows guest "
 "to local by rhel9 v2v"
 msgstr ""
-"rhel9 v2v, pārveidojot windows viesi uz lokālu, kļūdaini pievieno „"
-"model='virtio-transitional'”"
+"rhel9 v2v, pārveidojot windows viesi uz lokālu, kļūdaini pievieno "
+"„model='virtio-transitional'”"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.0.pod:162
@@ -6602,7 +6661,8 @@ msgstr "L<https://bugzilla.redhat.com/2039255>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:180
-msgid "Conversion performance is not good when convert guest by modular virt-v2v"
+msgid ""
+"Conversion performance is not good when convert guest by modular virt-v2v"
 msgstr ""
 "Pārveidošanas veiktspēja nav laba, pārveidojot viesi ar modulāro virt-v2v"
 
@@ -6690,8 +6750,8 @@ msgstr "L<https://bugzilla.redhat.com/1994984>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:208
 msgid ""
-"virt-v2v can't convert bitblocker windows guest with libguestfs error: "
-"/dev/mapper/cryptsda: No such file or directory"
+"virt-v2v can't convert bitblocker windows guest with libguestfs error: /dev/"
+"mapper/cryptsda: No such file or directory"
 msgstr ""
 "virt-v2v nevar pārveidot bitblocker windows viesi ar libguestfs kļūdu: /dev/"
 "mapper/cryptsda: No such file or directory"
@@ -6754,7 +6814,8 @@ msgstr "L<https://bugzilla.redhat.com/1967941>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:228
-msgid "virt-v2v can't install qemu-guest-agent for rhel9 guest during conversion"
+msgid ""
+"virt-v2v can't install qemu-guest-agent for rhel9 guest during conversion"
 msgstr ""
 "virt-v2v pārveidošanas laikā nevar instalēt qemu-guest-agent rhel9 viesim"
 
@@ -6786,8 +6847,8 @@ msgstr "L<https://bugzilla.redhat.com/1960087>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:240
 msgid ""
-"v2v import from vCenter fails when using interactive password because "
-"cookie-script tries to be interactive"
+"v2v import from vCenter fails when using interactive password because cookie-"
+"script tries to be interactive"
 msgstr ""
 "v2v importēšana no vCenter neizdodas, izmantojot interaktīvu paroli, jo "
 "cookie-script mēģina būt interaktīvs"
@@ -6907,7 +6968,8 @@ msgstr "L<https://bugzilla.redhat.com/1872100>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:276
-msgid "Should correct info about 'UEFI on OpenStack' in virt-v2v-support man page"
+msgid ""
+"Should correct info about 'UEFI on OpenStack' in virt-v2v-support man page"
 msgstr ""
 "Jālabo informācija par „UEFI on OpenStack” virt-v2v-support rokasgrāmatas "
 "lapā"
@@ -6934,8 +6996,8 @@ msgstr "L<https://bugzilla.redhat.com/1871754>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:284
 msgid ""
-"RFE: Should clarify which file is correct authentication file for "
-"openstack/glance conversion in virt-v2v-output-openstack man page"
+"RFE: Should clarify which file is correct authentication file for openstack/"
+"glance conversion in virt-v2v-output-openstack man page"
 msgstr ""
 "RFE: virt-v2v-output-openstack rokasgrāmatas lapā jāprecizē, kurš fails ir "
 "pareizais autentifikācijas fails openstack/glance pārveidošanai"
@@ -6989,7 +7051,8 @@ msgstr "L<https://bugzilla.redhat.com/1854275>"
 #: docs/virt-v2v-release-notes-2.0.pod:300
 #: docs/virt-v2v-release-notes-2.2.pod:261
 #: docs/virt-v2v-release-notes-2.6.pod:102
-msgid "document that vmx+ssh \"-ip\" auth doesn't cover ssh / scp shell commands"
+msgid ""
+"document that vmx+ssh \"-ip\" auth doesn't cover ssh / scp shell commands"
 msgstr ""
 "dokumentēt, ka vmx+ssh „-ip” autentifikācija neattiecas uz ssh / scp čaulas "
 "komandām"
@@ -7001,7 +7064,8 @@ msgstr "L<https://bugzilla.redhat.com/1842440>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:304
-msgid "nbdkit cannot read the password interactively when started from virt-v2v"
+msgid ""
+"nbdkit cannot read the password interactively when started from virt-v2v"
 msgstr "nbdkit nevar nolasīt paroli interaktīvi, ja palaists no virt-v2v"
 
 #. type: =item
@@ -7165,11 +7229,11 @@ msgstr "Jaunais veids, kā parsēt OVF no VMware izveidota OVA, neizdodas."
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:362
 msgid ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, "
-"L<guestfs-release-notes-1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-"
+"notes-1.40(1)>."
 msgstr ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-notes-"
-"1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-"
+"notes-1.40(1)>."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:368
@@ -7284,8 +7348,8 @@ msgid ""
 "C<E<lt>windows_group_policy/E<gt>> elements respectively."
 msgstr ""
 "L<virt-v2v-inspector(1)> tagad nosaka Windows pretvīrusu programmu un grupas "
-"politiku un, ja atrastas, pievieno attiecīgi elementus C<E<lt>"
-"windows_antivirus/E<gt>> un C<E<lt>windows_group_policy/E<gt>>."
+"politiku un, ja atrastas, pievieno attiecīgi elementus "
+"C<E<lt>windows_antivirus/E<gt>> un C<E<lt>windows_group_policy/E<gt>>."
 
 #. type: =head2
 #: docs/virt-v2v-release-notes-2.10.pod:50
@@ -7459,8 +7523,8 @@ msgid ""
 "Files\\Guestfs>>, it is now created read-only for non-Administrator accounts "
 "(Cole Robinson)."
 msgstr ""
-"Windows viesu pārveidošanas laikā, ja jāizveido S<F<C:\\Program Files\\G"
-"uestfs>>, tā tagad tiek izveidota tikai lasāma kontiem, kas nav "
+"Windows viesu pārveidošanas laikā, ja jāizveido S<F<C:\\Program "
+"Files\\Guestfs>>, tā tagad tiek izveidota tikai lasāma kontiem, kas nav "
 "administratora (Cole Robinson)."
 
 #. type: textblock
@@ -7476,7 +7540,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:138
-msgid "Handle .vmdk files in subdirectories on the ESXi server (thanks Ming Xie)."
+msgid ""
+"Handle .vmdk files in subdirectories on the ESXi server (thanks Ming Xie)."
 msgstr ""
 "Apstrādāt .vmdk failus ESXi servera apakšdirektorijās (paldies Ming Xie)."
 
@@ -7543,9 +7608,9 @@ msgstr "C<./configure> izvade ir iekrāsota."
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:165
 msgid ""
-"New configure I<--disable-block-driver>, I<--disable-glance>, "
-"I<--disable-ovirt> and I<--disable-xen> options allowing you to disable "
-"those features at compile time."
+"New configure I<--disable-block-driver>, I<--disable-glance>, I<--disable-"
+"ovirt> and I<--disable-xen> options allowing you to disable those features "
+"at compile time."
 msgstr ""
 "Jaunas configure opcijas I<--disable-block-driver>, I<--disable-glance>, I<--"
 "disable-ovirt> un I<--disable-xen>, kas ļauj atspējot šos līdzekļus "
@@ -7656,7 +7721,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-108991>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:217
-msgid "RFE: Set boot order for Linux BIOS guests based on grub location [rhel-10.1]"
+msgid ""
+"RFE: Set boot order for Linux BIOS guests based on grub location [rhel-10.1]"
 msgstr ""
 "RFE: iestatīt sāknēšanas secību Linux BIOS viesiem, pamatojoties uz grub "
 "atrašanās vietu [rhel-10.1]"
@@ -7670,8 +7736,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-110742>"
 #: docs/virt-v2v-release-notes-2.10.pod:222
 msgid "RFE: Set boot order for guests in -o kubevirt output mode [rhel-10.1]"
 msgstr ""
-"RFE: iestatīt sāknēšanas secību viesiem izvades režīmā -o kubevirt [rhel-"
-"10.1]"
+"RFE: iestatīt sāknēšanas secību viesiem izvades režīmā -o kubevirt "
+"[rhel-10.1]"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.10.pod:224
@@ -7735,7 +7801,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-90175>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:247
-msgid "Should remove floppy device for the guest after v2v conversion [rhel-10.2]"
+msgid ""
+"Should remove floppy device for the guest after v2v conversion [rhel-10.2]"
 msgstr "Pēc v2v pārveidošanas viesim jānoņem disketes ierīce [rhel-10.2]"
 
 #. type: =item
@@ -7770,8 +7837,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-99745>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:261
 msgid ""
-"Improve info about guest must not be running or must be shut down in "
-"virt-v2v related man page [rhel-10.1]"
+"Improve info about guest must not be running or must be shut down in virt-"
+"v2v related man page [rhel-10.1]"
 msgstr ""
 "Uzlabot informāciju par to, ka viesis nedrīkst darboties vai jābūt "
 "izslēgtam, ar virt-v2v saistītajās rokasgrāmatas lapās [rhel-10.1]"
@@ -7913,9 +7980,9 @@ msgid ""
 "of local disks.  This allows more flexible conversions such as converting "
 "from xz-compressed images."
 msgstr ""
-"Ievades metode I<-i disk> tagad ļauj lokālu disku vietā izmantot C<nbd://"
-"...> URI.  Tas ļauj elastīgāk pārveidot, piemēram, no ar xz saspiestiem "
-"attēliem."
+"Ievades metode I<-i disk> tagad ļauj lokālu disku vietā izmantot "
+"C<nbd://...> URI.  Tas ļauj elastīgāk pārveidot, piemēram, no ar xz "
+"saspiestiem attēliem."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:39
@@ -8002,8 +8069,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:75
 msgid ""
-"Immutable F</etc/resolv.conf> no longer prevents conversion (Srihari "
-"Parimi)."
+"Immutable F</etc/resolv.conf> no longer prevents conversion (Srihari Parimi)."
 msgstr ""
 "Nemaināms F</etc/resolv.conf> vairs neliedz pārveidošanu (Srihari Parimi)."
 
@@ -8014,7 +8080,8 @@ msgstr "Ievērot cgroup v2 CPU ierobežojumus (Susant Sahani)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:80
-msgid "Fix output filenames if guest name contains C</> character (Susant Sahani)."
+msgid ""
+"Fix output filenames if guest name contains C</> character (Susant Sahani)."
 msgstr ""
 "Izlaboti izvades failu nosaukumi, ja viesa nosaukums satur rakstzīmi C</> "
 "(Susant Sahani)."
@@ -8310,8 +8377,7 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-178556>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:193
 msgid ""
-"Use bind mount to overwrite /sysroot/etc/resolv.conf during \"sh\" "
-"operations"
+"Use bind mount to overwrite /sysroot/etc/resolv.conf during \"sh\" operations"
 msgstr ""
 "„sh” darbību laikā izmantot piesaistes montēšanu, lai pārrakstītu /sysroot/"
 "etc/resolv.conf"
@@ -8323,7 +8389,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-184508>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:197
-msgid "Set boot disk index for guests in virt-v2v-in-place / inspection XML output"
+msgid ""
+"Set boot disk index for guests in virt-v2v-in-place / inspection XML output"
 msgstr ""
 "Iestatīt viesu sāknēšanas diska indeksu virt-v2v-in-place / inspicēšanas XML "
 "izvadē"
@@ -8502,9 +8569,9 @@ msgstr "Virt-v2v 2.2.0 tika izlaists S<B<Tuesday 10 January 2023>>."
 msgid ""
 "When running virt-v2v as root, NBD Unix domain sockets in the v2v directory "
 "were openable by any user.  We now set the directory owner so only qemu can "
-"access the sockets.  See: "
-"https://bugzilla.redhat.com/show_bug.cgi?id=2066773 (thanks Xiaodai Wang, "
-"S<Dr David Gilbert>, Daniel Berrangé, Laszlo Ersek)."
+"access the sockets.  See: https://bugzilla.redhat.com/show_bug.cgi?"
+"id=2066773 (thanks Xiaodai Wang, S<Dr David Gilbert>, Daniel Berrangé, "
+"Laszlo Ersek)."
 msgstr ""
 "Izpildot virt-v2v kā root, NBD Unix domēna ligzdas v2v direktorijā varēja "
 "atvērt jebkurš lietotājs.  Tagad iestatām direktorijas īpašnieku tā, ka "
@@ -8591,8 +8658,8 @@ msgstr ""
 #: docs/virt-v2v-release-notes-2.2.pod:51
 msgid "Reject guests with snapshots when using -i vmx -it ssh (Laszlo Ersek)."
 msgstr ""
-"Noraidīt viesus ar momentuzņēmumiem, izmantojot -i vmx -it ssh (Laszlo Ersek)"
-"."
+"Noraidīt viesus ar momentuzņēmumiem, izmantojot -i vmx -it ssh (Laszlo "
+"Ersek)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:53
@@ -8615,9 +8682,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:59
 msgid ""
-"Rewrite device mapping in I<-o qemu> mode, removing some strange / "
-"non-existent cases like SCSI floppies.  This should result in more "
-"consistent device layout when using this mode (Laszlo Ersek)."
+"Rewrite device mapping in I<-o qemu> mode, removing some strange / non-"
+"existent cases like SCSI floppies.  This should result in more consistent "
+"device layout when using this mode (Laszlo Ersek)."
 msgstr ""
 "Pārrakstīta ierīču kartēšana režīmā I<-o qemu>, noņemot dažus dīvainus / "
 "neeksistējošus gadījumus, piemēram, SCSI disketes.  Tam vajadzētu nodrošināt "
@@ -8625,7 +8692,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:63
-msgid "Remove more left over open-vm-tools packages from Linux guests (Tim Kent)."
+msgid ""
+"Remove more left over open-vm-tools packages from Linux guests (Tim Kent)."
 msgstr ""
 "No Linux viesiem noņemts vairāk pāri palikušo open-vm-tools pakotņu (Tim "
 "Kent)."
@@ -8674,8 +8742,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:81
 msgid ""
-"I<-oo compressed> is now working again.  It was temporarily broken in "
-"virt-v2v 2.0."
+"I<-oo compressed> is now working again.  It was temporarily broken in virt-"
+"v2v 2.0."
 msgstr ""
 "I<-oo compressed> atkal darbojas.  Tas virt-v2v 2.0 bija īslaicīgi bojāts."
 
@@ -8685,8 +8753,8 @@ msgid ""
 "The documentation no longer advises you to use the dangerous global \"LEGACY "
 "crypto\" option, but provides more targeted advice (Laszlo Ersek)."
 msgstr ""
-"Dokumentācija vairs neiesaka izmantot bīstamo globālo opciju „LEGACY crypto"
-"”, bet sniedz mērķtiecīgākus ieteikumus (Laszlo Ersek)."
+"Dokumentācija vairs neiesaka izmantot bīstamo globālo opciju „LEGACY "
+"crypto”, bet sniedz mērķtiecīgākus ieteikumus (Laszlo Ersek)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:88
@@ -8729,10 +8797,11 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:101
-msgid "Fix conflict between fwcfg and qemufwcfg Windows drivers (Laszlo Ersek)."
+msgid ""
+"Fix conflict between fwcfg and qemufwcfg Windows drivers (Laszlo Ersek)."
 msgstr ""
-"Izlabots konflikts starp Windows draiveriem fwcfg un qemufwcfg (Laszlo Ersek)"
-"."
+"Izlabots konflikts starp Windows draiveriem fwcfg un qemufwcfg (Laszlo "
+"Ersek)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:104
@@ -8795,7 +8864,8 @@ msgstr "Pievienots jauns LUKS-on-LVM tests (Laszlo Ersek)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:130
-msgid "Added F<scripts/git.orderfile> which orders files when we prepare patches."
+msgid ""
+"Added F<scripts/git.orderfile> which orders files when we prepare patches."
 msgstr ""
 "Pievienots F<scripts/git.orderfile>, kas sakārto failus, gatavojot ielāpus."
 
@@ -8840,8 +8910,8 @@ msgstr "L<https://bugzilla.redhat.com/2149863>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:153
 msgid ""
-"The version of Win 11/Win 2019/Win 2022 shows incorrect on RHV after "
-"virt-v2v conversion"
+"The version of Win 11/Win 2019/Win 2022 shows incorrect on RHV after virt-"
+"v2v conversion"
 msgstr ""
 "Win 11/Win 2019/Win 2022 versija pēc virt-v2v pārveidošanas RHV tiek rādīta "
 "nepareizi"
@@ -8996,8 +9066,8 @@ msgid ""
 "do not pass \"--non-bootable --read-write\" to \"volume create \" in "
 "openstack output module"
 msgstr ""
-"openstack izvades modulī nenodot „--non-bootable --read-write” komandai „"
-"volume create ”"
+"openstack izvades modulī nenodot „--non-bootable --read-write” komandai "
+"„volume create ”"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.2.pod:203
@@ -9006,7 +9076,8 @@ msgstr "L<https://bugzilla.redhat.com/2070530>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:205
-msgid "Virt-v2v can't convert guest when os is installed on nvme disk via vmx+ssh"
+msgid ""
+"Virt-v2v can't convert guest when os is installed on nvme disk via vmx+ssh"
 msgstr ""
 "Virt-v2v nevar pārveidot viesi, ja OS instalēta nvme diskā, caur vmx+ssh"
 
@@ -9103,9 +9174,8 @@ msgstr "L<https://bugzilla.redhat.com/2003503>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:241
 msgid ""
-"There is virt-v2v warning: fstrim on guest filesystem "
-"/dev/mapper/osprober-linux-sdb1 failed if non-os disk of source guest has "
-"few/no inodes lef"
+"There is virt-v2v warning: fstrim on guest filesystem /dev/mapper/osprober-"
+"linux-sdb1 failed if non-os disk of source guest has few/no inodes lef"
 msgstr ""
 "Ir virt-v2v brīdinājums: fstrim on guest filesystem /dev/mapper/osprober-"
 "linux-sdb1 failed, ja avota viesa ne-OS diskā palikušas maz/nav inodes"
@@ -9127,7 +9197,8 @@ msgstr "L<https://bugzilla.redhat.com/1953286>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:249
-msgid "No error shows when using virt-v2v -o rhv to convert guest to data domain"
+msgid ""
+"No error shows when using virt-v2v -o rhv to convert guest to data domain"
 msgstr ""
 "Kļūda netiek rādīta, izmantojot virt-v2v -o rhv viesa pārveidošanai uz datu "
 "domēnu"
@@ -9163,8 +9234,8 @@ msgid ""
 "Can't convert guest from VMware with non-admin account and vddk >=7.0 by "
 "virt-v2v"
 msgstr ""
-"Virt-v2v nevar pārveidot viesi no VMware ar ne-administratora kontu un vddk >"
-"=7.0"
+"Virt-v2v nevar pārveidot viesi no VMware ar ne-administratora kontu un vddk "
+">=7.0"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.2.pod:267
@@ -9180,11 +9251,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:275
 msgid ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, "
-"L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-notes-1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, L<virt-v2v-release-"
+"notes-1.42(1)>, L<guestfs-release-notes-1.40(1)>."
 msgstr ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, L<virt-v2v-release-notes-"
-"1.42(1)>, L<guestfs-release-notes-1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, L<virt-v2v-release-"
+"notes-1.42(1)>, L<guestfs-release-notes-1.40(1)>."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:282
@@ -9243,8 +9314,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:23
 msgid ""
-"The virt-v2v I<--key> option now recognizes LVM names like "
-"F</dev/mapper/rhel_bootp--73--75--123-root> (Laszlo Ersek)."
+"The virt-v2v I<--key> option now recognizes LVM names like F</dev/mapper/"
+"rhel_bootp--73--75--123-root> (Laszlo Ersek)."
 msgstr ""
 "Virt-v2v opcija I<--key> tagad atpazīst LVM nosaukumus, piemēram, F</dev/"
 "mapper/rhel_bootp--73--75--123-root> (Laszlo Ersek)."
@@ -9272,15 +9343,15 @@ msgid ""
 "Alan Gilbert, Daniel Berrangé)"
 msgstr ""
 "Pārveidošana tagad izvades metadatos iestata CPU C<host-model>, izņemot "
-"gadījumus, kad avota hipervizors to pārdefinē.  Izņēmums ir režīms I<-o qemu>"
-", kas izmanto I<-cpu host>.  (Paldies Ming Xie, Laszlo Ersek, Dr. David Alan "
-"Gilbert, Daniel Berrangé)"
+"gadījumus, kad avota hipervizors to pārdefinē.  Izņēmums ir režīms I<-o "
+"qemu>, kas izmanto I<-cpu host>.  (Paldies Ming Xie, Laszlo Ersek, Dr. David "
+"Alan Gilbert, Daniel Berrangé)"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:40
 msgid ""
-"virt-v2v will now look for bootloader configuration in "
-"F</boot/grub/grub.cfg> for UEFI guests (Andrey Drobyshev)."
+"virt-v2v will now look for bootloader configuration in F</boot/grub/"
+"grub.cfg> for UEFI guests (Andrey Drobyshev)."
 msgstr ""
 "UEFI viesiem virt-v2v tagad meklēs sāknētāja konfigurāciju failā F</boot/"
 "grub/grub.cfg> (Andrey Drobyshev)."
@@ -9296,7 +9367,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:46
-msgid "Skip SELinux relabelling if the guest has disabled SELinux (Roman Kagan)."
+msgid ""
+"Skip SELinux relabelling if the guest has disabled SELinux (Roman Kagan)."
 msgstr ""
 "Izlaist SELinux atkārtotu etiķešu piešķiršanu, ja viesim SELinux ir "
 "atspējots (Roman Kagan)."
@@ -9306,13 +9378,13 @@ msgstr ""
 msgid ""
 "Several output modes now generate metadata to indicate whether the guest "
 "requires the RTC to be set to UTC (Linux) or localtime (most Windows).  For "
-"example with I<-o libvirt> this generates S<E<lt>clock "
-"offset=\"utc|localtime\"/E<gt>>.  (Thanks Lee Garrett, Laszlo Ersek)"
+"example with I<-o libvirt> this generates S<E<lt>clock offset=\"utc|"
+"localtime\"/E<gt>>.  (Thanks Lee Garrett, Laszlo Ersek)"
 msgstr ""
 "Vairāki izvades režīmi tagad ģenerē metadatus, kas norāda, vai viesim RTC "
 "jāiestata uz UTC (Linux) vai vietējo laiku (lielākā daļa Windows).  "
-"Piemēram, ar I<-o libvirt> tiek ģenerēts S<E<lt>clock "
-"offset=\"utc|localtime\"/E<gt>>.  (Paldies Lee Garrett, Laszlo Ersek)"
+"Piemēram, ar I<-o libvirt> tiek ģenerēts S<E<lt>clock offset=\"utc|"
+"localtime\"/E<gt>>.  (Paldies Lee Garrett, Laszlo Ersek)"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:55
@@ -9428,8 +9500,8 @@ msgstr "L<https://bugzilla.redhat.com/2175703>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:107
 msgid ""
-"virt-v2v failed to inspect RHEL9.2 guest due to kernel-core / "
-"kernel-modules-core subpackage split"
+"virt-v2v failed to inspect RHEL9.2 guest due to kernel-core / kernel-modules-"
+"core subpackage split"
 msgstr ""
 "virt-v2v neizdevās inspicēt RHEL9.2 viesi kernel-core / kernel-modules-core "
 "apakšpakotņu sadalīšanas dēļ"
@@ -9665,8 +9737,8 @@ msgid ""
 msgstr ""
 "Izvades režīms I<-o kubevirt> ir būtiski mainīts, lai labotu vairākas "
 "problēmas.  Tagad tam vajadzētu būt saderīgākam ar reālām KubeVirt "
-"instancēm.  (Paldies Arik Hadas, Bella Khizgiyaev, Lee Yarwood, Martin Necas)"
-"."
+"instancēm.  (Paldies Arik Hadas, Bella Khizgiyaev, Lee Yarwood, Martin "
+"Necas)."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.6.pod:58
@@ -9805,8 +9877,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-45527>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.6.pod:124
 msgid ""
-"Re-add the info about non-interactive authentication back into "
-"virt-v2v-input-xen"
+"Re-add the info about non-interactive authentication back into virt-v2v-"
+"input-xen"
 msgstr ""
 "Atgriezt virt-v2v-input-xen informāciju par neinteraktīvu autentifikāciju"
 
@@ -9827,8 +9899,10 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-49761>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.6.pod:133
-msgid "qemu-guest-agent not being installed at first boot in Windows Server 2022"
-msgstr "qemu-guest-agent netiek instalēts pirmajā sāknēšanā Windows Server 2022"
+msgid ""
+"qemu-guest-agent not being installed at first boot in Windows Server 2022"
+msgstr ""
+"qemu-guest-agent netiek instalēts pirmajā sāknēšanā Windows Server 2022"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.6.pod:135
@@ -10030,11 +10104,11 @@ msgid ""
 "allowing you to compare the blkhash with the final output."
 msgstr ""
 "Pievienoti divi līdzekļi datu integritātes uzlabošanai.  Pirmkārt, katram "
-"ievades diskam (importējot no libvirt) var norādīt lauku C<E<lt>"
-"checksumE<gt>>.  Virt-v2v pārbaudīs, vai faktiskā diska kontrolsumma atbilst "
-"gaidītajai.  Otrkārt, virt-v2v atkļūdošanas režīmā tagad aprēķina pārveidotā "
-"diska blkhash (kontrolsummas veids) un izdrukā to, ļaujot salīdzināt blkhash "
-"ar galīgo izvadi."
+"ievades diskam (importējot no libvirt) var norādīt lauku "
+"C<E<lt>checksumE<gt>>.  Virt-v2v pārbaudīs, vai faktiskā diska kontrolsumma "
+"atbilst gaidītajai.  Otrkārt, virt-v2v atkļūdošanas režīmā tagad aprēķina "
+"pārveidotā diska blkhash (kontrolsummas veids) un izdrukā to, ļaujot "
+"salīdzināt blkhash ar galīgo izvadi."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:35
@@ -10104,7 +10178,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:64
-msgid "Some options that have been deprecated since 2018 and earlier were removed:"
+msgid ""
+"Some options that have been deprecated since 2018 and earlier were removed:"
 msgstr ""
 "Tika noņemtas dažas opcijas, kas bija novecojušas kopš 2018. gada un agrāk:"
 
@@ -10177,9 +10252,9 @@ msgstr "I<--vmtype>"
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:99
 msgid ""
-"The options I<-o rhv-upload> and I<-o rhv> have been renamed to I<-o "
-"ovirt-upload> and I<-o ovirt> respectively, although aliases for the other "
-"names remain."
+"The options I<-o rhv-upload> and I<-o rhv> have been renamed to I<-o ovirt-"
+"upload> and I<-o ovirt> respectively, although aliases for the other names "
+"remain."
 msgstr ""
 "Opcijas I<-o rhv-upload> un I<-o rhv> ir pārdēvētas attiecīgi par I<-o ovirt-"
 "upload> un I<-o ovirt>, lai gan citu nosaukumu aizstājvārdi saglabājas."
@@ -10187,7 +10262,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:105
 msgid "Update support page to cover RHEL 10 and Windows Server 2025."
-msgstr "Atbalsta lapa atjaunināta, lai aptvertu RHEL 10 un Windows Server 2025."
+msgstr ""
+"Atbalsta lapa atjaunināta, lai aptvertu RHEL 10 un Windows Server 2025."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:107
@@ -10196,15 +10272,14 @@ msgid ""
 "C<E<lt>nameE<gt>> element, rather than creating a guest name containing that "
 "whitespace."
 msgstr ""
-"Importējot no libvirt avotiem, apgriezt atstarpes ap elementu C<E<lt>"
-"nameE<gt>>, nevis veidot viesa nosaukumu ar šīm atstarpēm."
+"Importējot no libvirt avotiem, apgriezt atstarpes ap elementu "
+"C<E<lt>nameE<gt>>, nevis veidot viesa nosaukumu ar šīm atstarpēm."
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:111
 msgid ""
-"We no longer overwrite the EFI grub2 wrapper file "
-"(F</boot/efi/EFI/E<lt>OSE<gt>/grub.cfg>) on Fedora E<ge> 34 and RHEL E<ge> "
-"9.0."
+"We no longer overwrite the EFI grub2 wrapper file (F</boot/efi/EFI/"
+"E<lt>OSE<gt>/grub.cfg>) on Fedora E<ge> 34 and RHEL E<ge> 9.0."
 msgstr ""
 "Fedora E<ge> 34 un RHEL E<ge> 9.0 vairs nepārrakstām EFI grub2 ietinēja "
 "failu (F</boot/efi/EFI/E<lt>OSE<gt>/grub.cfg>)."
@@ -10403,8 +10478,7 @@ msgid ""
 "L<nbdkit(1)> instance to read or write all disks, instead of needing to run "
 "an nbdkit instance per disk, which can greatly reduce the number of external "
 "processes that virt-v2v will run.  The performance and results should not be "
-"different.  To take full advantage of this you have to use nbdkit E<ge> "
-"1.44."
+"different.  To take full advantage of this you have to use nbdkit E<ge> 1.44."
 msgstr ""
 "Viesiem ar vairākiem diskiem dažos tipiskos gadījumos tagad varam izmantot "
 "vienu L<nbdkit(1)> instanci visu disku lasīšanai vai rakstīšanai, nevis "
@@ -10466,7 +10540,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-32099>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:224
-msgid "Harden grub2-mkconfig to avoid overwriting /boot/efi/EFI/redhat/grub.cfg"
+msgid ""
+"Harden grub2-mkconfig to avoid overwriting /boot/efi/EFI/redhat/grub.cfg"
 msgstr ""
 "Nostiprināt grub2-mkconfig, lai izvairītos no /boot/efi/EFI/redhat/grub.cfg "
 "pārrakstīšanas"
@@ -10482,8 +10557,8 @@ msgid ""
 "v2v can't convert the guest if info \"add_dracutmodules+=\" network-legacy "
 "\" is added to network-legacy.conf [rhel-9.6]"
 msgstr ""
-"v2v nevar pārveidot viesi, ja network-legacy.conf pievienota informācija „"
-"add_dracutmodules+=\" network-legacy \"” [rhel-9.6]"
+"v2v nevar pārveidot viesi, ja network-legacy.conf pievienota informācija "
+"„add_dracutmodules+=\" network-legacy \"” [rhel-9.6]"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.8.pod:231
@@ -10535,8 +10610,8 @@ msgid ""
 "[MTV] migration failed with module \"network-legacy\" configured in RHEL 8 "
 "guests"
 msgstr ""
-"[MTV] migrācija neizdevās ar RHEL 8 viesos konfigurētu moduli „network-legacy"
-"”"
+"[MTV] migrācija neizdevās ar RHEL 8 viesos konfigurētu moduli „network-"
+"legacy”"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.8.pod:250
@@ -10556,7 +10631,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-67836>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:256
-msgid "RFE: Get the uefi.secureBoot.enabled setting from VMware sources [rhel-9.6]"
+msgid ""
+"RFE: Get the uefi.secureBoot.enabled setting from VMware sources [rhel-9.6]"
 msgstr ""
 "RFE: iegūt iestatījumu uefi.secureBoot.enabled no VMware avotiem [rhel-9.6]"
 
@@ -10571,8 +10647,8 @@ msgid ""
 "Migration Plan / vddk pod cannot remove open-vm-tools in case of "
 "dependencies [rhel-9.6]"
 msgstr ""
-"Migrācijas plāns / vddk pod nevar noņemt open-vm-tools atkarību dēļ [rhel-"
-"9.6]"
+"Migrācijas plāns / vddk pod nevar noņemt open-vm-tools atkarību dēļ "
+"[rhel-9.6]"
 
 #. type: =item
 #: docs/virt-v2v-release-notes-2.8.pod:264
@@ -10605,7 +10681,8 @@ msgstr "L<https://issues.redhat.com/browse/RHEL-85508>"
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:275
-msgid "Improve checksumming and data consistency checks in virt-v2v, libnbd, nbdkit"
+msgid ""
+"Improve checksumming and data consistency checks in virt-v2v, libnbd, nbdkit"
 msgstr ""
 "Uzlabot kontrolsummu un datu konsekvences pārbaudes virt-v2v, libnbd, nbdkit"
 
@@ -10805,8 +10882,8 @@ msgstr "Hyper-V"
 #. type: textblock
 #: docs/virt-v2v-support.pod:42
 msgid ""
-"Not recently tested.  Requires that you export the disk or use "
-"L<virt-p2v(1)> on Hyper-V."
+"Not recently tested.  Requires that you export the disk or use L<virt-"
+"p2v(1)> on Hyper-V."
 msgstr ""
 "Nesen nav testēts.  Nepieciešams eksportēt disku vai izmantot L<virt-p2v(1)> "
 "Hyper-V."
@@ -10952,8 +11029,8 @@ msgid ""
 "ordinary PC BIOS).  Virt-v2v can convert these guests, but requires that "
 "UEFI is supported by the target hypervisor."
 msgstr ""
-"VMware ļauj viesiem piedāvāt UEFI programmaparatūru (parastā PC BIOS vietā)"
-".  Virt-v2v var pārveidot šos viesus, taču nepieciešams, lai mērķa "
+"VMware ļauj viesiem piedāvāt UEFI programmaparatūru (parastā PC BIOS "
+"vietā).  Virt-v2v var pārveidot šos viesus, taču nepieciešams, lai mērķa "
 "hipervizors atbalstītu UEFI."
 
 #. type: textblock
@@ -11069,8 +11146,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:26
 msgid ""
-"To estimate the disk space needed before conversion, see "
-"L<virt-v2v-inspector(1)>."
+"To estimate the disk space needed before conversion, see L<virt-v2v-"
+"inspector(1)>."
 msgstr ""
 "Lai pirms pārveidošanas aplēstu vajadzīgo diska vietu, skatiet L<virt-v2v-"
 "inspector(1)>."
@@ -11078,8 +11155,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:29
 msgid ""
-"For in-place conversion, there is a separate tool called "
-"L<virt-v2v-in-place(1)>."
+"For in-place conversion, there is a separate tool called L<virt-v2v-in-"
+"place(1)>."
 msgstr "Pārveidošanai uz vietas ir atsevišķs rīks L<virt-v2v-in-place(1)>."
 
 #. type: =head2
@@ -11098,8 +11175,8 @@ msgid ""
 msgstr ""
 "Parasti virt-v2v tiek izpildīts ar vairākām opcijām I<-i*>, kas nosaka "
 "ievades režīmu, un vairākām opcijām I<-o*>, kas nosaka izvades režīmu.  Šajā "
-"nozīmē „ievade” attiecas uz avota svešo hipervizoru, piemēram, VMware, bet „"
-"izvade” — uz mērķa KVM balstīto pārvaldības sistēmu, piemēram, oVirt vai "
+"nozīmē „ievade” attiecas uz avota svešo hipervizoru, piemēram, VMware, bet "
+"„izvade” — uz mērķa KVM balstīto pārvaldības sistēmu, piemēram, oVirt vai "
 "OpenStack."
 
 #. type: textblock
@@ -11133,10 +11210,10 @@ msgstr "Pielāgošana"
 #: docs/virt-v2v.pod:50
 msgid ""
 "Virt-v2v can also customize the guest during conversion, using the same "
-"options as L<virt-customize(1)>.  For example, injecting files using "
-"I<--upload>, or using I<--firstboot-script> to add additional script(s) to "
-"run at the first boot after conversion.  Read the virt-customize manual for "
-"more information on this topic."
+"options as L<virt-customize(1)>.  For example, injecting files using I<--"
+"upload>, or using I<--firstboot-script> to add additional script(s) to run "
+"at the first boot after conversion.  Read the virt-customize manual for more "
+"information on this topic."
 msgstr ""
 "Pārveidošanas laikā virt-v2v var arī pielāgot viesi, izmantojot tās pašas "
 "opcijas kā L<virt-customize(1)>.  Piemēram, ievietot failus ar I<--upload> "
@@ -11165,8 +11242,10 @@ msgstr "L<virt-v2v-input-vmware(1)> — ievade no VMware."
 
 #. type: textblock
 #: docs/virt-v2v.pod:63
-msgid "ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — Input from Xen.  ')"
-msgstr "ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — ievade no Xen.  ')"
+msgid ""
+"ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — Input from Xen.  ')"
+msgstr ""
+"ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — ievade no Xen.  ')"
 
 #. type: textblock
 #: docs/virt-v2v.pod:67
@@ -11176,7 +11255,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:69
-msgid "ifelse(ENABLE_OVIRT, yes,` L<virt-v2v-output-ovirt(1)> — Output to oVirt ')"
+msgid ""
+"ifelse(ENABLE_OVIRT, yes,` L<virt-v2v-output-ovirt(1)> — Output to oVirt ')"
 msgstr ""
 "ifelse(ENABLE_OVIRT, yes,` L<virt-v2v-output-ovirt(1)> — izvade uz oVirt ')"
 
@@ -11260,8 +11340,8 @@ msgstr ""
 #: docs/virt-v2v.pod:102
 msgid ""
 "In this case you will most likely have to run virt-v2v as C<root>, since it "
-"needs to talk to the system libvirt daemon and copy the guest disks to "
-"F</var/lib/libvirt/images>."
+"needs to talk to the system libvirt daemon and copy the guest disks to F</"
+"var/lib/libvirt/images>."
 msgstr ""
 "Šajā gadījumā virt-v2v, visticamāk, būs jāizpilda kā C<root>, jo tam "
 "jāsazinās ar sistēmas libvirt dēmonu un jākopē viesa diski uz F</var/lib/"
@@ -11299,8 +11379,7 @@ msgstr ""
 #, no-wrap
 msgid ""
 " virt-v2v -ic vpx://vcenter.example.com/Datacenter/esxi vmware_guest \\\n"
-"   -o ovirt-upload -oc https://ovirt-engine.example.com/ovirt-engine/api "
-"\\\n"
+"   -o ovirt-upload -oc https://ovirt-engine.example.com/ovirt-engine/api \\\n"
 "   -os ovirt-data -op /tmp/ovirt-admin-password -of raw \\\n"
 "   -oo ovirt-cafile=/tmp/ca.pem --bridge ovirtmgmt\n"
 "\n"
@@ -11344,15 +11423,13 @@ msgstr ""
 msgid ""
 " virt-v2v \\\n"
 "   -i vmx -it ssh \\\n"
-"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" "
-"\\\n"
+"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "   -o local -os /var/tmp\n"
 "\n"
 msgstr ""
 " virt-v2v \\\n"
 "   -i vmx -it ssh \\\n"
-"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\"
-"\n"
+"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "   -o local -os /var/tmp\n"
 "\n"
 
@@ -11369,8 +11446,8 @@ msgstr "Virt-v2v I<nav> jāizpilda kā root."
 #. type: textblock
 #: docs/virt-v2v.pod:141
 msgid ""
-"For more information about converting from VMX files see "
-"L<virt-v2v-input-vmware(1)>."
+"For more information about converting from VMX files see L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 "Plašāku informāciju par pārveidošanu no VMX failiem skatiet L<virt-v2v-input-"
 "vmware(1)>."
@@ -11442,10 +11519,10 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:164
 msgid ""
-"A more complex method is to write some L<libvirt "
-"XML|http://libvirt.org/formatdomain.html> describing the input guest (if you "
-"can get the source hypervisor to provide you with libvirt XML, then so much "
-"the better).  You can then do:"
+"A more complex method is to write some L<libvirt XML|http://libvirt.org/"
+"formatdomain.html> describing the input guest (if you can get the source "
+"hypervisor to provide you with libvirt XML, then so much the better).  You "
+"can then do:"
 msgstr ""
 "Sarežģītāka metode ir uzrakstīt L<libvirt XML|http://libvirt.org/"
 "formatdomain.html>, kas apraksta ievades viesi (ja avota hipervizors var "
@@ -11472,7 +11549,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:175
-msgid "To convert a local disk image and immediately boot it in local qemu, do:"
+msgid ""
+"To convert a local disk image and immediately boot it in local qemu, do:"
 msgstr ""
 "Lai pārveidotu lokālu diska attēlu un nekavējoties to sāknētu lokālā qemu, "
 "izpildiet:"
@@ -11712,8 +11790,8 @@ msgid ""
 "URI formats)."
 msgstr ""
 "Katrs disks var būt lokāls fails vai C<nbd://> URI, ja vēlaties viesa disku "
-"ienest no NBD servera (atbalstītos URI formātus skatiet L<nbd_connect_uri"
-"(3)>)."
+"ienest no NBD servera (atbalstītos URI formātus skatiet "
+"L<nbd_connect_uri(3)>)."
 
 #. type: =item
 #: docs/virt-v2v.pod:270
@@ -11758,9 +11836,9 @@ msgid ""
 "XML for -i libvirtxml option> below."
 msgstr ""
 "Šajā režīmā komandrindā jānodod libvirt XML fails.  Šis fails tiek nolasīts, "
-"lai iegūtu metadatus par avota viesi (piemēram, tā nosaukumu, atmiņas apjomu)"
-", kā arī lai atrastu ievades diskus.  Skatiet L</Minimāls XML opcijai -i "
-"libvirtxml> tālāk."
+"lai iegūtu metadatus par avota viesi (piemēram, tā nosaukumu, atmiņas "
+"apjomu), kā arī lai atrastu ievades diskus.  Skatiet L</Minimāls XML opcijai "
+"-i libvirtxml> tālāk."
 
 #. type: =item
 #: docs/virt-v2v.pod:289
@@ -11787,8 +11865,8 @@ msgstr "Iestatīt ievades metodi uz I<ova>."
 msgid ""
 "In this mode you can read a VMware ova file.  Virt-v2v will read the ova "
 "manifest file and check the vmdk volumes for validity (checksums)  as well "
-"as analyzing the ovf file, and then convert the guest.  See "
-"L<virt-v2v-input-vmware(1)>."
+"as analyzing the ovf file, and then convert the guest.  See L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 "Šajā režīmā var nolasīt VMware ova failu.  Virt-v2v nolasīs ova manifesta "
 "failu un pārbaudīs vmdk sējumu derīgumu (kontrolsummas), kā arī analizēs ovf "
@@ -11809,8 +11887,8 @@ msgstr "Iestatīt ievades metodi uz I<vmx>."
 msgid ""
 "In this mode you can read a VMware vmx file directly or over SSH.  This is "
 "useful when VMware VMs are stored on an NFS server which you can mount "
-"directly, or where you have access by SSH to an ESXi hypervisor.  See "
-"L<virt-v2v-input-vmware(1)>."
+"directly, or where you have access by SSH to an ESXi hypervisor.  See L<virt-"
+"v2v-input-vmware(1)>."
 msgstr ""
 "Šajā režīmā var nolasīt VMware vmx failu tieši vai caur SSH.  Tas noder, ja "
 "VMware VM tiek glabātas NFS serverī, ko varat montēt tieši, vai ja jums ir "
@@ -11838,14 +11916,14 @@ msgid ""
 "Other remote libvirt connections will not work in general."
 msgstr ""
 "Var izmantot tikai lokālus libvirt savienojumus vai VMware vCenter "
-"savienojumus ifelse(ENABLE_XEN, yes, `, vai RHEL 5 Xen attālos savienojumus')"
-".  Citi attāli libvirt savienojumi parasti nedarbosies."
+"savienojumus ifelse(ENABLE_XEN, yes, `, vai RHEL 5 Xen attālos "
+"savienojumus').  Citi attāli libvirt savienojumi parasti nedarbosies."
 
 #. type: textblock
 #: docs/virt-v2v.pod:321
 msgid ""
-"See also: L<virt-v2v-input-vmware(1)> ifelse(ENABLE_XEN, yes, `, "
-"L<virt-v2v-input-xen(1)>')"
+"See also: L<virt-v2v-input-vmware(1)> ifelse(ENABLE_XEN, yes, `, L<virt-v2v-"
+"input-xen(1)>')"
 msgstr ""
 "Skatīt arī: L<virt-v2v-input-vmware(1)> ifelse(ENABLE_XEN, yes, `, L<virt-"
 "v2v-input-xen(1)>')"
@@ -12008,8 +12086,8 @@ msgstr "B<-it> B<ssh>"
 #. type: textblock
 #: docs/virt-v2v.pod:383
 msgid ""
-"When using I<-i vmx>, this enables the ssh transport.  See "
-"L<virt-v2v-input-vmware(1)>."
+"When using I<-i vmx>, this enables the ssh transport.  See L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 "Izmantojot I<-i vmx>, tas iespējo ssh transportu.  Skatiet L<virt-v2v-input-"
 "vmware(1)>."
@@ -12022,9 +12100,9 @@ msgstr "B<-it> B<vddk>"
 #. type: textblock
 #: docs/virt-v2v.pod:388
 msgid ""
-"Use VMware VDDK as a transport to copy the input disks.  See "
-"L<virt-v2v-input-vmware(1)>.  If you use this parameter then you may need to "
-"use other I<-io vddk*> options to specify how to connect through VDDK."
+"Use VMware VDDK as a transport to copy the input disks.  See L<virt-v2v-"
+"input-vmware(1)>.  If you use this parameter then you may need to use other "
+"I<-io vddk*> options to specify how to connect through VDDK."
 msgstr ""
 "Izmantot VMware VDDK kā transportu ievades disku kopēšanai.  Skatiet L<virt-"
 "v2v-input-vmware(1)>.  Ja izmantojat šo parametru, iespējams, būs jāizmanto "
@@ -12240,7 +12318,8 @@ msgstr "B<-o> B<glance>"
 
 #. type: textblock
 #: docs/virt-v2v.pod:479
-msgid "This is a legacy option.  You should probably use I<-o openstack> instead."
+msgid ""
+"This is a legacy option.  You should probably use I<-o openstack> instead."
 msgstr "Šī ir mantota opcija.  Droši vien tā vietā jāizmanto I<-o openstack>."
 
 #. type: textblock
@@ -12250,8 +12329,8 @@ msgid ""
 "is uploaded to Glance.  See L<virt-v2v-output-openstack(1)>.  ')"
 msgstr ""
 "Iestatīt izvades metodi uz OpenStack Glance.  Šajā režīmā pārveidotais "
-"viesis tiek augšupielādēts Glance.  Skatiet L<virt-v2v-output-openstack(1)>"
-".  ')"
+"viesis tiek augšupielādēts Glance.  Skatiet L<virt-v2v-output-"
+"openstack(1)>.  ')"
 
 #. type: =item
 #: docs/virt-v2v.pod:486
@@ -12342,8 +12421,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:515
 msgid ""
-"See L</Starting the libvirt system instance> below, and "
-"L<virt-v2v-output-local(1)>."
+"See L</Starting the libvirt system instance> below, and L<virt-v2v-output-"
+"local(1)>."
 msgstr ""
 "Skatiet L</Libvirt sistēmas instances palaišana> tālāk un L<virt-v2v-output-"
 "local(1)>."
@@ -12410,10 +12489,11 @@ msgstr "B<-o> B<openstack>"
 
 #. type: textblock
 #: docs/virt-v2v.pod:545
-msgid "Set the output method to OpenStack.  See L<virt-v2v-output-openstack(1)>."
+msgid ""
+"Set the output method to OpenStack.  See L<virt-v2v-output-openstack(1)>."
 msgstr ""
-"Iestatīt izvades metodi uz OpenStack.  Skatiet L<virt-v2v-output-openstack"
-"(1)>."
+"Iestatīt izvades metodi uz OpenStack.  Skatiet L<virt-v2v-output-"
+"openstack(1)>."
 
 #. type: =item
 #: docs/virt-v2v.pod:549
@@ -12428,8 +12508,8 @@ msgstr "Iestatīt izvades metodi uz I<ovirt>."
 #. type: textblock
 #: docs/virt-v2v.pod:553
 msgid ""
-"The converted guest is written to an oVirt Export Storage Domain.  The "
-"I<-os> parameter must also be used to specify the location of the Export "
+"The converted guest is written to an oVirt Export Storage Domain.  The I<-"
+"os> parameter must also be used to specify the location of the Export "
 "Storage Domain.  Note this does not actually import the guest into oVirt.  "
 "You have to do that manually later using the UI."
 msgstr ""
@@ -12511,13 +12591,14 @@ msgstr "Iestatīt izvades metodi uz I<vdsm>."
 #: docs/virt-v2v.pod:587
 msgid ""
 "This mode is similar to I<-o ovirt>, but the full path to the data domain "
-"must be given: "
-"F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-domain-uuidE<gt>>.  "
-"This mode is only used when virt-v2v runs under VDSM control.  ')"
+"must be given: F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-"
+"domain-uuidE<gt>>.  This mode is only used when virt-v2v runs under VDSM "
+"control.  ')"
 msgstr ""
 "Šis režīms ir līdzīgs I<-o ovirt>, taču jānorāda pilns ceļš uz datu domēnu: "
-"F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-domain-uuidE<gt>>"
-".  Šo režīmu izmanto tikai tad, kad virt-v2v darbojas VDSM kontrolē.  ')"
+"F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-domain-"
+"uuidE<gt>>.  Šo režīmu izmanto tikai tad, kad virt-v2v darbojas VDSM "
+"kontrolē.  ')"
 
 #. type: =item
 #: docs/virt-v2v.pod:593
@@ -12631,8 +12712,8 @@ msgstr "B<-oo compressed>"
 #: docs/virt-v2v.pod:631
 msgid ""
 "For outputs which support qcow2 format (I<-of qcow2>), this writes a "
-"compressed qcow2 file.  It is the equivalent to the I<-c> option of "
-"L<qemu-img(1)>."
+"compressed qcow2 file.  It is the equivalent to the I<-c> option of L<qemu-"
+"img(1)>."
 msgstr ""
 "Izvadēm, kas atbalsta qcow2 formātu (I<-of qcow2>), tas raksta saspiestu "
 "qcow2 failu.  Tas ir līdzvērtīgs L<qemu-img(1)> opcijai I<-c>."
@@ -12828,9 +12909,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:710
 msgid ""
-"Currently I<-oo vdsm-compat=0.10> is the default, but this will change to "
-"I<-oo vdsm-compat=1.1> in a future version of virt-v2v (when we can assume "
-"that everyone is using a modern version of qemu)."
+"Currently I<-oo vdsm-compat=0.10> is the default, but this will change to I<-"
+"oo vdsm-compat=1.1> in a future version of virt-v2v (when we can assume that "
+"everyone is using a modern version of qemu)."
 msgstr ""
 "Pašlaik noklusējums ir I<-oo vdsm-compat=0.10>, taču nākamajā virt-v2v "
 "versijā tas mainīsies uz I<-oo vdsm-compat=1.1> (kad varēsim pieņemt, ka "
@@ -12912,8 +12993,8 @@ msgstr "OVF faila nosaukumu (I<-oo vdsm-vm-uuid>)."
 #. type: textblock
 #: docs/virt-v2v.pod:752
 msgid ""
-"the OVF output directory (default current directory) (I<-oo "
-"vdsm-ovf-output>)."
+"the OVF output directory (default current directory) (I<-oo vdsm-ovf-"
+"output>)."
 msgstr ""
 "OVF izvades direktoriju (noklusējums — pašreizējā direktorija) (I<-oo vdsm-"
 "ovf-output>)."
@@ -13026,8 +13107,8 @@ msgstr "Pārveidotā viesa krātuves atrašanās vieta."
 #. type: textblock
 #: docs/virt-v2v.pod:801
 msgid ""
-"For I<-o libvirt>, this is a libvirt directory pool (see S<C<virsh "
-"pool-list>>) or pool UUID."
+"For I<-o libvirt>, this is a libvirt directory pool (see S<C<virsh pool-"
+"list>>) or pool UUID."
 msgstr ""
 "I<-o libvirt> gadījumā tas ir libvirt direktoriju pūls (skatiet S<C<virsh "
 "pool-list>>) vai pūla UUID."
@@ -13122,9 +13203,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:836
 msgid ""
-"The default is to run at most one instance of nbdcopy "
-"(ie. I<--parallel=1>).  All versions of virt-v2v E<le> 2.7.2 also did disk "
-"copies one at a time."
+"The default is to run at most one instance of nbdcopy (ie. I<--"
+"parallel=1>).  All versions of virt-v2v E<le> 2.7.2 also did disk copies one "
+"at a time."
 msgstr ""
 "Pēc noklusējuma tiek izpildīta ne vairāk kā viena nbdcopy instance (t. i., "
 "I<--parallel=1>).  Arī visas virt-v2v versijas E<le> 2.7.2 kopēja diskus pa "
@@ -13211,8 +13292,8 @@ msgid ""
 "Either L<virt-inspector(1)> or L<virt-v2v-open(1)> can be used to list the "
 "roots for a dual-boot or multi-boot VM."
 msgstr ""
-"Divu vai vairāku OS sāknēšanas VM saknes var uzskaitīt ar L<virt-inspector"
-"(1)> vai L<virt-v2v-open(1)>."
+"Divu vai vairāku OS sāknēšanas VM saknes var uzskaitīt ar L<virt-"
+"inspector(1)> vai L<virt-v2v-open(1)>."
 
 #. type: textblock
 #: docs/virt-v2v.pod:873
@@ -13515,7 +13596,8 @@ msgstr "Skaitļošanas jauda un RAM"
 
 #. type: textblock
 #: docs/virt-v2v.pod:995
-msgid "Virt-v2v can be run in a virtual machine, but may run faster on bare metal."
+msgid ""
+"Virt-v2v can be run in a virtual machine, but may run faster on bare metal."
 msgstr ""
 "Virt-v2v var izpildīt virtuālajā mašīnā, taču uz fiziskas aparatūras tas var "
 "darboties ātrāk."
@@ -13559,9 +13641,9 @@ msgstr "Linux: setfiles, atkārtoti piešķirot etiķetes, pietrūkst atmiņas"
 msgid ""
 "For Linux guests that use SELinux, setfiles can run out of memory if a "
 "single directory contains millions of files.  As there is no simple way for "
-"virt-v2v to detect this problem in advance, you may have to use "
-"I<--memsize=4000> (or larger) to convert such guests.  For details see "
-"L<https://issues.redhat.com/browse/RHEL-125116>"
+"virt-v2v to detect this problem in advance, you may have to use I<--"
+"memsize=4000> (or larger) to convert such guests.  For details see L<https://"
+"issues.redhat.com/browse/RHEL-125116>"
 msgstr ""
 "Linux viesiem, kas izmanto SELinux, setfiles var pietrūkt atmiņas, ja vienā "
 "direktorijā ir miljoniem failu.  Tā kā virt-v2v nav vienkārša veida, kā šo "
@@ -13787,9 +13869,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1109
 msgid ""
-"You can avoid needing root here by mounting it yourself before running "
-"virt-v2v, and passing I<-os /mountpoint> instead, but first of all read the "
-"next S<section ...>"
+"You can avoid needing root here by mounting it yourself before running virt-"
+"v2v, and passing I<-os /mountpoint> instead, but first of all read the next "
+"S<section ...>"
 msgstr ""
 "Šeit no root nepieciešamības var izvairīties, montējot to pirms virt-v2v "
 "palaišanas un tā vietā nododot I<-os /mountpoint>, taču vispirms izlasiet "
@@ -13815,8 +13897,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1119
 msgid ""
 "When you run virt-v2v I<-o ovirt> as root, virt-v2v attempts to create files "
-"and directories with the correct ownership.  If you run virt-v2v as "
-"non-root, it will probably still work, but you will need to manually change "
+"and directories with the correct ownership.  If you run virt-v2v as non-"
+"root, it will probably still work, but you will need to manually change "
 "ownership after virt-v2v has finished.  ')"
 msgstr ""
 "Izpildot virt-v2v I<-o ovirt> kā root, virt-v2v mēģina izveidot failus un "
@@ -13838,8 +13920,8 @@ msgid ""
 msgstr ""
 "Izmantojot I<-o libvirt>, virt-v2v, iespējams, būs jāizpilda kā root, lai "
 "tas varētu rakstīt libvirt sistēmas instancē (t. i., C<qemu:///system>) un "
-"disku attēlu noklusējuma atrašanās vietā (parasti F</var/lib/libvirt/images>)"
-"."
+"disku attēlu noklusējuma atrašanās vietā (parasti F</var/lib/libvirt/"
+"images>)."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1132
@@ -13849,8 +13931,8 @@ msgid ""
 "which will write to your per-user libvirt instance."
 msgstr ""
 "No tā var izvairīties, iestatot libvirt savienojuma autentifikāciju, skatiet "
-"L<http://libvirt.org/auth.html>.  Vai arī izmantojiet I<-oc qemu:///session>"
-", kas rakstīs jūsu lietotāja libvirt instancē."
+"L<http://libvirt.org/auth.html>.  Vai arī izmantojiet I<-oc qemu:///"
+"session>, kas rakstīs jūsu lietotāja libvirt instancē."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1137
@@ -14013,9 +14095,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1204
 msgid ""
-"To find the current policy use the "
-"L<Get-ExecutionPolicy|https://learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/set-executionpolicy> "
-"command:"
+"To find the current policy use the L<Get-ExecutionPolicy|https://"
+"learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/"
+"set-executionpolicy> command:"
 msgstr ""
 "Lai noskaidrotu pašreizējo politiku, izmantojiet komandu L<Get-"
 "ExecutionPolicy|https://learn.microsoft.com/en-gb/powershell/module/"
@@ -14034,8 +14116,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1210
 msgid ""
-"To relax the policy use "
-"L<Set-ExecutionPolicy|https://learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/set-executionpolicy>.  "
+"To relax the policy use L<Set-ExecutionPolicy|https://learn.microsoft.com/en-"
+"gb/powershell/module/microsoft.powershell.security/set-executionpolicy>.  "
 "You can set the policy back after conversion."
 msgstr ""
 "Lai mīkstinātu politiku, izmantojiet L<Set-ExecutionPolicy|https://"
@@ -14045,8 +14127,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1214
 msgid ""
-"See also: L<https:/go.microsoft.com/fwlink/?LinkID=135170> "
-"L<https://redhat.atlassian.net/browse/MTV-4424>"
+"See also: L<https:/go.microsoft.com/fwlink/?LinkID=135170> L<https://"
+"redhat.atlassian.net/browse/MTV-4424>"
 msgstr ""
 "Skatīt arī: L<https:/go.microsoft.com/fwlink/?LinkID=135170> L<https://"
 "redhat.atlassian.net/browse/MTV-4424>"
@@ -14109,8 +14191,7 @@ msgstr "Viesa tīkla konfigurācija"
 msgid ""
 "Virt-v2v cannot currently reconfigure a guest’s network configuration.  If "
 "the converted guest is not connected to the same subnet as the source, its "
-"network configuration may have to be updated.  See also "
-"L<virt-customize(1)>."
+"network configuration may have to be updated.  See also L<virt-customize(1)>."
 msgstr ""
 "Virt-v2v pašlaik nevar pārkonfigurēt viesa tīkla konfigurāciju.  Ja "
 "pārveidotais viesis nav savienots ar to pašu apakštīklu kā avots, tā tīkla "
@@ -14207,8 +14288,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1283
 msgid ""
 "VMware's officially documented method for manually removing VMware Tools is "
-"here: "
-"L<https://knowledge.broadcom.com/external/article/315629/clean-uninstallation-of-vmware-tools-in.html>"
+"here: L<https://knowledge.broadcom.com/external/article/315629/clean-"
+"uninstallation-of-vmware-tools-in.html>"
 msgstr ""
 "VMware oficiāli dokumentētā metode VMware Tools manuālai noņemšanai ir šeit: "
 "L<https://knowledge.broadcom.com/external/article/315629/clean-"
@@ -14217,10 +14298,10 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1287
 msgid ""
-"Another, unofficial method is described here: "
-"L<https://gist.github.com/broestls/f872872a00acee2fca02017160840624> You "
-"should carefully check this script since it makes very invasive changes to "
-"the Windows Registry and filesystem."
+"Another, unofficial method is described here: L<https://gist.github.com/"
+"broestls/f872872a00acee2fca02017160840624> You should carefully check this "
+"script since it makes very invasive changes to the Windows Registry and "
+"filesystem."
 msgstr ""
 "Cita, neoficiāla metode aprakstīta šeit: L<https://gist.github.com/broestls/"
 "f872872a00acee2fca02017160840624> Šis skripts rūpīgi jāpārbauda, jo tas veic "
@@ -14610,12 +14691,10 @@ msgstr "Linux viesī redzat šādu kļūdu:"
 #: docs/virt-v2v.pod:1416
 #, no-wrap
 msgid ""
-" virt-v2v: error: libguestfs error: command lines: rename: "
-"/sysroot/etc/resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
+" virt-v2v: error: libguestfs error: command lines: rename: /sysroot/etc/resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
 "\n"
 msgstr ""
-" virt-v2v: error: libguestfs error: command lines: rename: /sysroot/etc/"
-"resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
+" virt-v2v: error: libguestfs error: command lines: rename: /sysroot/etc/resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
 "\n"
 
 #. type: textblock
@@ -14710,8 +14789,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1448
 msgid ""
-"You can work around this problem by running this command before running "
-"virt-v2v:"
+"You can work around this problem by running this command before running virt-"
+"v2v:"
 msgstr "Šo problēmu var apiet, pirms virt-v2v palaišanas izpildot šo komandu:"
 
 #. type: verbatim
@@ -14823,8 +14902,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1494
 msgid ""
-"First ensure that the guest boots on the source hypervisor before "
-"conversion."
+"First ensure that the guest boots on the source hypervisor before conversion."
 msgstr ""
 "Vispirms pārliecinieties, ka viesis pirms pārveidošanas sāknējas avota "
 "hipervizorā."
@@ -14832,9 +14910,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1499
 msgid ""
-"Check you have the Windows virtio drivers available in "
-"F</usr/share/virtio-win>, and that virt-v2v did not print any warning about "
-"not being able to install virtio drivers."
+"Check you have the Windows virtio drivers available in F</usr/share/virtio-"
+"win>, and that virt-v2v did not print any warning about not being able to "
+"install virtio drivers."
 msgstr ""
 "Pārbaudiet, vai Windows virtio draiveri ir pieejami F</usr/share/virtio-win> "
 "un vai virt-v2v neizdrukāja brīdinājumu par to, ka nevar instalēt virtio "
@@ -14900,15 +14978,16 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1528
 msgid ""
-"Check there is no anti-virus or other software which implements Group "
-"Policy-like prohibitions on installing or using new drivers."
+"Check there is no anti-virus or other software which implements Group Policy-"
+"like prohibitions on installing or using new drivers."
 msgstr ""
 "Pārbaudiet, vai nav pretvīrusu vai citas programmatūras, kas realizē grupas "
 "politikai līdzīgus aizliegumus jaunu draiveru instalēšanai vai izmantošanai."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1533
-msgid "Enable boot debugging and check the F<viostor.sys> driver is being loaded."
+msgid ""
+"Enable boot debugging and check the F<viostor.sys> driver is being loaded."
 msgstr ""
 "Iespējojiet sāknēšanas atkļūdošanu un pārbaudiet, vai draiveris "
 "F<viostor.sys> tiek ielādēts."
@@ -14982,8 +15061,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1573
 msgid ""
-"To fix this you must apply SHA-2 Code Signing Support from: "
-"L<https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929> "
+"To fix this you must apply SHA-2 Code Signing Support from: L<https://"
+"docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929> "
 "before converting the guest."
 msgstr ""
 "Lai to labotu, pirms viesa pārveidošanas jālieto SHA-2 koda parakstīšanas "
@@ -14993,11 +15072,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1577
 msgid ""
-"For further information see: "
-"L<https://bugzilla.redhat.com/show_bug.cgi?id=1624878>"
+"For further information see: L<https://bugzilla.redhat.com/show_bug.cgi?"
+"id=1624878>"
 msgstr ""
-"Plašāku informāciju skatiet: L<https://bugzilla.redhat.com/"
-"show_bug.cgi?id=1624878>"
+"Plašāku informāciju skatiet: L<https://bugzilla.redhat.com/show_bug.cgi?"
+"id=1624878>"
 
 #. type: =head2
 #: docs/virt-v2v.pod:1580
@@ -15065,7 +15144,8 @@ msgstr "Windows viesim jābūt izslēgtam."
 #: docs/virt-v2v.pod:1603
 msgid ""
 "The following C<.reg> file should be merged into the Windows Registry: "
-"L<https://github.com/libguestfs/virt-v2v/blob/master/contrib/remove-guestor.reg>"
+"L<https://github.com/libguestfs/virt-v2v/blob/master/contrib/remove-"
+"guestor.reg>"
 msgstr ""
 "Windows reģistrā jāsapludina šāds C<.reg> fails: L<https://github.com/"
 "libguestfs/virt-v2v/blob/master/contrib/remove-guestor.reg>"
@@ -15094,13 +15174,15 @@ msgstr "Reģistra ierakstu noņemšanai var izmantot arī WinPE vidi."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1613
-msgid "For further information see: L<https://issues.redhat.com/browse/MTV-2256>"
+msgid ""
+"For further information see: L<https://issues.redhat.com/browse/MTV-2256>"
 msgstr ""
 "Plašāku informāciju skatiet: L<https://issues.redhat.com/browse/MTV-2256>"
 
 #. type: =head2
 #: docs/virt-v2v.pod:1616
-msgid "Windows: \"Activation of partially decrypted BITLK device is not supported\""
+msgid ""
+"Windows: \"Activation of partially decrypted BITLK device is not supported\""
 msgstr ""
 "Windows: „Activation of partially decrypted BITLK device is not supported”"
 
@@ -15143,7 +15225,8 @@ msgstr "Windows: „Enter the recovery key for this drive”"
 
 #. type: textblock
 #: docs/virt-v2v.pod:1634
-msgid "After conversion, you may be presented with a Windows boot screen showing:"
+msgid ""
+"After conversion, you may be presented with a Windows boot screen showing:"
 msgstr ""
 "Pēc pārveidošanas var parādīties Windows sāknēšanas ekrāns, kurā redzams:"
 
@@ -15164,7 +15247,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1640
 msgid "(See screenshot on L<https://issues.redhat.com/browse/RHEL-103915>)"
-msgstr "(Ekrānuzņēmumu skatiet L<https://issues.redhat.com/browse/RHEL-103915>)"
+msgstr ""
+"(Ekrānuzņēmumu skatiet L<https://issues.redhat.com/browse/RHEL-103915>)"
 
 #. type: textblock
 #: docs/virt-v2v.pod:1642
@@ -15200,7 +15284,8 @@ msgstr ""
 
 #. type: =head2
 #: docs/virt-v2v.pod:1655
-msgid "Linux: Guests with LUKS encryption and TPM fail to boot after conversion"
+msgid ""
+"Linux: Guests with LUKS encryption and TPM fail to boot after conversion"
 msgstr "Linux: viesi ar LUKS šifrēšanu un TPM pēc pārveidošanas netiek sāknēti"
 
 #. type: textblock
@@ -15274,9 +15359,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1682
 msgid ""
-"If the guest uses B<systemd-cryptenroll> (e.g. Ubuntu 24.04+), "
-"C<systemd-cryptenroll> does not expose the sealed passphrase, so you must "
-"supply the original installation passphrase when adding a new keyslot:"
+"If the guest uses B<systemd-cryptenroll> (e.g. Ubuntu 24.04+), C<systemd-"
+"cryptenroll> does not expose the sealed passphrase, so you must supply the "
+"original installation passphrase when adding a new keyslot:"
 msgstr ""
 "Ja viesis izmanto B<systemd-cryptenroll> (piem., Ubuntu 24.04+), C<systemd-"
 "cryptenroll> neatklāj piesaistīto paroles frāzi, tāpēc, pievienojot jaunu "
@@ -15335,8 +15420,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1700
 msgid ""
 "If you want to re-seal LUKS against the new KVM vTPM, you can then run "
-"C<clevis luks bind -d /dev/sda3 tpm2 '{}'> or C<systemd-cryptenroll "
-"--tpm2-device=auto /dev/sda3> inside the converted guest."
+"C<clevis luks bind -d /dev/sda3 tpm2 '{}'> or C<systemd-cryptenroll --tpm2-"
+"device=auto /dev/sda3> inside the converted guest."
 msgstr ""
 "Ja vēlaties LUKS atkārtoti piesaistīt jaunajam KVM vTPM, pārveidotajā viesī "
 "varat izpildīt C<clevis luks bind -d /dev/sda3 tpm2 '{}'> vai C<systemd-"
@@ -15344,7 +15429,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1705
-msgid "For further information see: L<https://issues.redhat.com/browse/RHEL-85154>"
+msgid ""
+"For further information see: L<https://issues.redhat.com/browse/RHEL-85154>"
 msgstr ""
 "Plašāku informāciju skatiet: L<https://issues.redhat.com/browse/RHEL-85154>"
 
@@ -15844,16 +15930,12 @@ msgstr "Libvirt sistēmas instances palaišana"
 #: docs/virt-v2v.pod:1898
 #, no-wrap
 msgid ""
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file "
-"or directory\n"
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': "
-"Connection refused\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file or directory\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': Connection refused\n"
 "\n"
 msgstr ""
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file "
-"or directory\n"
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': "
-"Connection refused\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file or directory\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': Connection refused\n"
 "\n"
 
 #. type: textblock
@@ -15938,16 +16020,16 @@ msgid ""
 "used."
 msgstr ""
 "Pagaidu direktorijas atrašanās vieta potenciāli lielajam pagaidu pārklājuma "
-"failam.  Ja neviens vides mainīgais nav iestatīts, tiek izmantota F</var/tmp>"
-"."
+"failam.  Ja neviens vides mainīgais nav iestatīts, tiek izmantota F</var/"
+"tmp>."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1938
 msgid ""
 "To reliably ensure large temporary files are cleaned up (for example in case "
-"virt-v2v crashes) you should create a randomly named directory under "
-"F</var/tmp>, set C<VIRT_V2V_TMPDIR> to point to this directory, then when "
-"virt-v2v exits remove the directory."
+"virt-v2v crashes) you should create a randomly named directory under F</var/"
+"tmp>, set C<VIRT_V2V_TMPDIR> to point to this directory, then when virt-v2v "
+"exits remove the directory."
 msgstr ""
 "Lai uzticami nodrošinātu lielu pagaidu failu iztīrīšanu (piemēram, ja virt-"
 "v2v avarē), jāizveido nejauši nosaukta direktorija zem F</var/tmp>, "
@@ -16059,8 +16141,8 @@ msgid ""
 "containing drivers)."
 msgstr ""
 "Tas pārdefinē vietu, kur tiek meklēti Windows virtio draiveri.  Tā var būt "
-"direktorija I<vai> norādīt uz F<virtio-win.iso> (CD ROM attēlu ar draiveriem)"
-"."
+"direktorija I<vai> norādīt uz F<virtio-win.iso> (CD ROM attēlu ar "
+"draiveriem)."
 
 #. type: textblock
 #: docs/virt-v2v.pod:1988
@@ -16092,7 +16174,8 @@ msgstr "Skatiet L</Virtio iespējošana>."
 
 #. type: textblock
 #: docs/virt-v2v.pod:2007
-msgid "For other environment variables, see L<guestfs(3)/ENVIRONMENT VARIABLES>."
+msgid ""
+"For other environment variables, see L<guestfs(3)/ENVIRONMENT VARIABLES>."
 msgstr "Citus vides mainīgos skatiet L<guestfs(3)/VIDES MAINĪGIE>."
 
 #. type: =head1
@@ -16134,7 +16217,9 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:2026
-msgid "L<https://rwmj.wordpress.com/2015/09/18/importing-kvm-guests-to-ovirt-or-rhev/#content>"
+msgid ""
+"L<https://rwmj.wordpress.com/2015/09/18/importing-kvm-guests-to-ovirt-or-"
+"rhev/#content>"
 msgstr ""
 "L<https://rwmj.wordpress.com/2015/09/18/importing-kvm-guests-to-ovirt-or-"
 "rhev/#content>"
@@ -16142,20 +16227,21 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:2032
 msgid ""
-"L<virt-p2v(1)>, L<virt-v2v-inspector(1)>, L<virt-v2v-in-place(1)>, "
-"L<virt-v2v-open(1)>, L<virt-customize(1)>, L<virt-df(1)>, "
-"L<virt-filesystems(1)>, L<virt-inspector(1)>, L<virt-sparsify(1)>, "
-"L<virt-sysprep(1)>, L<virt-win-reg(1)>, L<guestfs(3)>, L<guestfish(1)>, "
-"L<qemu-img(1)>, L<engine-image-uploader(8)>, "
-"L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-ovirt.git>, "
-"L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/>."
+"L<virt-p2v(1)>, L<virt-v2v-inspector(1)>, L<virt-v2v-in-place(1)>, L<virt-"
+"v2v-open(1)>, L<virt-customize(1)>, L<virt-df(1)>, L<virt-filesystems(1)>, "
+"L<virt-inspector(1)>, L<virt-sparsify(1)>, L<virt-sysprep(1)>, L<virt-win-"
+"reg(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<engine-image-"
+"uploader(8)>, L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-"
+"ovirt.git>, L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/"
+">."
 msgstr ""
 "L<virt-p2v(1)>, L<virt-v2v-inspector(1)>, L<virt-v2v-in-place(1)>, L<virt-"
 "v2v-open(1)>, L<virt-customize(1)>, L<virt-df(1)>, L<virt-filesystems(1)>, "
-"L<virt-inspector(1)>, L<virt-sparsify(1)>, L<virt-sysprep(1)>, L<virt-win-reg"
-"(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<engine-image-uploader"
-"(8)>, L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-ovirt.git>, "
-"L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/>."
+"L<virt-inspector(1)>, L<virt-sparsify(1)>, L<virt-sysprep(1)>, L<virt-win-"
+"reg(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<engine-image-"
+"uploader(8)>, L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-"
+"ovirt.git>, L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/"
+">."
 
 #. type: textblock
 #: docs/virt-v2v.pod:2054 in-place/virt-v2v-in-place.pod:289
@@ -16236,8 +16322,8 @@ msgstr ""
 #. type: textblock
 #: in-place/virt-v2v-in-place.pod:23
 msgid ""
-"This manual page only documents the differences between this tool and "
-"virt-v2v.  You should read L<virt-v2v(1)> first."
+"This manual page only documents the differences between this tool and virt-"
+"v2v.  You should read L<virt-v2v(1)> first."
 msgstr ""
 "Šajā rokasgrāmatas lapā dokumentētas tikai atšķirības starp šo rīku un virt-"
 "v2v.  Vispirms izlasiet L<virt-v2v(1)>."
@@ -16251,8 +16337,7 @@ msgstr "Ievades diska izvēle"
 #: in-place/virt-v2v-in-place.pod:28
 msgid ""
 "You normally run virt-v2v with one or more I<-i*> options controlling the "
-"input mode.  Virt-v2v-in-place can only convert guests stored in local "
-"files."
+"input mode.  Virt-v2v-in-place can only convert guests stored in local files."
 msgstr ""
 "Parasti virt-v2v izpilda ar vienu vai vairākām opcijām I<-i*>, kas nosaka "
 "ievades režīmu.  Virt-v2v-in-place var pārveidot tikai lokālos failos "
@@ -16297,14 +16382,14 @@ msgstr "Izvades XML"
 #: in-place/virt-v2v-in-place.pod:42
 msgid ""
 "Optionally use the I<-O> option to write post-conversion metadata about the "
-"guest to an XML file.  This is in the same format as "
-"L<virt-v2v-inspector(1)>.  This can be used, for example, to find out what "
-"operating system and firmware was found inside the guest during conversion."
+"guest to an XML file.  This is in the same format as L<virt-v2v-"
+"inspector(1)>.  This can be used, for example, to find out what operating "
+"system and firmware was found inside the guest during conversion."
 msgstr ""
 "Pēc izvēles izmantojiet opciju I<-O>, lai pēcpārveidošanas metadatus par "
-"viesi ierakstītu XML failā.  Tas ir tādā pašā formātā kā L<virt-v2v-inspector"
-"(1)>.  To var izmantot, piemēram, lai noskaidrotu, kāda operētājsistēma un "
-"programmaparatūra viesī tika atrasta pārveidošanas laikā."
+"viesi ierakstītu XML failā.  Tas ir tādā pašā formātā kā L<virt-v2v-"
+"inspector(1)>.  To var izmantot, piemēram, lai noskaidrotu, kāda "
+"operētājsistēma un programmaparatūra viesī tika atrasta pārveidošanas laikā."
 
 #. type: =head2
 #: in-place/virt-v2v-in-place.pod:48
@@ -16315,8 +16400,7 @@ msgstr "Izejas kods"
 #: in-place/virt-v2v-in-place.pod:50
 msgid ""
 "If virt-v2v-in-place fails it will return a non-zero (error) exit code.  In "
-"this case, the disk image will be in an B<unknown, possibly corrupted "
-"state>."
+"this case, the disk image will be in an B<unknown, possibly corrupted state>."
 msgstr ""
 "Ja virt-v2v-in-place neizdodas, tas atgriezīs izejas kodu, kas nav nulle "
 "(kļūdas kodu).  Šajā gadījumā diska attēls būs B<nezināmā, iespējams, bojātā "
@@ -16529,8 +16613,8 @@ msgstr ""
 #: in-place/virt-v2v-in-place.pod:274 inspector/virt-v2v-inspector.pod:233
 #: open/virt-v2v-open.pod:138
 msgid ""
-"Environment variables used are the same as for virt-v2v.  See "
-"L<virt-v2v(1)/ENVIRONMENT VARIABLES>."
+"Environment variables used are the same as for virt-v2v.  See L<virt-v2v(1)/"
+"ENVIRONMENT VARIABLES>."
 msgstr ""
 "Izmantotie vides mainīgie ir tādi paši kā virt-v2v.  Skatiet L<virt-v2v(1)/"
 "VIDES MAINĪGIE>."
@@ -16538,15 +16622,16 @@ msgstr ""
 #. type: textblock
 #: in-place/virt-v2v-in-place.pod:279
 msgid ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, "
-"L<qemu-img(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-"
+"img(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
 msgstr ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img"
-"(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-"
+"img(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
 
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:3
-msgid "virt-v2v-inspector - Estimate disk space needed before virt-v2v conversion"
+msgid ""
+"virt-v2v-inspector - Estimate disk space needed before virt-v2v conversion"
 msgstr ""
 "virt-v2v-inspector - aplēst pirms virt-v2v pārveidošanas vajadzīgo diska "
 "vietu"
@@ -16585,13 +16670,13 @@ msgstr ""
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:20
 msgid ""
-"This manual page only documents the estimation feature, not all of the "
-"I<-i*> options which are the same as virt-v2v.  You should read "
-"L<virt-v2v(1)> first."
+"This manual page only documents the estimation feature, not all of the I<-"
+"i*> options which are the same as virt-v2v.  You should read L<virt-v2v(1)> "
+"first."
 msgstr ""
 "Šajā rokasgrāmatas lapā dokumentēts tikai aplēšanas līdzeklis, nevis visas "
-"opcijas I<-i*>, kas ir tādas pašas kā virt-v2v.  Vispirms izlasiet L<virt-v2v"
-"(1)>."
+"opcijas I<-i*>, kas ir tādas pašas kā virt-v2v.  Vispirms izlasiet L<virt-"
+"v2v(1)>."
 
 #. type: =head2
 #: inspector/virt-v2v-inspector.pod:24 open/virt-v2v-open.pod:46
@@ -16740,9 +16825,9 @@ msgid ""
 msgstr ""
 "Elements E<lt>disksE<gt> uzskaita informāciju par katru viesa disku.  "
 "Iepriekšējā piemēra virtuālajai mašīnai ir divi diski.  E<lt>virtual-"
-"sizeE<gt> apraksta diska izmēru, kā tas redzams no viesa, bet E<lt>"
-"allocatedE<gt> ir aplēse, cik daudz krātuves resursdatorā būs vajadzīgs pēc "
-"pārveidošanas.  Tas pieņem, ka izmantojat S<I<-oa sparse>> — skatiet "
+"sizeE<gt> apraksta diska izmēru, kā tas redzams no viesa, bet "
+"E<lt>allocatedE<gt> ir aplēse, cik daudz krātuves resursdatorā būs vajadzīgs "
+"pēc pārveidošanas.  Tas pieņem, ka izmantojat S<I<-oa sparse>> — skatiet "
 "piezīmes tālāk."
 
 #. type: verbatim
@@ -16885,8 +16970,8 @@ msgstr "B<-it> ..."
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:174
 msgid ""
-"All of the I<-i*> options supported by virt-v2v and also supported by "
-"virt-v2v-inspector."
+"All of the I<-i*> options supported by virt-v2v and also supported by virt-"
+"v2v-inspector."
 msgstr ""
 "Visas virt-v2v atbalstītās opcijas I<-i*>, kuras atbalsta arī virt-v2v-"
 "inspector."
@@ -16938,9 +17023,9 @@ msgstr ""
 #. type: textblock
 #: open/virt-v2v-open.pod:15
 msgid ""
-"Virt-v2v-open is a companion tool for L<virt-v2v(1)> and "
-"L<virt-v2v-inspector(1)> which can be used before conversion to open the "
-"input side of virt-v2v and run a program."
+"Virt-v2v-open is a companion tool for L<virt-v2v(1)> and L<virt-v2v-"
+"inspector(1)> which can be used before conversion to open the input side of "
+"virt-v2v and run a program."
 msgstr ""
 "Virt-v2v-open ir L<virt-v2v(1)> un L<virt-v2v-inspector(1)> papildrīks, ko "
 "var izmantot pirms pārveidošanas, lai atvērtu virt-v2v ievades pusi un "
@@ -16950,11 +17035,11 @@ msgstr ""
 #: open/virt-v2v-open.pod:19
 msgid ""
 "Some uses for this include running L<virt-inspector(1)> directly on the "
-"source guest to find source operating systems (to use with the virt-v2v "
-"I<--root> option).  Or running guestfish to take a look inside the source "
-"guest before conversion.  You can follow that by running "
-"L<virt-v2v-inspector(1)> to estimate how much space would be needed to "
-"convert that guest, and if conversion of the guest is possible."
+"source guest to find source operating systems (to use with the virt-v2v I<--"
+"root> option).  Or running guestfish to take a look inside the source guest "
+"before conversion.  You can follow that by running L<virt-v2v-inspector(1)> "
+"to estimate how much space would be needed to convert that guest, and if "
+"conversion of the guest is possible."
 msgstr ""
 "Daži lietojumi ietver L<virt-inspector(1)> izpildi tieši avota viesī, lai "
 "atrastu avota operētājsistēmas (izmantošanai ar virt-v2v opciju I<--root>).  "
@@ -16970,8 +17055,8 @@ msgid ""
 "first."
 msgstr ""
 "Šajā rokasgrāmatas lapā dokumentētas tikai programmas opcijas, nevis visas "
-"opcijas I<-i*>, kas ir tādas pašas kā virt-v2v.  Vispirms izlasiet L<virt-v2v"
-"(1)>."
+"opcijas I<-i*>, kas ir tādas pašas kā virt-v2v.  Vispirms izlasiet L<virt-"
+"v2v(1)>."
 
 #. type: textblock
 #: open/virt-v2v-open.pod:31
@@ -17050,20 +17135,18 @@ msgstr ""
 #, no-wrap
 msgid ""
 " virt-v2v-open [-i ...] guest \\\n"
-"               --run 'guestfish --ro --format=raw @@ run : "
-"list-filesystems'\n"
+"               --run 'guestfish --ro --format=raw @@ run : list-filesystems'\n"
 "\n"
 msgstr ""
 " virt-v2v-open [-i ...] guest \\\n"
-"               --run 'guestfish --ro --format=raw @@ run : list-"
-"filesystems'\n"
+"               --run 'guestfish --ro --format=raw @@ run : list-filesystems'\n"
 "\n"
 
 #. type: textblock
 #: open/virt-v2v-open.pod:105
 msgid ""
-"All of the I<-i*> options supported by virt-v2v are also supported by "
-"virt-v2v-open."
+"All of the I<-i*> options supported by virt-v2v are also supported by virt-"
+"v2v-open."
 msgstr "Visas virt-v2v atbalstītās opcijas I<-i*> atbalsta arī virt-v2v-open."
 
 #. type: =item
@@ -17084,10 +17167,10 @@ msgstr ""
 #. type: textblock
 #: open/virt-v2v-open.pod:143
 msgid ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, "
-"L<virt-v2v-inspector(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, "
-"L<nbdkit(1)>, L<http://libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, L<virt-v2v-"
+"inspector(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<nbdkit(1)>, "
+"L<http://libguestfs.org/>."
 msgstr ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, L<virt-v2v-inspector"
-"(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<nbdkit(1)>, L<http://"
-"libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, L<virt-v2v-"
+"inspector(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<nbdkit(1)>, "
+"L<http://libguestfs.org/>."

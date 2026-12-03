@@ -231,8 +231,8 @@ msgstr ""
 msgid "%s: warning: %s"
 msgstr "%s: предупреждение: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:270
-#: common/mlcustomize/customize_cmdline.ml:379
+#. common/mlcustomize/customize_cmdline.ml:272
+#: common/mlcustomize/customize_cmdline.ml:381
 msgid "'CMD+ARGS'"
 msgstr "'КОМАНДА+АРГУМЕНТЫ'"
 
@@ -573,15 +573,15 @@ msgstr ""
 "причина — слишком старая версия libvirt, попробуйте обновить libvirt до ≥ "
 "3.7."
 
-#: common/mlcustomize/customize_cmdline.ml:317
+#: common/mlcustomize/customize_cmdline.ml:319
 msgid "Add package(s) to install"
 msgstr "Добавить пакеты для установки"
 
-#: common/mlcustomize/customize_cmdline.ml:282
+#: common/mlcustomize/customize_cmdline.ml:284
 msgid "Add package(s) to install at first boot"
 msgstr "Добавить пакеты для установки при первой загрузке"
 
-#: common/mlcustomize/customize_cmdline.ml:187
+#: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
 msgstr "Добавить строки в файл"
 
@@ -589,11 +589,11 @@ msgstr "Добавить строки в файл"
 msgid "Appending line to %s"
 msgstr "Добавление строки в %s"
 
-#: common/mlcustomize/customize_cmdline.ml:209
+#: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
 msgstr "Изменить владельца и идентификатор группы файла или каталога"
 
-#: common/mlcustomize/customize_cmdline.ml:198
+#: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
 msgstr "Изменить права доступа к файлу"
 
@@ -621,19 +621,19 @@ msgstr "Собрать вывод в .tar.xz-файл"
 msgid "Collect pre-conversion information"
 msgstr "Собрать информацию до преобразования"
 
-#: common/mlcustomize/customize_cmdline.ml:500
+#: common/mlcustomize/customize_cmdline.ml:513
 msgid "Compatibility option doing nothing"
 msgstr "Параметр совместимости, ничего не делающий"
 
-#: common/mlcustomize/customize_cmdline.ml:231
+#: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
 msgstr "Копировать файлы в образе диска"
 
-#: common/mlcustomize/customize_cmdline.ml:409
+#: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
 msgstr "Копировать локальные файлы или каталоги из tar-архива в образ"
 
-#: common/mlcustomize/customize_cmdline.ml:242
+#: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
 msgstr "Копировать локальные файлы или каталоги в образ"
 
@@ -649,11 +649,11 @@ msgstr "Копирование диска %d/%d"
 msgid "Copying: %s to %s"
 msgstr "Копирование: %s в %s"
 
-#: common/mlcustomize/customize_cmdline.ml:334
+#: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
 msgstr "Создать каталог"
 
-#: common/mlcustomize/customize_cmdline.ml:328
+#: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
 msgstr "Создать символические ссылки"
 
@@ -661,16 +661,16 @@ msgstr "Создать символические ссылки"
 msgid "Creating output metadata"
 msgstr "Создание метаданных вывода"
 
-#. common/mlcustomize/customize_cmdline.ml:333
-#: common/mlcustomize/customize_cmdline.ml:512
+#. common/mlcustomize/customize_cmdline.ml:335
+#: common/mlcustomize/customize_cmdline.ml:525
 msgid "DIR"
 msgstr "КАТАЛОГ"
 
-#: common/mlcustomize/customize_cmdline.ml:506
+#: common/mlcustomize/customize_cmdline.ml:519
 msgid "Defer SELinux relabelling until boot"
 msgstr "Отложить изменение меток SELinux до загрузки"
 
-#: common/mlcustomize/customize_cmdline.ml:248
+#: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
 msgstr "Удалить файл или каталог"
 
@@ -686,7 +686,7 @@ msgstr "Показать краткую справку"
 msgid "Display version and exit"
 msgstr "Показать версию и выйти"
 
-#: common/mlcustomize/customize_cmdline.ml:494
+#: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
 msgstr "Не изменять метки SELinux файлов"
 
@@ -702,7 +702,7 @@ msgstr "Не выводить сообщения о ходе выполнени�
 msgid "Don’t turn off echo for passphrases"
 msgstr "Не отключать эхо для парольных фраз"
 
-#: common/mlcustomize/customize_cmdline.ml:259
+#: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
 msgstr "Редактировать файл с помощью Perl-выражения"
 
@@ -718,7 +718,7 @@ msgstr "Включить отладочные сообщения libguestfs"
 msgid "Enable tracing of libguestfs calls"
 msgstr "Включить трассировку вызовов libguestfs"
 
-#: common/mlcustomize/customize_cmdline.ml:515
+#: common/mlcustomize/customize_cmdline.ml:528
 msgid "Exclude directories from SELinux relabelling"
 msgstr "Исключить каталоги из перемаркировки SELinux"
 
@@ -730,29 +730,35 @@ msgstr "Экспортировать домен хранилища"
 msgid "External command to run"
 msgstr "Внешняя команда для запуска"
 
-#. common/mlcustomize/customize_cmdline.ml:420
-#. common/mlcustomize/customize_cmdline.ml:385
-#: common/mlcustomize/customize_cmdline.ml:426
+#. common/mlcustomize/customize_cmdline.ml:433
+#. common/mlcustomize/customize_cmdline.ml:387
+#: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
 msgstr "ФАЙЛ"
 
-#: common/mlcustomize/customize_cmdline.ml:467
+#: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
 msgstr "ФАЙЛ:СОДЕРЖИМОЕ"
 
-#: common/mlcustomize/customize_cmdline.ml:456
+#: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
 msgstr "ФАЙЛ:НАЗНАЧЕНИЕ"
 
-#: common/mlcustomize/customize_cmdline.ml:254
+#: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
 msgstr "ФАЙЛ:ВЫРАЖЕНИЕ"
 
-#: common/mlcustomize/customize_cmdline.ml:182
+#: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
 msgstr "ФАЙЛ:СТРОКА"
 
-#: common/mlcustomize/customize_cmdline.ml:215
+#: common/mlcustomize/customize_cmdline.ml:394
+#, fuzzy
+#| msgid "FILENAME"
+msgid "FILE:NAME:VALUE"
+msgstr "ИМЯ_ФАЙЛА"
+
+#: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
 msgstr "ИМЯ_ФАЙЛА"
 
@@ -761,7 +767,7 @@ msgstr "ИМЯ_ФАЙЛА"
 msgid "Finishing off"
 msgstr "Завершение"
 
-#: common/mlcustomize/customize_cmdline.ml:287
+#: common/mlcustomize/customize_cmdline.ml:289
 msgid "HOSTNAME"
 msgstr "ИМЯ_ХОСТА"
 
@@ -781,19 +787,19 @@ msgstr ""
 "\n"
 "  %s -v -x [...]"
 
-#: common/mlcustomize/customize_cmdline.ml:398
+#: common/mlcustomize/customize_cmdline.ml:411
 msgid "Inject a public key into the guest"
 msgstr "Внедрить открытый ключ в гостевую систему"
 
-#: common/mlcustomize/customize_cmdline.ml:294
+#: common/mlcustomize/customize_cmdline.ml:296
 msgid "Inject the Balloon Server into a Windows guest"
 msgstr "Внедрить Balloon Server в гостевую систему Windows"
 
-#: common/mlcustomize/customize_cmdline.ml:300
+#: common/mlcustomize/customize_cmdline.ml:302
 msgid "Inject the QEMU Guest Agent into a Windows guest"
 msgstr "Внедрить QEMU Guest Agent в гостевую систему Windows"
 
-#: common/mlcustomize/customize_cmdline.ml:306
+#: common/mlcustomize/customize_cmdline.ml:308
 msgid "Inject virtio-win drivers into a Windows guest"
 msgstr "Внедрить драйверы virtio-win в гостевую систему Windows"
 
@@ -916,7 +922,7 @@ msgstr "Установка скрипта firstboot: %s"
 msgid "Installing packages: %s"
 msgstr "Установка пакетов: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:237
+#: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
 msgstr "ЛОКАЛЬНЫЙ_ПУТЬ:УДАЛЁННЫЙ_КАТАЛОГ"
 
@@ -929,9 +935,9 @@ msgstr "URI-адрес Libvirt"
 msgid "Linking: %s -> %s"
 msgstr "Создание ссылки: %s -> %s"
 
-#. common/mlcustomize/customize_cmdline.ml:299
-#. common/mlcustomize/customize_cmdline.ml:293
-#: common/mlcustomize/customize_cmdline.ml:305
+#. common/mlcustomize/customize_cmdline.ml:301
+#. common/mlcustomize/customize_cmdline.ml:295
+#: common/mlcustomize/customize_cmdline.ml:307
 msgid "METHOD"
 msgstr "МЕТОД"
 
@@ -955,7 +961,7 @@ msgstr "Сопоставить мост «вход» с «выходом»"
 msgid "Map network ‘in’ to ‘out’"
 msgstr "Сопоставить сеть «вход» с «выходом»"
 
-#: common/mlcustomize/customize_cmdline.ml:345
+#: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
 msgstr "Переместить файлы в образе диска"
 
@@ -990,7 +996,7 @@ msgstr ""
 "требуется для установки скриптов firstboot в Windows. Вы можете получить "
 "его, собрав rhsrvany (https://github.com/rwmjones/rhsrvany)"
 
-#: common/mlcustomize/customize_cmdline.ml:521
+#: common/mlcustomize/customize_cmdline.ml:534
 msgid "Only relabel FHS directories"
 msgstr "Перемаркировать только каталоги FHS"
 
@@ -1114,18 +1120,18 @@ msgstr ""
 "\n"
 "  -oo compressed      Сжать выходной файл (используется только с -of qcow2)\n"
 
-#. common/mlcustomize/customize_cmdline.ml:247
-#: common/mlcustomize/customize_cmdline.ml:432
+#. common/mlcustomize/customize_cmdline.ml:249
+#: common/mlcustomize/customize_cmdline.ml:445
 msgid "PATH"
 msgstr "ПУТЬ"
 
-#: common/mlcustomize/customize_cmdline.ml:193
+#: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
 msgstr "ПРАВА:ФАЙЛ"
 
-#. common/mlcustomize/customize_cmdline.ml:312
-#. common/mlcustomize/customize_cmdline.ml:277
-#: common/mlcustomize/customize_cmdline.ml:439
+#. common/mlcustomize/customize_cmdline.ml:314
+#. common/mlcustomize/customize_cmdline.ml:279
+#: common/mlcustomize/customize_cmdline.ml:452
 msgid "PKG,PKG.."
 msgstr "ПАКЕТ,ПАКЕТ.."
 
@@ -1137,7 +1143,7 @@ msgstr "Предпочитать 'virtio-blk' или 'virtio-scsi'"
 msgid "Print source and stop"
 msgstr "Вывести исходные данные и остановиться"
 
-#: common/mlcustomize/customize_cmdline.ml:220
+#: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
 msgstr "Читать команды настройки из файла"
 
@@ -1145,11 +1151,11 @@ msgstr "Читать команды настройки из файла"
 msgid "Read passphrases from stdin"
 msgstr "Читать парольные фразы из stdin"
 
-#: common/mlcustomize/customize_cmdline.ml:433
+#: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
 msgstr "Рекурсивно обрезать все файлы в каталоге"
 
-#: common/mlcustomize/customize_run.ml:303
+#: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
 msgstr "Рекурсивное обрезание: %s"
 
@@ -1157,23 +1163,23 @@ msgstr "Рекурсивное обрезание: %s"
 msgid "Rename guest when converting"
 msgstr "Переименовать гостя при преобразовании"
 
-#: common/mlcustomize/customize_cmdline.ml:271
+#: common/mlcustomize/customize_cmdline.ml:273
 msgid "Run command at first guest boot"
 msgstr "Запустить команду при первой загрузке гостя"
 
-#: common/mlcustomize/customize_cmdline.ml:380
+#: common/mlcustomize/customize_cmdline.ml:382
 msgid "Run command in disk image"
 msgstr "Запустить команду в образе диска"
 
-#: common/mlcustomize/customize_cmdline.ml:265
+#: common/mlcustomize/customize_cmdline.ml:267
 msgid "Run script at first guest boot"
 msgstr "Запустить скрипт при первой загрузке гостя"
 
-#: common/mlcustomize/customize_cmdline.ml:374
+#: common/mlcustomize/customize_cmdline.ml:376
 msgid "Run script in disk image"
 msgstr "Запустить скрипт в образе диска"
 
-#: common/mlcustomize/customize_cmdline.ml:421
+#: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
 msgstr "Выполнить touch для файла"
 
@@ -1185,7 +1191,7 @@ msgstr "Запустить до N экземпляров nbdcopy паралле�
 msgid "Running external command"
 msgstr "Запуск внешней команды"
 
-#: common/mlcustomize/customize_run.ml:312
+#: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
 msgstr "Выполнение touch: %s"
 
@@ -1194,56 +1200,64 @@ msgstr "Выполнение touch: %s"
 msgid "Running: %s"
 msgstr "Запуск: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:264
-#: common/mlcustomize/customize_cmdline.ml:373
+#. common/mlcustomize/customize_cmdline.ml:266
+#: common/mlcustomize/customize_cmdline.ml:375
 msgid "SCRIPT"
 msgstr "СКРИПТ"
 
 #: common/mltools/tools_utils.ml:430
-#: common/mlcustomize/customize_cmdline.ml:363
+#: common/mlcustomize/customize_cmdline.ml:365
 msgid "SELECTOR"
 msgstr "СЕЛЕКТОР"
 
-#: common/mlcustomize/customize_run.ml:372
+#: common/mlcustomize/customize_run.ml:376
 msgid "SELinux relabelling"
 msgstr "Изменение меток SELinux"
 
-#: common/mlcustomize/customize_run.ml:374
+#: common/mlcustomize/customize_run.ml:378
 msgid "SELinux relabelling deferred to first boot"
 msgstr "Изменение меток SELinux отложено до первой загрузки"
 
-#: common/mlcustomize/customize_run.ml:373
+#: common/mlcustomize/customize_run.ml:377
 msgid "SELinux relabelling only FHS"
 msgstr "Перемаркировка SELinux только для FHS"
 
-#. common/mlcustomize/customize_cmdline.ml:226
-#: common/mlcustomize/customize_cmdline.ml:340
+#. common/mlcustomize/customize_cmdline.ml:228
+#: common/mlcustomize/customize_cmdline.ml:342
 msgid "SOURCE:DEST"
 msgstr "ИСТОЧНИК:НАЗНАЧЕНИЕ"
 
-#: common/mlcustomize/customize_run.ml:292
+#: common/mlcustomize/customize_run.ml:296
 msgid "SSH key could not be injected for this type of guest"
 msgstr "Невозможно внедрить SSH-ключ для этого типа гостя"
 
-#: common/mlcustomize/customize_run.ml:289
+#: common/mlcustomize/customize_run.ml:293
 msgid "SSH key inject: %s"
 msgstr "Внедрение SSH-ключа: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:386
+#: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
 msgstr "Затереть файл"
 
-#: common/mlcustomize/customize_cmdline.ml:478
+#: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
 msgstr "Затереть файл журнала сборки"
 
-#: common/mlcustomize/customize_run.ml:386
+#: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
 msgstr "Затирание файла журнала"
 
 #: common/mlcustomize/customize_run.ml:284
 msgid "Scrubbing: %s"
 msgstr "Затирание: %s"
+
+#: common/mlcustomize/customize_cmdline.ml:399
+msgid "Set an extended attribute, including SELinux label"
+msgstr ""
+
+#: common/mlcustomize/customize_run.ml:288
+msgid "Set extended attribute %s on %s"
+msgstr ""
 
 #. in-place/in_place.ml:183
 #: v2v/v2v.ml:219 open/open.ml:76 inspector/inspector.ml:173
@@ -1283,7 +1297,7 @@ msgstr "Установить режим вывода (по умолчанию: l
 msgid "Set output storage location"
 msgstr "Установить расположение хранилища вывода"
 
-#: common/mlcustomize/customize_cmdline.ml:488
+#: common/mlcustomize/customize_cmdline.ml:501
 msgid "Set password crypto"
 msgstr "Установить шифрование пароля"
 
@@ -1291,15 +1305,15 @@ msgstr "Установить шифрование пароля"
 msgid "Set program name"
 msgstr "Установить имя программы"
 
-#: common/mlcustomize/customize_cmdline.ml:368
+#: common/mlcustomize/customize_cmdline.ml:370
 msgid "Set root password"
 msgstr "Установить пароль root"
 
-#: common/mlcustomize/customize_cmdline.ml:415
+#: common/mlcustomize/customize_cmdline.ml:428
 msgid "Set the default timezone"
 msgstr "Установить часовой пояс по умолчанию"
 
-#: common/mlcustomize/customize_cmdline.ml:288
+#: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
 msgstr "Установить имя хоста"
 
@@ -1307,7 +1321,7 @@ msgstr "Установить имя хоста"
 msgid "Set the output filename"
 msgstr "Установить имя выходного файла"
 
-#: common/mlcustomize/customize_cmdline.ml:357
+#: common/mlcustomize/customize_cmdline.ml:359
 msgid "Set user password"
 msgstr "Установить пароль пользователя"
 
@@ -1315,7 +1329,7 @@ msgstr "Установить пароль пользователя"
 msgid "Setting a random seed"
 msgstr "Установка случайного начального числа"
 
-#: common/mlcustomize/customize_run.ml:359
+#: common/mlcustomize/customize_run.ml:363
 msgid "Setting passwords"
 msgstr "Установка паролей"
 
@@ -1331,7 +1345,7 @@ msgstr "Установка имени хоста: %s"
 msgid "Setting the machine ID in %s"
 msgstr "Установка идентификатора машины в %s"
 
-#: common/mlcustomize/customize_run.ml:307
+#: common/mlcustomize/customize_run.ml:311
 msgid "Setting the timezone: %s"
 msgstr "Установка часового пояса: %s"
 
@@ -1352,15 +1366,15 @@ msgstr "Информация об исходной гостевой систем
 msgid "Specify a LUKS key"
 msgstr "Указать ключ LUKS"
 
-#: common/mlcustomize/customize_cmdline.ml:404
+#: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
 msgstr "TAR-ФАЙЛ:УДАЛЁННЫЙ_КАТАЛОГ"
 
-#: common/mlcustomize/customize_cmdline.ml:323
+#: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
 msgstr "ЦЕЛЬ:ССЫЛКА[:ССЫЛКА..]"
 
-#: common/mlcustomize/customize_cmdline.ml:414
+#: common/mlcustomize/customize_cmdline.ml:427
 msgid "TIMEZONE"
 msgstr "ЧАСОВОЙ_ПОЯС"
 
@@ -1407,51 +1421,51 @@ msgstr ""
 "используйте один из альтернативных методов преобразования, описанных в "
 "разделе \"NOTES\" справочной страницы virt-v2v-input-vmware(1)."
 
-#: common/mlcustomize/customize_cmdline.ml:427
+#: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
 msgstr "Обрезать файл до нулевого размера"
 
-#: common/mlcustomize/customize_run.ml:299
+#: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
 msgstr "Обрезание: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:204
+#: common/mlcustomize/customize_cmdline.ml:206
 msgid "UID:GID:PATH"
 msgstr "UID:GID:ПУТЬ"
 
-#: common/mlcustomize/customize_cmdline.ml:351
+#: common/mlcustomize/customize_cmdline.ml:353
 msgid "USER:SELECTOR"
 msgstr "ПОЛЬЗОВАТЕЛЬ:СЕЛЕКТОР"
 
-#: common/mlcustomize/customize_cmdline.ml:392
+#: common/mlcustomize/customize_cmdline.ml:405
 msgid "USER[:SELECTOR]"
 msgstr "ПОЛЬЗОВАТЕЛЬ[:СЕЛЕКТОР]"
 
-#: common/mlcustomize/customize_cmdline.ml:444
+#: common/mlcustomize/customize_cmdline.ml:457
 msgid "Uninstall package(s)"
 msgstr "Удалить пакеты"
 
-#: common/mlcustomize/customize_run.ml:316
+#: common/mlcustomize/customize_run.ml:320
 msgid "Uninstalling packages: %s"
 msgstr "Удаление пакетов: %s"
 
-#: common/mlcustomize/customize_run.ml:295
+#: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
 msgstr "Распаковка tar-файла: %s в %s"
 
-#: common/mlcustomize/customize_cmdline.ml:450
+#: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
 msgstr "Обновить пакеты"
 
-#: common/mlcustomize/customize_run.ml:321
+#: common/mlcustomize/customize_run.ml:325
 msgid "Updating packages"
 msgstr "Обновление пакетов"
 
-#: common/mlcustomize/customize_cmdline.ml:461
+#: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
 msgstr "Отправить локальный файл в назначение"
 
-#: common/mlcustomize/customize_run.ml:326
+#: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
 msgstr "Отправка: %s в %s"
 
@@ -1476,11 +1490,11 @@ msgstr "Использовать virt-v2v-in-place вместо этого"
 msgid "Wrap log messages even if not tty"
 msgstr "Переносить сообщения журнала, даже если не tty"
 
-#: common/mlcustomize/customize_cmdline.ml:472
+#: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
 msgstr "Записать файл"
 
-#: common/mlcustomize/customize_run.ml:351
+#: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
 msgstr "Запись: %s"
 
@@ -1628,12 +1642,12 @@ msgstr ""
 "не удаётся записать файлы на NFS-сервер от имени %d:%d. Возможно, вам стоит "
 "остановить virt-v2v (^C) и запустить его заново от root."
 
-#: common/mlcustomize/customize_cmdline.ml:541
+#: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
 msgstr ""
 "команду «%s» нельзя использовать в файлах команд, см. справочную страницу"
 
-#: common/mlcustomize/customize_cmdline.ml:558
+#: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
 msgstr "команда «%s» недопустима, см. справочную страницу"
 
@@ -2076,9 +2090,9 @@ msgstr "недопустимый параметр -n/--network"
 msgid "invalid cpuid.coresPerSocket < number of vCPUs"
 msgstr "недопустимое cpuid.coresPerSocket < количество vCPU"
 
-#. common/mlcustomize/customize_cmdline.ml:165
-#. common/mlcustomize/customize_cmdline.ml:157
-#: common/mlcustomize/customize_cmdline.ml:173
+#. common/mlcustomize/customize_cmdline.ml:167
+#. common/mlcustomize/customize_cmdline.ml:159
+#: common/mlcustomize/customize_cmdline.ml:175
 msgid "invalid format for '--%s' parameter, see the man page"
 msgstr "недопустимый формат для параметра «--%s», см. справочную страницу"
 
@@ -2166,7 +2180,7 @@ msgstr ""
 "манифест содержит контрольную сумму для несуществующего файла %s "
 "(игнорируется)"
 
-#: common/mlcustomize/customize_cmdline.ml:484
+#: common/mlcustomize/customize_cmdline.ml:497
 msgid "md5|sha256|sha512"
 msgstr ""
 
@@ -2561,7 +2575,7 @@ msgstr ""
 "Если это неверно, используйте параметр --password-crypto и сообщите об "
 "ошибке."
 
-#: common/mlcustomize/customize_run.ml:364
+#: common/mlcustomize/customize_run.ml:368
 msgid "passwords could not be set for this type of guest"
 msgstr "не удалось установить пароли для этого типа гостя"
 
@@ -2879,7 +2893,7 @@ msgstr ""
 "часовой пояс «%s» не существует, используйте местоположение, например, "
 "«Europe/Moscow»"
 
-#: common/mlcustomize/customize_run.ml:309
+#: common/mlcustomize/customize_run.ml:313
 msgid "timezone could not be set for this type of guest"
 msgstr "не удалось установить часовой пояс для этого типа гостя"
 

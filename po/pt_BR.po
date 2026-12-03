@@ -230,8 +230,8 @@ msgstr ""
 msgid "%s: warning: %s"
 msgstr "%s: aviso: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:270
-#: common/mlcustomize/customize_cmdline.ml:379
+#. common/mlcustomize/customize_cmdline.ml:272
+#: common/mlcustomize/customize_cmdline.ml:381
 msgid "'CMD+ARGS'"
 msgstr "'CMD+ARGS'"
 
@@ -586,15 +586,15 @@ msgstr ""
 "motivo mais provável é que o libvirt está muito desatualizado; tente "
 "atualizar o libvirt para uma versão ≥ 3.7."
 
-#: common/mlcustomize/customize_cmdline.ml:317
+#: common/mlcustomize/customize_cmdline.ml:319
 msgid "Add package(s) to install"
 msgstr "Adiciona pacote(s) para instalar"
 
-#: common/mlcustomize/customize_cmdline.ml:282
+#: common/mlcustomize/customize_cmdline.ml:284
 msgid "Add package(s) to install at first boot"
 msgstr "Adiciona pacote(s) para instalar na primeira inicialização"
 
-#: common/mlcustomize/customize_cmdline.ml:187
+#: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
 msgstr "Adiciona linha(s) ao arquivo"
 
@@ -602,11 +602,11 @@ msgstr "Adiciona linha(s) ao arquivo"
 msgid "Appending line to %s"
 msgstr "Adicionando linha a %s"
 
-#: common/mlcustomize/customize_cmdline.ml:209
+#: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
 msgstr "Altera o ID de usuário e de dono de um arquivo ou diretório"
 
-#: common/mlcustomize/customize_cmdline.ml:198
+#: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
 msgstr "Altera as permissões de um arquivo"
 
@@ -636,19 +636,19 @@ msgstr ""
 msgid "Collect pre-conversion information"
 msgstr ""
 
-#: common/mlcustomize/customize_cmdline.ml:500
+#: common/mlcustomize/customize_cmdline.ml:513
 msgid "Compatibility option doing nothing"
 msgstr "Opção de compatibilidade fazendo nada"
 
-#: common/mlcustomize/customize_cmdline.ml:231
+#: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
 msgstr "Copia arquivos em uma imagem de disco"
 
-#: common/mlcustomize/customize_cmdline.ml:409
+#: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
 msgstr "Copia arquivos ou diretórios locais de um tarball para uma imagem"
 
-#: common/mlcustomize/customize_cmdline.ml:242
+#: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
 msgstr "Copia arquivos ou diretórios locais para uma imagem"
 
@@ -664,11 +664,11 @@ msgstr "Copiando disco %d/%d"
 msgid "Copying: %s to %s"
 msgstr "Copiando: %s para %s"
 
-#: common/mlcustomize/customize_cmdline.ml:334
+#: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
 msgstr "Cria um diretório"
 
-#: common/mlcustomize/customize_cmdline.ml:328
+#: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
 msgstr "Cria links simbólicos"
 
@@ -676,18 +676,18 @@ msgstr "Cria links simbólicos"
 msgid "Creating output metadata"
 msgstr "Criando metadados de saída"
 
-#. common/mlcustomize/customize_cmdline.ml:333
-#: common/mlcustomize/customize_cmdline.ml:512
+#. common/mlcustomize/customize_cmdline.ml:335
+#: common/mlcustomize/customize_cmdline.ml:525
 msgid "DIR"
 msgstr "DIR"
 
-#: common/mlcustomize/customize_cmdline.ml:506
+#: common/mlcustomize/customize_cmdline.ml:519
 #, fuzzy
 #| msgid "SELinux relabelling"
 msgid "Defer SELinux relabelling until boot"
 msgstr "Re-rotulação SELinux"
 
-#: common/mlcustomize/customize_cmdline.ml:248
+#: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
 msgstr "Exclui um arquivo ou diretório"
 
@@ -703,7 +703,7 @@ msgstr "Exibe ajuda breve"
 msgid "Display version and exit"
 msgstr "Exibe a versão e sai"
 
-#: common/mlcustomize/customize_cmdline.ml:494
+#: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
 msgstr "Não rerotula arquivos com rótulos SELinux corretos"
 
@@ -719,7 +719,7 @@ msgstr "Não exibe mensagens de progresso"
 msgid "Don’t turn off echo for passphrases"
 msgstr "Não desativa o exibição para senhas"
 
-#: common/mlcustomize/customize_cmdline.ml:259
+#: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
 msgstr "Edita arquivo usando expressão Perl"
 
@@ -735,7 +735,7 @@ msgstr "Habilita mensagens de depuração do libguestfs"
 msgid "Enable tracing of libguestfs calls"
 msgstr "Habilita rastreamento de chamadas do libguestfs"
 
-#: common/mlcustomize/customize_cmdline.ml:515
+#: common/mlcustomize/customize_cmdline.ml:528
 #, fuzzy
 #| msgid "SELinux relabelling"
 msgid "Exclude directories from SELinux relabelling"
@@ -749,29 +749,35 @@ msgstr "Domínio de Armazenamento de Exportação"
 msgid "External command to run"
 msgstr "Comando externo para executar"
 
-#. common/mlcustomize/customize_cmdline.ml:420
-#. common/mlcustomize/customize_cmdline.ml:385
-#: common/mlcustomize/customize_cmdline.ml:426
+#. common/mlcustomize/customize_cmdline.ml:433
+#. common/mlcustomize/customize_cmdline.ml:387
+#: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
 msgstr "ARQUIVO"
 
-#: common/mlcustomize/customize_cmdline.ml:467
+#: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
 msgstr "ARQUIVO:CONTEÚDO"
 
-#: common/mlcustomize/customize_cmdline.ml:456
+#: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
 msgstr "ARQUIVO:DESTINO"
 
-#: common/mlcustomize/customize_cmdline.ml:254
+#: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
 msgstr "ARQUIVO:EXPR"
 
-#: common/mlcustomize/customize_cmdline.ml:182
+#: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
 msgstr "ARQUIVO:LINHA"
 
-#: common/mlcustomize/customize_cmdline.ml:215
+#: common/mlcustomize/customize_cmdline.ml:394
+#, fuzzy
+#| msgid "FILENAME"
+msgid "FILE:NAME:VALUE"
+msgstr "NOME-DE-ARQUIVO"
+
+#: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
 msgstr "NOME-DE-ARQUIVO"
 
@@ -780,7 +786,7 @@ msgstr "NOME-DE-ARQUIVO"
 msgid "Finishing off"
 msgstr "Finalizando"
 
-#: common/mlcustomize/customize_cmdline.ml:287
+#: common/mlcustomize/customize_cmdline.ml:289
 msgid "HOSTNAME"
 msgstr "NOME-DO-HOST"
 
@@ -800,19 +806,19 @@ msgstr ""
 "\n"
 "  %s -v -x [...]"
 
-#: common/mlcustomize/customize_cmdline.ml:398
+#: common/mlcustomize/customize_cmdline.ml:411
 msgid "Inject a public key into the guest"
 msgstr "Injeta uma chave pública em um convidado"
 
-#: common/mlcustomize/customize_cmdline.ml:294
+#: common/mlcustomize/customize_cmdline.ml:296
 msgid "Inject the Balloon Server into a Windows guest"
 msgstr "Injeta o Balloon Server em um convidado Windows"
 
-#: common/mlcustomize/customize_cmdline.ml:300
+#: common/mlcustomize/customize_cmdline.ml:302
 msgid "Inject the QEMU Guest Agent into a Windows guest"
 msgstr "Injeta o QEMU Guest Agent em um convidado Windows"
 
-#: common/mlcustomize/customize_cmdline.ml:306
+#: common/mlcustomize/customize_cmdline.ml:308
 msgid "Inject virtio-win drivers into a Windows guest"
 msgstr "Injeta drivers virtio-win em um convidado Windows"
 
@@ -958,7 +964,7 @@ msgstr "Instalando script de primeira inicialização: %s"
 msgid "Installing packages: %s"
 msgstr "Instalando pacotes: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:237
+#: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
 msgstr "CAMINHOLOCAL:DIRREMOTO"
 
@@ -971,9 +977,9 @@ msgstr "URI do Libvirt"
 msgid "Linking: %s -> %s"
 msgstr "Vinculando: %s -> %s"
 
-#. common/mlcustomize/customize_cmdline.ml:299
-#. common/mlcustomize/customize_cmdline.ml:293
-#: common/mlcustomize/customize_cmdline.ml:305
+#. common/mlcustomize/customize_cmdline.ml:301
+#. common/mlcustomize/customize_cmdline.ml:295
+#: common/mlcustomize/customize_cmdline.ml:307
 msgid "METHOD"
 msgstr "MÉTODO"
 
@@ -997,7 +1003,7 @@ msgstr "Mapeia ponte ‘in’ para ‘out’"
 msgid "Map network ‘in’ to ‘out’"
 msgstr "Mapeia rede ‘in’ para ‘out’"
 
-#: common/mlcustomize/customize_cmdline.ml:345
+#: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
 msgstr "Move arquivos em uma imagem de disco"
 
@@ -1032,7 +1038,7 @@ msgstr ""
 "necessário para instalar os scripts de inicialização do Windows. Você pode "
 "obter um compilando o rhsrvany (https://github.com/rwmjones/rhsrvany)"
 
-#: common/mlcustomize/customize_cmdline.ml:521
+#: common/mlcustomize/customize_cmdline.ml:534
 #, fuzzy
 #| msgid "Create a directory"
 msgid "Only relabel FHS directories"
@@ -1161,18 +1167,18 @@ msgstr ""
 "  -oo compressed      Compacta o arquivo de saída (usado apenas com -of "
 "qcow2)\n"
 
-#. common/mlcustomize/customize_cmdline.ml:247
-#: common/mlcustomize/customize_cmdline.ml:432
+#. common/mlcustomize/customize_cmdline.ml:249
+#: common/mlcustomize/customize_cmdline.ml:445
 msgid "PATH"
 msgstr "CAMINHO"
 
-#: common/mlcustomize/customize_cmdline.ml:193
+#: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
 msgstr "PERMISSÕES:ARQUIVO"
 
-#. common/mlcustomize/customize_cmdline.ml:312
-#. common/mlcustomize/customize_cmdline.ml:277
-#: common/mlcustomize/customize_cmdline.ml:439
+#. common/mlcustomize/customize_cmdline.ml:314
+#. common/mlcustomize/customize_cmdline.ml:279
+#: common/mlcustomize/customize_cmdline.ml:452
 msgid "PKG,PKG.."
 msgstr "PKG,PKG.."
 
@@ -1184,7 +1190,7 @@ msgstr "Prefira 'virtio-blk' ou 'virtio-scsi'"
 msgid "Print source and stop"
 msgstr "Exibe a fonte e para"
 
-#: common/mlcustomize/customize_cmdline.ml:220
+#: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
 msgstr "Lê comandos personalizados do arquivo"
 
@@ -1192,11 +1198,11 @@ msgstr "Lê comandos personalizados do arquivo"
 msgid "Read passphrases from stdin"
 msgstr "Lê senhas da entrada padrão (stdin)"
 
-#: common/mlcustomize/customize_cmdline.ml:433
+#: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
 msgstr "Trunca recursivamente todos os arquivos no diretório"
 
-#: common/mlcustomize/customize_run.ml:303
+#: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
 msgstr "Truncando recursivamente: %s"
 
@@ -1204,23 +1210,23 @@ msgstr "Truncando recursivamente: %s"
 msgid "Rename guest when converting"
 msgstr "Renomeia o convidado ao converter"
 
-#: common/mlcustomize/customize_cmdline.ml:271
+#: common/mlcustomize/customize_cmdline.ml:273
 msgid "Run command at first guest boot"
 msgstr "Executa o comando na primeira inicialização do convidado"
 
-#: common/mlcustomize/customize_cmdline.ml:380
+#: common/mlcustomize/customize_cmdline.ml:382
 msgid "Run command in disk image"
 msgstr "Executa comando na imagem de disco"
 
-#: common/mlcustomize/customize_cmdline.ml:265
+#: common/mlcustomize/customize_cmdline.ml:267
 msgid "Run script at first guest boot"
 msgstr "Executa script na primeira inicialização do convidado"
 
-#: common/mlcustomize/customize_cmdline.ml:374
+#: common/mlcustomize/customize_cmdline.ml:376
 msgid "Run script in disk image"
 msgstr "Executa script na imagem de disco"
 
-#: common/mlcustomize/customize_cmdline.ml:421
+#: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
 msgstr "Executa touch em um arquivo"
 
@@ -1232,7 +1238,7 @@ msgstr "Executa até N instâncias de nbdcopy em paralelo"
 msgid "Running external command"
 msgstr "Executando comando externo"
 
-#: common/mlcustomize/customize_run.ml:312
+#: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
 msgstr "Executando touch: %s"
 
@@ -1241,60 +1247,68 @@ msgstr "Executando touch: %s"
 msgid "Running: %s"
 msgstr "Executando: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:264
-#: common/mlcustomize/customize_cmdline.ml:373
+#. common/mlcustomize/customize_cmdline.ml:266
+#: common/mlcustomize/customize_cmdline.ml:375
 msgid "SCRIPT"
 msgstr "SCRIPT"
 
 #: common/mltools/tools_utils.ml:430
-#: common/mlcustomize/customize_cmdline.ml:363
+#: common/mlcustomize/customize_cmdline.ml:365
 msgid "SELECTOR"
 msgstr "SELETOR"
 
-#: common/mlcustomize/customize_run.ml:372
+#: common/mlcustomize/customize_run.ml:376
 msgid "SELinux relabelling"
 msgstr "Re-rotulação SELinux"
 
-#: common/mlcustomize/customize_run.ml:374
+#: common/mlcustomize/customize_run.ml:378
 #, fuzzy
 #| msgid "SELinux relabelling"
 msgid "SELinux relabelling deferred to first boot"
 msgstr "Re-rotulação SELinux"
 
-#: common/mlcustomize/customize_run.ml:373
+#: common/mlcustomize/customize_run.ml:377
 #, fuzzy
 #| msgid "SELinux relabelling"
 msgid "SELinux relabelling only FHS"
 msgstr "Re-rotulação SELinux"
 
-#. common/mlcustomize/customize_cmdline.ml:226
-#: common/mlcustomize/customize_cmdline.ml:340
+#. common/mlcustomize/customize_cmdline.ml:228
+#: common/mlcustomize/customize_cmdline.ml:342
 msgid "SOURCE:DEST"
 msgstr "FONTE:DESTINO"
 
-#: common/mlcustomize/customize_run.ml:292
+#: common/mlcustomize/customize_run.ml:296
 msgid "SSH key could not be injected for this type of guest"
 msgstr "A chave SSH não pôde ser injetada para este tipo de convidado"
 
-#: common/mlcustomize/customize_run.ml:289
+#: common/mlcustomize/customize_run.ml:293
 msgid "SSH key inject: %s"
 msgstr "Injeção de chave SSH: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:386
+#: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
 msgstr "Exclui permanentemente um arquivo"
 
-#: common/mlcustomize/customize_cmdline.ml:478
+#: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
 msgstr "Exclui permanentemente o arquivo de log de compilação"
 
-#: common/mlcustomize/customize_run.ml:386
+#: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
 msgstr "Excluindo permanentemente o arquivo de log"
 
 #: common/mlcustomize/customize_run.ml:284
 msgid "Scrubbing: %s"
 msgstr "Excluindo permanentemente: %s"
+
+#: common/mlcustomize/customize_cmdline.ml:399
+msgid "Set an extended attribute, including SELinux label"
+msgstr ""
+
+#: common/mlcustomize/customize_run.ml:288
+msgid "Set extended attribute %s on %s"
+msgstr ""
 
 #. in-place/in_place.ml:183
 #: v2v/v2v.ml:219 open/open.ml:76 inspector/inspector.ml:173
@@ -1334,7 +1348,7 @@ msgstr "Define o modo de saída (padrão: libvirt)"
 msgid "Set output storage location"
 msgstr "Define o local de armazenamento da saída"
 
-#: common/mlcustomize/customize_cmdline.ml:488
+#: common/mlcustomize/customize_cmdline.ml:501
 msgid "Set password crypto"
 msgstr "Define crypto da senha"
 
@@ -1342,15 +1356,15 @@ msgstr "Define crypto da senha"
 msgid "Set program name"
 msgstr "Define o nome do programa"
 
-#: common/mlcustomize/customize_cmdline.ml:368
+#: common/mlcustomize/customize_cmdline.ml:370
 msgid "Set root password"
 msgstr "Define a senha do root"
 
-#: common/mlcustomize/customize_cmdline.ml:415
+#: common/mlcustomize/customize_cmdline.ml:428
 msgid "Set the default timezone"
 msgstr "Define o fuso horário padrão"
 
-#: common/mlcustomize/customize_cmdline.ml:288
+#: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
 msgstr "Define nome de host"
 
@@ -1358,7 +1372,7 @@ msgstr "Define nome de host"
 msgid "Set the output filename"
 msgstr "Define o nome de arquivo da saída"
 
-#: common/mlcustomize/customize_cmdline.ml:357
+#: common/mlcustomize/customize_cmdline.ml:359
 msgid "Set user password"
 msgstr "Define a senha do usuário"
 
@@ -1366,7 +1380,7 @@ msgstr "Define a senha do usuário"
 msgid "Setting a random seed"
 msgstr "Definindo uma semente aleatória"
 
-#: common/mlcustomize/customize_run.ml:359
+#: common/mlcustomize/customize_run.ml:363
 msgid "Setting passwords"
 msgstr "Definindo senhas"
 
@@ -1382,7 +1396,7 @@ msgstr "Definindo o nome de host: %s"
 msgid "Setting the machine ID in %s"
 msgstr "Definindo o ID de máquina em %s"
 
-#: common/mlcustomize/customize_run.ml:307
+#: common/mlcustomize/customize_run.ml:311
 msgid "Setting the timezone: %s"
 msgstr "Definindo o fuso horário: %s"
 
@@ -1403,15 +1417,15 @@ msgstr "Informações de fonte do convidado (a opção --print-source):\n"
 msgid "Specify a LUKS key"
 msgstr "Especifica uma chave LUKS"
 
-#: common/mlcustomize/customize_cmdline.ml:404
+#: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
 msgstr "ARQUIVOTAR:DIRREMOTO"
 
-#: common/mlcustomize/customize_cmdline.ml:323
+#: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
 msgstr "ALVO:LINK[:LINK..]"
 
-#: common/mlcustomize/customize_cmdline.ml:414
+#: common/mlcustomize/customize_cmdline.ml:427
 msgid "TIMEZONE"
 msgstr "FUSO-HORÁRIO"
 
@@ -1458,51 +1472,51 @@ msgstr ""
 "métodos de conversão alternativos descritos na seção \"NOTES\" de virt-v2v-"
 "input-vmware(1)."
 
-#: common/mlcustomize/customize_cmdline.ml:427
+#: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
 msgstr "Trunca um arquivo para tamanho zero"
 
-#: common/mlcustomize/customize_run.ml:299
+#: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
 msgstr "Truncando: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:204
+#: common/mlcustomize/customize_cmdline.ml:206
 msgid "UID:GID:PATH"
 msgstr "UID:GID:CAMINHO"
 
-#: common/mlcustomize/customize_cmdline.ml:351
+#: common/mlcustomize/customize_cmdline.ml:353
 msgid "USER:SELECTOR"
 msgstr "USUÁRIO:SELETOR"
 
-#: common/mlcustomize/customize_cmdline.ml:392
+#: common/mlcustomize/customize_cmdline.ml:405
 msgid "USER[:SELECTOR]"
 msgstr "USUÁRIO[:SELETOR]"
 
-#: common/mlcustomize/customize_cmdline.ml:444
+#: common/mlcustomize/customize_cmdline.ml:457
 msgid "Uninstall package(s)"
 msgstr "Desinstala pacote(s)"
 
-#: common/mlcustomize/customize_run.ml:316
+#: common/mlcustomize/customize_run.ml:320
 msgid "Uninstalling packages: %s"
 msgstr "Desinstalando pacotes: %s"
 
-#: common/mlcustomize/customize_run.ml:295
+#: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
 msgstr "Desempacotamento de arquivo tar: %s para %s"
 
-#: common/mlcustomize/customize_cmdline.ml:450
+#: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
 msgstr "Atualiza pacotes"
 
-#: common/mlcustomize/customize_run.ml:321
+#: common/mlcustomize/customize_run.ml:325
 msgid "Updating packages"
 msgstr "Atualizando pacotes"
 
-#: common/mlcustomize/customize_cmdline.ml:461
+#: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
 msgstr "Atualiza arquivo local para destino"
 
-#: common/mlcustomize/customize_run.ml:326
+#: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
 msgstr "Enviando: %s para %s"
 
@@ -1528,11 +1542,11 @@ msgid "Wrap log messages even if not tty"
 msgstr ""
 "Quebra linha de mensagens de log mesmo se não estiver no terminal (tty)"
 
-#: common/mlcustomize/customize_cmdline.ml:472
+#: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
 msgstr "Escreve o arquivo"
 
-#: common/mlcustomize/customize_run.ml:351
+#: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
 msgstr "Escrevendo: %s"
 
@@ -1684,13 +1698,13 @@ msgstr ""
 "não foi possível gravar arquivos no servidor NFS como %d:%d. Você pode "
 "tentar interromper o virt-v2v (^C) e executá-lo novamente como root."
 
-#: common/mlcustomize/customize_cmdline.ml:541
+#: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
 msgstr ""
 "O comando '%s' não pode ser usado em arquivos de comando; consulte a página "
 "man"
 
-#: common/mlcustomize/customize_cmdline.ml:558
+#: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
 msgstr "o comando '%s' não é válido, consulte a página man"
 
@@ -2141,9 +2155,9 @@ msgstr "parâmetro de -n/--network inválido"
 msgid "invalid cpuid.coresPerSocket < number of vCPUs"
 msgstr "cpuid.coresPerSocket inválido < número de vCPUs"
 
-#. common/mlcustomize/customize_cmdline.ml:165
-#. common/mlcustomize/customize_cmdline.ml:157
-#: common/mlcustomize/customize_cmdline.ml:173
+#. common/mlcustomize/customize_cmdline.ml:167
+#. common/mlcustomize/customize_cmdline.ml:159
+#: common/mlcustomize/customize_cmdline.ml:175
 msgid "invalid format for '--%s' parameter, see the man page"
 msgstr "formato inválido para o parâmetro de '--%s'; consulte a página man"
 
@@ -2231,7 +2245,7 @@ msgstr ""
 "o manifesto tem uma soma de verificação para um arquivo não existente %s "
 "(ignorado)"
 
-#: common/mlcustomize/customize_cmdline.ml:484
+#: common/mlcustomize/customize_cmdline.ml:497
 msgid "md5|sha256|sha512"
 msgstr ""
 
@@ -2641,7 +2655,7 @@ msgstr ""
 "%s versão %d.%d.\n"
 "Se isso estiver incorreto, use a opção --password-crypto e registre um bug."
 
-#: common/mlcustomize/customize_run.ml:364
+#: common/mlcustomize/customize_run.ml:368
 msgid "passwords could not be set for this type of guest"
 msgstr "senhas não puderam ser definidas para este tipo de convidado"
 
@@ -2958,7 +2972,7 @@ msgstr "este módulo de saída não suporta copiar mais de %d discos"
 msgid "timezone '%s' does not exist, use a location like 'Europe/London'"
 msgstr "o fuso horário '%s' não existe, use um local como 'Europa/Londres'"
 
-#: common/mlcustomize/customize_run.ml:309
+#: common/mlcustomize/customize_run.ml:313
 msgid "timezone could not be set for this type of guest"
 msgstr "o fuso horário não pôde ser definido para este tipo de convidado"
 
