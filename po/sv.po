@@ -1,0 +1,3344 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Red Hat Inc.
+# This file is distributed under the same license as the virt-v2v package.
+# Daniel Nylander <po@danielnylander.se>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: virt-v2v 2.13.10\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
+"POT-Creation-Date: 2026-04-29 12:01+0100\n"
+"PO-Revision-Date: 2026-11-30 16:40+0000\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
+"libguestfs/virt-v2v-master/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. common/mltools/tools_utils.ml:239
+#: input/input_ova.ml:340 input/input_ova.ml:145
+msgid "%s"
+msgstr "%s"
+
+#: common/mltools/getopt.ml:73
+msgid ""
+"%s\n"
+"Options:\n"
+msgstr ""
+"%s\n"
+"Alternativ:\n"
+
+#: common/mltools/tools_utils.ml:703
+msgid "%s (ignored)"
+msgstr "%s (ignoreras)"
+
+#: common/mltools/checksums.ml:71
+msgid "%s did not return any output"
+msgstr "%s returnerade ingen utdata"
+
+#: common/mlcustomize/customize_run.ml:188
+msgid "%s does not exist in the guest"
+msgstr "%s finns inte i gästen"
+
+#: output/output_ovirt.ml:275
+msgid ""
+"%s does not exist or is not a directory.\n"
+"\n"
+"Most likely cause: Either the %s (%s) has not been attached to any Data "
+"Center, or the path %s is not an %s at all.\n"
+"\n"
+"You have to attach the %s to a Data Center using the oVirt user interface "
+"first.\n"
+"\n"
+"If you don’t know what the %s mount point should be then you can also find "
+"this out through the oVirt user interface."
+msgstr ""
+"%s finns inte eller är inte en katalog.\n"
+"\n"
+"Trolig orsak: Antingen har %s (%s) inte kopplats till något datacenter, "
+"eller så är sökvägen %s inte alls en %s.\n"
+"\n"
+"Du måste först koppla %s till ett datacenter med oVirt-gränssnittet.\n"
+"\n"
+"Om du inte vet vilken monteringspunkt %s ska använda kan du ta reda på det "
+"via oVirt-gränssnittet."
+
+#: common/mlcustomize/customize_run.ml:118
+msgid "%s ignored for non-Windows guest"
+msgstr "%s ignoreras för en gäst som inte kör Windows"
+
+#: common/mlcustomize/customize_run.ml:191
+msgid "%s is not a regular file in the guest"
+msgstr "%s är inte en vanlig fil i gästen"
+
+#. open/open.ml:39
+#. inspector/inspector.ml:159
+#. inspector/inspector.ml:40
+#. in-place/in_place.ml:169
+#. in-place/in_place.ml:45
+#: v2v/v2v.ml:199 v2v/v2v.ml:188 v2v/v2v.ml:164 v2v/v2v.ml:44 open/open.ml:68
+msgid "%s option used more than once on the command line"
+msgstr "alternativet %s angavs flera gånger på kommandoraden"
+
+#: common/mltools/tools_utils.ml:235 common/mltools/tools_utils.ml:203
+msgid "%s: %s"
+msgstr "%s: %s"
+
+#: common/mltools/tools_utils.ml:237
+msgid "%s: %s: %s"
+msgstr "%s: %s: %s"
+
+#: common/mltools/on_exit.ml:77
+msgid ""
+"%s: Exiting on signal %s\n"
+"%!"
+msgstr ""
+"%s: Avslutar efter signal %s\n"
+"%!"
+
+#: common/mlcustomize/inject_virtio_win.ml:98
+msgid "%s: cannot open virtio-win ISO file: %s"
+msgstr "%s: det går inte att öppna virtio-win-ISO-filen: %s"
+
+#: common/mlcustomize/customize_run.ml:66
+msgid "%s: command exited with an error"
+msgstr "%s: kommandot avslutades med ett fel"
+
+#: v2v/v2v.ml:284
+msgid ""
+"%s: convert a guest to use KVM\n"
+"\n"
+"virt-v2v -ic vpx://vcenter.example.com/Datacenter/esxi -os imported "
+"esx_guest\n"
+"\n"
+"virt-v2v -i libvirtxml guest-domain.xml -o local -os /var/tmp\n"
+"\n"
+"virt-v2v -i disk disk.img -o local -os /var/tmp\n"
+"\n"
+"There is a companion front-end called \"virt-p2v\" which comes as an\n"
+"ISO or CD image that can be booted on physical machines.\n"
+"\n"
+"A short summary of the options is given below.  For detailed help please\n"
+"read the man page virt-v2v(1).\n"
+msgstr ""
+"%s: konvertera en gäst så att den använder KVM\n"
+"\n"
+"virt-v2v -ic vpx://vcenter.example.com/Datacenter/esxi -os imported "
+"esx_guest\n"
+"\n"
+"virt-v2v -i libvirtxml guest-domain.xml -o local -os /var/tmp\n"
+"\n"
+"virt-v2v -i disk disk.img -o local -os /var/tmp\n"
+"\n"
+"Det finns även ett gränssnitt, ”virt-p2v”, som levereras som en\n"
+"ISO- eller CD-avbildning som kan startas på fysiska datorer.\n"
+"\n"
+"Nedan följer en kort sammanfattning av alternativen. Läs manualsidan\n"
+"virt-v2v(1) för mer utförlig hjälp.\n"
+
+#: in-place/in_place.ml:228
+msgid ""
+"%s: convert a guest to use KVM in-place\n"
+"\n"
+"Note this program modifies the guest in-place with no backup.\n"
+"Normally you should use virt-v2v.\n"
+"\n"
+"virt-v2v-in-place -i libvirtxml guest-domain.xml\n"
+"\n"
+"virt-v2v-in-place -i disk disk.img\n"
+"\n"
+"A short summary of the options is given below.  For detailed help please\n"
+"read the man page virt-v2v-in-place(1).\n"
+msgstr ""
+"%s: konvertera en gäst så att den använder KVM på plats\n"
+"\n"
+"Observera att programmet ändrar gästen på plats utan säkerhetskopia.\n"
+"Normalt bör du använda virt-v2v.\n"
+"\n"
+"virt-v2v-in-place -i libvirtxml guest-domain.xml\n"
+"\n"
+"virt-v2v-in-place -i disk disk.img\n"
+"\n"
+"Nedan följer en kort sammanfattning av alternativen. Läs manualsidan\n"
+"virt-v2v-in-place(1) för mer utförlig hjälp.\n"
+
+#: input/input_vddk.ml:207 input/input_nfc.ml:162
+msgid "%s: enter password for ‘%s’: "
+msgstr "%s: ange lösenord för ”%s”: "
+
+#: common/mltools/tools_utils.ml:173
+msgid "%s: error: %s"
+msgstr "%s: fel: %s"
+
+#: inspector/inspector.ml:210
+msgid ""
+"%s: estimate disk space needed before virt-v2v conversion\n"
+"\n"
+"virt-v2v-inspector -i disk disk.img [-O output.xml]\n"
+"\n"
+"A short summary of the options is given below.  For detailed help please\n"
+"read the man page virt-v2v-inspector(1).\n"
+msgstr ""
+"%s: uppskatta diskutrymmet som behövs före virt-v2v-konvertering\n"
+"\n"
+"virt-v2v-inspector -i disk disk.img [-O output.xml]\n"
+"\n"
+"Nedan följer en kort sammanfattning av alternativen. Läs manualsidan\n"
+"virt-v2v-inspector(1) för mer utförlig hjälp.\n"
+
+#: open/open.ml:94
+msgid ""
+"%s: open the virt-v2v input and run a program on it\n"
+"\n"
+"virt-v2v-open -i disk disk.img --run 'virt-inspector --format=raw @@'\n"
+"\n"
+"A short summary of the options is given below.  For detailed help please\n"
+"read the man page virt-v2v-open(1).\n"
+msgstr ""
+"%s: öppna virt-v2v-indata och kör ett program mot den\n"
+"\n"
+"virt-v2v-open -i disk disk.img --run 'virt-inspector --format=raw @@'\n"
+"\n"
+"Nedan följer en kort sammanfattning av alternativen. Läs manualsidan\n"
+"virt-v2v-open(1) för mer utförlig hjälp.\n"
+
+#: common/mltools/tools_utils.ml:734
+msgid "%s: operation timed out"
+msgstr "%s: tidsgränsen för åtgärden överskreds"
+
+#: input/OVA.ml:127 input/OVA.ml:121
+msgid ""
+"%s: unsupported file format\n"
+"\n"
+"Formats which we currently understand for '-i ova' are: tar (uncompressed, "
+"compress with gzip or xz), zip"
+msgstr ""
+"%s: filformatet stöds inte\n"
+"\n"
+"Format som för närvarande stöds för '-i ova' är: tar (okomprimerat, "
+"komprimerat med gzip eller xz) och zip"
+
+#: common/mltools/tools_utils.ml:192
+msgid "%s: warning: %s"
+msgstr "%s: varning: %s"
+
+#. common/mlcustomize/customize_cmdline.ml:270
+#: common/mlcustomize/customize_cmdline.ml:379
+msgid "'CMD+ARGS'"
+msgstr "'CMD+ARGS'"
+
+#: common/mlcustomize/customize_run.ml:138
+msgid ""
+"--append-line: line must not contain newline characters.  Use the --append-"
+"line option multiple times to add several lines."
+msgstr ""
+"--append-line: raden får inte innehålla nyradstecken. Använd --append-line "
+"flera gånger för att lägga till flera rader."
+
+#: common/mlcustomize/customize_run.ml:157
+msgid "--chown: could not parse numeric UID:GID from %s:%s"
+msgstr "--chown: det gick inte att tolka numeriskt UID:GID från %s:%s"
+
+#: common/mlcustomize/customize_run.ml:221
+msgid ""
+"--inject-blnsvr: blnsvr.exe not found in virtio-win source that you specified"
+msgstr ""
+"--inject-blnsvr: blnsvr.exe hittades inte i den angivna virtio-win-källan"
+
+#: common/mlcustomize/customize_run.ml:230
+msgid ""
+"--inject-qemu-ga: QEMU Guest Agent MSI not found in virtio-win source that "
+"you specified"
+msgstr ""
+"--inject-qemu-ga: QEMU Guest Agent MSI hittades inte i den angivna virtio-"
+"win-källan"
+
+#: common/mlcustomize/customize_run.ml:246
+msgid ""
+"--inject-virtio-win: virtio drivers were not found for this Windows version "
+"in the virtio-win source that you specified"
+msgstr ""
+"--inject-virtio-win: inga virtio-drivrutiner hittades för den här Windows-"
+"versionen i den angivna virtio-win-källan"
+
+#: v2v/v2v.ml:151 inspector/inspector.ml:142 in-place/in_place.ml:148
+msgid "--mac ip prefix length field is out of range"
+msgstr "--mac IP-prefixlängdsfältet ligger utanför intervallet"
+
+#: v2v/v2v.ml:349
+msgid "--parallel parameter must be >= 1"
+msgstr "parametern --parallel måste vara >= 1"
+
+#: input/input_disk.ml:43
+msgid "-i disk: expecting a disk image (filename) on the command line"
+msgstr "-i disk: förväntade en diskavbildning (filnamn) på kommandoraden"
+
+#: input/input_xen_ssh.ml:65
+msgid "-i libvirt: expecting -ic parameter for Xen over SSH connection"
+msgstr "-i libvirt: förväntade parametern -ic för Xen via SSH-anslutning"
+
+#: input/input_vddk.ml:142 input/input_vcenter_https.ml:88
+#: input/input_nfc.ml:99
+msgid "-i libvirt: expecting -ic parameter for vcenter connection"
+msgstr "-i libvirt: förväntade parametern -ic för anslutning till vCenter"
+
+#: input/input_vcenter_https.ml:101
+msgid "-i libvirt: expecting -ic parameter to contain vcenter server name"
+msgstr "-i libvirt: parametern -ic måste innehålla vCenter-servernamnet"
+
+#: input/input_vcenter_https.ml:78
+msgid "-i libvirt: expecting -ip passwordfile parameter for vCenter connection"
+msgstr ""
+"-i libvirt: förväntade parametern -ip passwordfile för vCenter-anslutningen"
+
+#. input/input_vcenter_https.ml:70
+#. input/input_nfc.ml:89
+#. input/input_libvirt.ml:41
+#: input/input_xen_ssh.ml:57 input/input_vddk.ml:132
+msgid "-i libvirt: expecting a libvirt guest name on the command line"
+msgstr "-i libvirt: förväntade ett libvirt-gästnamn på kommandoraden"
+
+#: input/input_libvirt.ml:59
+msgid "-i libvirtxml: expecting a libvirt XML filename on the command line"
+msgstr "-i libvirtxml: förväntade ett libvirt-XML-filnamn på kommandoraden"
+
+#: input/input_libvirt.ml:78
+msgid "-i libvirtxml: ‘-io %s’ is not a valid input option"
+msgstr "-i libvirtxml: ”-io %s” är inte ett giltigt indataval"
+
+#: input/input_ova.ml:437
+msgid "-i ova: OVF references file ‘%s’ which was not found in the OVA archive"
+msgstr "-i ova: OVF refererar till filen ”%s” som inte hittades i OVA-arkivet"
+
+#: input/input_ova.ml:248
+msgid "-i ova: chunk number ‘%s’ of disk ‘%s’ is too large"
+msgstr "-i ova: chunknumret ”%s” för disken ”%s” är för stort"
+
+#: input/input_ova.ml:258
+msgid ""
+"-i ova: chunked disk ‘%s’ is missing chunk %d (or has duplicate chunks, "
+"found ‘%s’)"
+msgstr ""
+"-i ova: chunkad disk ”%s” saknar chunk %d (eller innehåller dubbletter; "
+"hittade ”%s”)"
+
+#: input/input_ova.ml:86
+msgid ""
+"-i ova: corrupt OVA: checksum of disk %s does not match manifest (actual = "
+"%s, expected = %s)"
+msgstr ""
+"-i ova: skadat OVA-arkiv: kontrollsumman för disken %s stämmer inte med "
+"manifestet (faktisk = %s, förväntad = %s)"
+
+#: input/input_ova.ml:415
+msgid ""
+"-i ova: error reconstructing chunked disk ‘%s’, see earlier error messages"
+msgstr ""
+"-i ova: fel när den chunkade disken ”%s” återskapades; se tidigare "
+"felmeddelanden"
+
+#: input/input_ova.ml:60
+msgid "-i ova: expecting an OVA file name on the command line"
+msgstr "-i ova: förväntade ett OVA-filnamn på kommandoraden"
+
+#: input/OVA.ml:361
+msgid ""
+"-i ova: invalid OVA file: path ‘%s’ references a file outside the archive"
+msgstr ""
+"-i ova: ogiltig OVA-fil: sökvägen ”%s” hänvisar till en fil utanför arkivet"
+
+#: input/input_vmx.ml:57
+msgid "-i vmx: cannot use -it nfc|vddk in this input mode"
+msgstr "-i vmx: det går inte att använda -it nfc|vddk i det här indataläget"
+
+#: input/input_vmx.ml:61
+msgid "-i vmx: expecting a VMX file or ssh:// URI"
+msgstr "-i vmx: förväntade en VMX-fil eller en ssh://-URI"
+
+#: input/input_libvirt.ml:75
+msgid "-io nbd-tls-certificates: missing directory path"
+msgstr "-io nbd-tls-certificates: katalogsökväg saknas"
+
+#: input/vCenter.ml:159
+msgid ""
+"-ip PASSWORD_FILE parameter ignored because 'user@' was not given in the URL"
+msgstr ""
+"parametern -ip PASSWORD_FILE ignoreras eftersom 'user@' inte angavs i URL:en"
+
+#: input/input_nfc.ml:76
+msgid "-it nfc: ‘-io %s’ is not a valid input option"
+msgstr "-it nfc: ”-io %s” är inte ett giltigt indataval"
+
+#: input/input_vddk.ml:119
+msgid "-it vddk: ‘-io %s’ is not a valid input option"
+msgstr "-it vddk: ”-io %s” är inte ett giltigt indataval"
+
+#: output/output.ml:54
+msgid "-o %s: %s option cannot be used in this output mode"
+msgstr "-o %s: alternativet %s kan inte användas i det här utdataläget"
+
+#: output/output_disk.ml:66
+msgid "-o disk: output directory was not specified, use '-os /dir'"
+msgstr "-o disk: utdatakatalogen angavs inte; använd '-os /dir'"
+
+#: output/output_libvirt.ml:59 output/output_disk.ml:56
+msgid "-o disk: unknown output option ‘-oo %s’"
+msgstr "-o disk: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_kubevirt.ml:81
+msgid "-o kubevirt: output directory was not specified, use '-os /dir'"
+msgstr "-o kubevirt: utdatakatalogen angavs inte; använd '-os /dir'"
+
+#: output/output_kubevirt.ml:91
+msgid ""
+"-o kubevirt: the guest name must contain only lowercase alphanumeric "
+"characters, '-' or '.', and must start and end with an alphanumeric "
+"character.  Rerun virt-v2v with the '-on name' option to rename it."
+msgstr ""
+"-o kubevirt: gästens namn får bara innehålla gemena alfanumeriska tecken, '-"
+"' eller '.', och måste börja och sluta med ett alfanumeriskt tecken. Kör "
+"virt-v2v igen med alternativet '-on namn' för att byta namn."
+
+#: output/output_kubevirt.ml:71
+msgid "-o kubevirt: unknown output option ‘-oo %s’"
+msgstr "-o kubevirt: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_libvirt.ml:120
+msgid ""
+"-o libvirt: output pool ‘%s’ does not have /pool/target/path element.  See "
+"virt-v2v-output-local(1)"
+msgstr ""
+"-o libvirt: utdatapoolen ”%s” saknar elementet /pool/target/path. Se virt-"
+"v2v-output-local(1)"
+
+#: output/output_libvirt.ml:124
+msgid ""
+"-o libvirt: output pool ‘%s’ has type='dir' but the /pool/target/path "
+"element is not a local directory.  See virt-v2v-output-local(1)"
+msgstr ""
+"-o libvirt: utdatapoolen ”%s” har typen type='dir', men elementet /pool/"
+"target/path är inte en lokal katalog. Se virt-v2v-output-local(1)"
+
+#: output/output_libvirt.ml:116
+msgid ""
+"-o libvirt: output pool ‘%s’ is not a directory (type='dir').  See virt-v2v-"
+"output-local(1)"
+msgstr ""
+"-o libvirt: utdatapoolen ”%s” är inte en katalog (type='dir'). Se virt-v2v-"
+"output-local(1)"
+
+#: output/output_openstack.ml:88
+msgid "-o openstack mode only supports -oa sparse -of raw"
+msgstr "-o openstack-läget stöder endast -oa sparse -of raw"
+
+#: output/output_openstack.ml:115
+msgid "-o openstack: unknown output option ‘-oo %s’"
+msgstr "-o openstack: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_ovirt_upload.ml:97
+msgid "-o ovirt-upload: -oo ovirt-cafile set more than once"
+msgstr "-o ovirt-upload: -oo ovirt-cafile angavs flera gånger"
+
+#: output/output_ovirt_upload.ml:101
+msgid "-o ovirt-upload: -oo ovirt-cluster set more than once"
+msgstr "-o ovirt-upload: -oo ovirt-cluster angavs flera gånger"
+
+#: output/output_ovirt_upload.ml:112
+msgid "-o ovirt-upload: invalid UUID for -oo ovirt-disk-uuid"
+msgstr "-o ovirt-upload: ogiltigt UUID för -oo ovirt-disk-uuid"
+
+#: output/output_ovirt_upload.ml:76
+msgid ""
+"-o ovirt-upload: output password file was not specified, use ‘-op’ to point "
+"to a file which contains the password used to connect to the oVirt server"
+msgstr ""
+"-o ovirt-upload: utdatafilen med lösenord angavs inte; använd ”-op” för att "
+"ange en fil som innehåller lösenordet till oVirt-servern"
+
+#: output/output_ovirt_upload.ml:83
+msgid "-o ovirt-upload: output storage was not specified, use ‘-os’"
+msgstr "-o ovirt-upload: utdatalagring angavs inte; använd ”-os”"
+
+#: output/output_ovirt_upload.ml:116
+msgid "-o ovirt-upload: unknown output option ‘-oo %s’"
+msgstr "-o ovirt-upload: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_ovirt_upload.ml:68
+msgid ""
+"-o ovirt-upload: use ‘-oc’ to point to the oVirt server REST API URL, which "
+"is usually https://servername/ovirt-engine/api"
+msgstr ""
+"-o ovirt-upload: använd ”-oc” för att ange oVirt-serverns REST API-URL, som "
+"vanligtvis är https://servername/ovirt-engine/api"
+
+#: output/output_ovirt.ml:51
+msgid "-o ovirt: -os option was not specified"
+msgstr "-o ovirt: alternativet -os angavs inte"
+
+#: output/output_qemu.ml:72
+msgid "-o qemu: output directory was not specified, use '-os /dir'"
+msgstr "-o qemu: utdatakatalogen angavs inte; använd '-os /dir'"
+
+#: output/output_qemu.ml:63
+msgid "-o qemu: unknown output option ‘-oo %s’"
+msgstr "-o qemu: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_vdsm.ml:102
+msgid "-o vdsm: -oo vdsm-image-uuid was not specified"
+msgstr "-o vdsm: -oo vdsm-image-uuid angavs inte"
+
+#: output/output_vdsm.ml:81
+msgid "-o vdsm: -oo vdsm-ovf-output set more than once"
+msgstr "-o vdsm: -oo vdsm-ovf-output angavs flera gånger"
+
+#: output/output_vdsm.ml:77
+msgid "-o vdsm: -oo vdsm-vm-uuid set more than once"
+msgstr "-o vdsm: -oo vdsm-vm-uuid angavs flera gånger"
+
+#: output/output_vdsm.ml:110
+msgid "-o vdsm: -os option was not specified"
+msgstr "-o vdsm: alternativet -os angavs inte"
+
+#: output/output_vdsm.ml:97
+msgid "-o vdsm: either -oo vdsm-vol-uuid or -oo vdsm-vm-uuid was not specified"
+msgstr "-o vdsm: varken -oo vdsm-vol-uuid eller -oo vdsm-vm-uuid angavs"
+
+#: output/output_vdsm.ml:90
+msgid "-o vdsm: unknown output option ‘-oo %s’"
+msgstr "-o vdsm: okänt utdatalternativ ”-oo %s”"
+
+#: output/output_vdsm.ml:74
+msgid "-o vdsm: unknown vdsm-compat level ‘%s’"
+msgstr "-o vdsm: okänd vdsm-compat-nivå ”%s”"
+
+#. output/output_kubevirt.ml:84
+#. output/output_disk.ml:68
+#: output/output_vdsm.ml:112 output/output_qemu.ml:74
+msgid "-os %s: output directory does not exist or is not a directory"
+msgstr "-os %s: utdatakatalogen finns inte eller är inte en katalog"
+
+#: input/parse_libvirt_xml.ml:279
+msgid "<checksum> missing 'method' attribute, ignoring"
+msgstr "<checksum> saknar attributet 'method'; ignorerar"
+
+#: input/parse_libvirt_xml.ml:291
+msgid "<checksum> unknown fail='%s' attribute, ignoring"
+msgstr "<checksum> har okänt attribut fail='%s'; ignorerar"
+
+#: input/parse_libvirt_xml.ml:373 input/parse_libvirt_xml.ml:317
+msgid "<disk type='%s'> was ignored"
+msgstr "<disk type='%s'> ignorerades"
+
+#: input/parse_libvirt_xml.ml:341
+msgid "<disk type='network'> with <source protocol='%s'> was ignored"
+msgstr "<disk type='network'> med <source protocol='%s'> ignorerades"
+
+#: input/parse_libvirt_xml.ml:368
+msgid "<disk type='volume'> with <volume type='%s'> was ignored"
+msgstr "<disk type='volume'> med <volume type='%s'> ignorerades"
+
+#: input/parse_libvirt_xml.ml:299
+msgid "<disk> element with no type attribute ignored"
+msgstr "<disk>-element utan type-attribut ignorerades"
+
+#: input/parse_libvirt_xml.ml:167
+msgid "<listen type='%s'> in the input libvirt XML was ignored"
+msgstr "<listen type='%s'> i indatafilens libvirt-XML ignorerades"
+
+#: input/parse_libvirt_xml.ml:417
+msgid ""
+"<target dev='%s'> was ignored because the device name could not be recognized"
+msgstr ""
+"<target dev='%s'> ignorerades eftersom enhetsnamnet inte kunde identifieras"
+
+#: input/input_vddk.ml:176 input/input_nfc.ml:133
+msgid ""
+"<vmware:moref> was not found in the output of ‘virsh dumpxml \"%s\"’.  The "
+"most likely reason is that libvirt is too old, try upgrading libvirt to ≥ "
+"3.7."
+msgstr ""
+"<vmware:moref> hittades inte i utdata från ”virsh dumpxml \"%s\"”. Troligast "
+"är att libvirt är för gammalt; prova att uppgradera libvirt till ≥ 3.7."
+
+#: common/mlcustomize/customize_cmdline.ml:317
+msgid "Add package(s) to install"
+msgstr "Lägg till paket att installera"
+
+#: common/mlcustomize/customize_cmdline.ml:282
+msgid "Add package(s) to install at first boot"
+msgstr "Lägg till paket som ska installeras vid första uppstarten"
+
+#: common/mlcustomize/customize_cmdline.ml:187
+msgid "Append line(s) to the file"
+msgstr "Lägg till rad(er) i filen"
+
+#: common/mlcustomize/customize_run.ml:142
+msgid "Appending line to %s"
+msgstr "Lägger till en rad i %s"
+
+#: common/mlcustomize/customize_cmdline.ml:209
+msgid "Change the owner user and group ID of a file or directory"
+msgstr "Ändra ägande användare och grupp-ID för en fil eller katalog"
+
+#: common/mlcustomize/customize_cmdline.ml:198
+msgid "Change the permissions of a file"
+msgstr "Ändra behörigheterna för en fil"
+
+#: common/mlcustomize/customize_run.ml:160
+msgid "Changing owner of %s to %d:%d"
+msgstr "Ändrar ägare på %s till %d:%d"
+
+#: common/mlcustomize/customize_run.ml:146
+msgid "Changing permissions of %s to %s"
+msgstr "Ändrar behörigheterna för %s till %s"
+
+#: v2v/v2v.ml:217 inspector/inspector.ml:171 in-place/in_place.ml:181
+msgid "Check filesystems before and after conversion"
+msgstr "Kontrollera filsystemen före och efter konverteringen"
+
+#: input/input_libvirt.ml:207 input/input_libvirt.ml:190
+msgid "Checking %s checksum of disk %d/%d"
+msgstr "Kontrollerar kontrollsumman %s för disk %d/%d"
+
+#: v2v/v2v.ml:215 inspector/inspector.ml:169 in-place/in_place.ml:179
+msgid "Collect output to .tar.xz file"
+msgstr "Samla utdata i en .tar.xz-fil"
+
+#: v2v/v2v.ml:213 inspector/inspector.ml:167 in-place/in_place.ml:177
+msgid "Collect pre-conversion information"
+msgstr "Samla information före konverteringen"
+
+#: common/mlcustomize/customize_cmdline.ml:500
+msgid "Compatibility option doing nothing"
+msgstr "Kompatibilitetsalternativ som inte gör något"
+
+#: common/mlcustomize/customize_cmdline.ml:231
+msgid "Copy files in disk image"
+msgstr "Kopiera filer i diskavbildningen"
+
+#: common/mlcustomize/customize_cmdline.ml:409
+msgid "Copy local files or directories from a tarball into image"
+msgstr ""
+"Kopiera lokala filer eller kataloger från ett tar-arkiv till avbildningen"
+
+#: common/mlcustomize/customize_cmdline.ml:242
+msgid "Copy local files or directories into image"
+msgstr "Kopiera lokala filer eller kataloger till avbildningen"
+
+#: common/mlcustomize/customize_run.ml:173
+msgid "Copying (in image): %s to %s"
+msgstr "Kopierar (i avbildningen): %s till %s"
+
+#: v2v/v2v.ml:526
+msgid "Copying disk %d/%d"
+msgstr "Kopierar disk %d/%d"
+
+#: common/mlcustomize/customize_run.ml:177
+msgid "Copying: %s to %s"
+msgstr "Kopierar: %s till %s"
+
+#: common/mlcustomize/customize_cmdline.ml:334
+msgid "Create a directory"
+msgstr "Skapa en katalog"
+
+#: common/mlcustomize/customize_cmdline.ml:328
+msgid "Create symbolic links"
+msgstr "Skapa symboliska länkar"
+
+#: v2v/v2v.ml:575
+msgid "Creating output metadata"
+msgstr "Skapar utdata-metadata"
+
+#. common/mlcustomize/customize_cmdline.ml:333
+#: common/mlcustomize/customize_cmdline.ml:512
+msgid "DIR"
+msgstr "KATALOG"
+
+#: common/mlcustomize/customize_cmdline.ml:506
+msgid "Defer SELinux relabelling until boot"
+msgstr "Skjut upp SELinux-ometikettering till nästa uppstart"
+
+#: common/mlcustomize/customize_cmdline.ml:248
+msgid "Delete a file or directory"
+msgstr "Ta bort en fil eller katalog"
+
+#: common/mlcustomize/customize_run.ml:181
+msgid "Deleting: %s"
+msgstr "Tar bort: %s"
+
+#: common/mltools/getopt.ml:225
+msgid "Display brief help"
+msgstr "Visa kortfattad hjälp"
+
+#: common/mltools/tools_utils.ml:389
+msgid "Display version and exit"
+msgstr "Visa version och avsluta"
+
+#: common/mlcustomize/customize_cmdline.ml:494
+msgid "Do not relabel files with correct SELinux labels"
+msgstr "Ometiketterar inte filer med korrekta SELinux-etiketter"
+
+#: v2v/v2v.ml:255 inspector/inspector.ml:189 in-place/in_place.ml:201
+msgid "Don't trim filesystems before conversion"
+msgstr "Trimma inte filsystem före konverteringen"
+
+#: common/mltools/tools_utils.ml:393
+msgid "Don’t print progress messages"
+msgstr "Visa inte förloppsmeddelanden"
+
+#: common/mltools/tools_utils.ml:428
+msgid "Don’t turn off echo for passphrases"
+msgstr "Stäng inte av ekot för lösenfraser"
+
+#: common/mlcustomize/customize_cmdline.ml:259
+msgid "Edit file using Perl expression"
+msgstr "Redigera filen med ett Perl-uttryck"
+
+#: common/mlcustomize/customize_run.ml:185
+msgid "Editing: %s"
+msgstr "Redigerar: %s"
+
+#: common/mltools/tools_utils.ml:390
+msgid "Enable libguestfs debugging messages"
+msgstr "Aktivera felsökningsmeddelanden från libguestfs"
+
+#: common/mltools/tools_utils.ml:391
+msgid "Enable tracing of libguestfs calls"
+msgstr "Aktivera spårning av libguestfs-anrop"
+
+#: common/mlcustomize/customize_cmdline.ml:515
+msgid "Exclude directories from SELinux relabelling"
+msgstr "Undanta kataloger från SELinux-ometikettering"
+
+#: output/output_ovirt.ml:77
+msgid "Export Storage Domain"
+msgstr "Exportera lagringsdomän"
+
+#: open/open.ml:88
+msgid "External command to run"
+msgstr "Externt kommando att köra"
+
+#. common/mlcustomize/customize_cmdline.ml:420
+#. common/mlcustomize/customize_cmdline.ml:385
+#: common/mlcustomize/customize_cmdline.ml:426
+msgid "FILE"
+msgstr "FIL"
+
+#: common/mlcustomize/customize_cmdline.ml:467
+msgid "FILE:CONTENT"
+msgstr "FIL:INNEHÅLL"
+
+#: common/mlcustomize/customize_cmdline.ml:456
+msgid "FILE:DEST"
+msgstr "FIL:MÅL"
+
+#: common/mlcustomize/customize_cmdline.ml:254
+msgid "FILE:EXPR"
+msgstr "FIL:UTTRYCK"
+
+#: common/mlcustomize/customize_cmdline.ml:182
+msgid "FILE:LINE"
+msgstr "FIL:RAD"
+
+#: common/mlcustomize/customize_cmdline.ml:215
+msgid "FILENAME"
+msgstr "FILNAMN"
+
+#. in-place/in_place.ml:389
+#: v2v/v2v.ml:579 open/open.ml:220 inspector/inspector.ml:353
+msgid "Finishing off"
+msgstr "Slutför"
+
+#: common/mlcustomize/customize_cmdline.ml:287
+msgid "HOSTNAME"
+msgstr "VÄRDNAMN"
+
+#: v2v/v2v.ml:261 inspector/inspector.ml:195 in-place/in_place.ml:205
+msgid "How to choose root filesystem"
+msgstr "Så väljer du rotfilsystem"
+
+#: common/mltools/tools_utils.ml:178
+msgid ""
+"If reporting bugs, run %s with debugging enabled and include the complete "
+"output:\n"
+"\n"
+"  %s -v -x [...]"
+msgstr ""
+"Om du rapporterar fel, kör %s med felsökning aktiverad och bifoga hela "
+"utdata:\n"
+"\n"
+"  %s -v -x [...]"
+
+#: common/mlcustomize/customize_cmdline.ml:398
+msgid "Inject a public key into the guest"
+msgstr "Lägg till en publik nyckel i gästen"
+
+#: common/mlcustomize/customize_cmdline.ml:294
+msgid "Inject the Balloon Server into a Windows guest"
+msgstr "Installera Balloon Server i en Windows-gäst"
+
+#: common/mlcustomize/customize_cmdline.ml:300
+msgid "Inject the QEMU Guest Agent into a Windows guest"
+msgstr "Installera QEMU Guest Agent i en Windows-gäst"
+
+#: common/mlcustomize/customize_cmdline.ml:306
+msgid "Inject virtio-win drivers into a Windows guest"
+msgstr "Installera virtio-win-drivrutiner i en Windows-gäst"
+
+#. in-place/in_place.ml:187
+#: v2v/v2v.ml:223 open/open.ml:80 inspector/inspector.ml:177
+msgid "Input format"
+msgstr "Indataformat"
+
+#: input/input_libvirt.ml:266
+msgid ""
+"Input options (-io) which can be used with -i libvirtxml:\n"
+"\n"
+"  -io nbd-tls-certificates=DIR\n"
+"                               Enable TLS for NBD network disks\n"
+"                               (ca-cert.pem, client-cert.pem,\n"
+"                               client-key.pem).  See nbdkit-nbd-plugin(1).\n"
+msgstr ""
+"Indataalternativ (-io) som kan användas med -i libvirtxml:\n"
+"\n"
+"  -io nbd-tls-certificates=KAT\n"
+"                               Aktivera TLS för NBD-nätverksdiskar\n"
+"                               (ca-cert.pem, client-cert.pem,\n"
+"                               client-key.pem). Se nbdkit-nbd-plugin(1).\n"
+
+#: input/input_nfc.ml:44
+msgid ""
+"Input options (-io) which can be used with -it nfc\n"
+"(all settings are optional):\n"
+"\n"
+"  -io nfc-cookie=COOKIE        NFC cookie\n"
+"  -io nfc-file=FILE            Override nbdkit-nfc-plugin file= parameter\n"
+"  -io nfc-nfchostport=PORT     NFC nfchostport\n"
+"  -io nfc-port=PORT            NFC port\n"
+"  -io nfc-snapshot=SNAPSHOT-MOREF\n"
+"                               NFC snapshot moref\n"
+"  -io nfc-thumbprint=xx:xx:xx:...\n"
+"                               NFC server thumbprint\n"
+"\n"
+"Refer to nbdkit-nfc-plugin documentation for further information on\n"
+"these settings.\n"
+msgstr ""
+"Indataalternativ (-io) som kan användas med -it nfc\n"
+"(alla inställningar är valfria):\n"
+"\n"
+"  -io nfc-cookie=COOKIE        NFC-cookie\n"
+"  -io nfc-file=FILE            Åsidosätt parametern file= för nbdkit-nfc-"
+"plugin\n"
+"  -io nfc-nfchostport=PORT     NFC nfchostport\n"
+"  -io nfc-port=PORT            NFC-port\n"
+"  -io nfc-snapshot=SNAPSHOT-MOREF\n"
+"                               NFC-snapshotens moref\n"
+"  -io nfc-thumbprint=xx:xx:xx:...\n"
+"                               NFC-serverns tumavtryck\n"
+"\n"
+"Se dokumentationen för nbdkit-nfc-plugin för mer information om\n"
+"dessa inställningar.\n"
+
+#: input/input_vddk.ml:77
+msgid ""
+"Input options (-io) which can be used with -it vddk\n"
+"(all settings are optional):\n"
+"\n"
+"  -io vddk-compression=COMPR   Set VDDK compression mode (see\n"
+"                                 nbdkit-vddk-plugin documentation)\n"
+"  -io vddk-config=FILE         VDDK configuration file\n"
+"  -io vddk-cookie=COOKIE       VDDK cookie\n"
+"  -io vddk-file=FILE           Override nbdkit-vddk-plugin file= parameter\n"
+"  -io vddk-libdir=LIBDIR       VDDK library parent directory\n"
+"  -io vddk-nfchostport=PORT    VDDK nfchostport\n"
+"  -io vddk-port=PORT           VDDK port\n"
+"  -io vddk-snapshot=SNAPSHOT-MOREF\n"
+"                               VDDK snapshot moref\n"
+"  -io vddk-thumbprint=xx:xx:xx:...\n"
+"                               VDDK server thumbprint\n"
+"  -io vddk-transports=MODE:MODE:..\n"
+"                               VDDK transports\n"
+"\n"
+"Refer to nbdkit-vddk-plugin(1) and the VDDK documentation for further\n"
+"information on these settings.\n"
+msgstr ""
+"Indataalternativ (-io) som kan användas med -it vddk\n"
+"(alla inställningar är valfria):\n"
+"\n"
+"  -io vddk-compression=COMPR   Ange VDDK-komprimeringsläge (se\n"
+"                                 dokumentationen för nbdkit-vddk-plugin)\n"
+"  -io vddk-config=FILE         VDDK-konfigurationsfil\n"
+"  -io vddk-cookie=COOKIE       VDDK-cookie\n"
+"  -io vddk-file=FILE           Åsidosätt parametern file= för nbdkit-vddk-"
+"plugin\n"
+"  -io vddk-libdir=LIBDIR       VDDK-bibliotekets överordnade katalog\n"
+"  -io vddk-nfchostport=PORT    VDDK nfchostport\n"
+"  -io vddk-port=PORT           VDDK-port\n"
+"  -io vddk-snapshot=SNAPSHOT-MOREF\n"
+"                               VDDK-snapshotens moref\n"
+"  -io vddk-thumbprint=xx:xx:xx:...\n"
+"                               VDDK-serverns tumavtryck\n"
+"  -io vddk-transports=MODE:MODE:..\n"
+"                               VDDK-transportlägen\n"
+"\n"
+"Se dokumentationen för nbdkit-vddk-plugin(1) och VDDK för mer\n"
+"information om dessa inställningar.\n"
+
+#: v2v/v2v.ml:229 open/open.ml:86 inspector/inspector.ml:183
+msgid "Input transport"
+msgstr "Indatatransport"
+
+#: common/mlcustomize/customize_run.ml:196
+msgid "Installing firstboot command: %s"
+msgstr "Installerar firstboot-kommandot: %s"
+
+#: common/mlcustomize/customize_run.ml:200
+msgid "Installing firstboot packages: %s"
+msgstr "Installerar firstboot-paketen: %s"
+
+#: common/mlcustomize/customize_run.ml:207
+msgid "Installing firstboot script: %s"
+msgstr "Installerar firstboot-skriptet: %s"
+
+#: common/mlcustomize/customize_run.ml:253
+msgid "Installing packages: %s"
+msgstr "Installerar paketen: %s"
+
+#: common/mlcustomize/customize_cmdline.ml:237
+msgid "LOCALPATH:REMOTEDIR"
+msgstr "LOKAL_SÖKVÄG:FJÄRRKATALOG"
+
+#. in-place/in_place.ml:185
+#: v2v/v2v.ml:221 open/open.ml:78 inspector/inspector.ml:175
+msgid "Libvirt URI"
+msgstr "Libvirt-URI"
+
+#: common/mlcustomize/customize_run.ml:260
+msgid "Linking: %s -> %s"
+msgstr "Länkar: %s -> %s"
+
+#. common/mlcustomize/customize_cmdline.ml:299
+#. common/mlcustomize/customize_cmdline.ml:293
+#: common/mlcustomize/customize_cmdline.ml:305
+msgid "METHOD"
+msgstr "METOD"
+
+#: common/mltools/tools_utils.ml:434
+msgid "Make output machine readable"
+msgstr "Gör utdata maskinläsbara"
+
+#: common/mlcustomize/customize_run.ml:265
+msgid "Making directory: %s"
+msgstr "Skapar katalog: %s"
+
+#: v2v/v2v.ml:233 inspector/inspector.ml:185 in-place/in_place.ml:193
+msgid "Map NIC to network or bridge or assign static IP"
+msgstr ""
+"Mappa nätverkskort till nätverk eller brygga, eller tilldela statisk IP-"
+"adress"
+
+#: v2v/v2v.ml:211 inspector/inspector.ml:165 in-place/in_place.ml:175
+msgid "Map bridge ‘in’ to ‘out’"
+msgstr "Mappa bryggan ”in” till ”out”"
+
+#: v2v/v2v.ml:237 inspector/inspector.ml:191 in-place/in_place.ml:197
+msgid "Map network ‘in’ to ‘out’"
+msgstr "Mappa nätverket ”in” till ”out”"
+
+#: common/mlcustomize/customize_cmdline.ml:345
+msgid "Move files in disk image"
+msgstr "Flytta filer i diskavbildningen"
+
+#: common/mlcustomize/customize_run.ml:269
+msgid "Moving: %s -> %s"
+msgstr "Flyttar: %s -> %s"
+
+#. input/input_vcenter_https.ml:45
+#. input/input_ova.ml:35
+#. input/input_libvirt.ml:254
+#. input/input_disk.ml:35
+#: input/input_xen_ssh.ml:43 input/input_vmx.ml:36
+msgid "No input options can be used in this mode.\n"
+msgstr "Inga indataalternativ kan användas i det här läget.\n"
+
+#: output/output_ovirt.ml:40 output/output_null.ml:38
+#: output/output_glance.ml:40
+msgid "No output options can be used in this mode.\n"
+msgstr "Inga utdataalternativ kan användas i det här läget.\n"
+
+#: output/output_vdsm.ml:166
+msgid "OVF (metadata) directory (%s) does not exist or is not a directory"
+msgstr "OVF-katalogen (%s) med metadata finns inte eller är inte en katalog"
+
+#: common/mlcustomize/firstboot.ml:268
+msgid ""
+"One of rhsrvany.exe or pvvxsvc.exe is missing in %s.  One of them is "
+"required in order to install Windows firstboot scripts.  You can get one by "
+"building rhsrvany (https://github.com/rwmjones/rhsrvany)"
+msgstr ""
+"Antingen rhsrvany.exe eller pvvxsvc.exe saknas i %s. Ett av dessa behövs för "
+"att installera firstboot-skript i Windows. Du kan skapa rhsrvany genom att "
+"bygga det (https://github.com/rwmjones/rhsrvany)"
+
+#: common/mlcustomize/customize_cmdline.ml:521
+msgid "Only relabel FHS directories"
+msgstr "Ändra endast SELinux-etiketter för FHS-kataloger"
+
+#: v2v/v2v.ml:243
+msgid "Output hypervisor connection"
+msgstr "Utdatahypervisoranslutning"
+
+#: output/output_ovirt_upload.ml:51
+msgid ""
+"Output options (-oo) which can be used with -o ovirt-upload:\n"
+"\n"
+"  -oo ovirt-cafile=CA.PEM       Set ‘ca.pem’ certificate bundle filename.\n"
+"  -oo ovirt-cluster=CLUSTERNAME Set oVirt cluster name.\n"
+"  -oo ovirt-proxy               Connect via oVirt Engine proxy (default: "
+"false).\n"
+"  -oo ovirt-verifypeer[=true|false] Verify server identity (default: "
+"false).\n"
+"\n"
+"You can override the UUIDs of the disks, instead of using autogenerated "
+"UUIDs\n"
+"after their uploads (if you do, you must supply one for each disk):\n"
+"\n"
+"  -oo ovirt-disk-uuid=UUID      Disk UUID\n"
+msgstr ""
+"Utdataalternativ (-oo) som kan användas med -o ovirt-upload:\n"
+"\n"
+"  -oo ovirt-cafile=CA.PEM       Ange filnamnet för certifikatbunten ”ca.pem"
+"”.\n"
+"  -oo ovirt-cluster=KLUSTERNAMN Ange oVirt-klusternamn.\n"
+"  -oo ovirt-proxy               Anslut via oVirt Engine-proxy (standard: "
+"false).\n"
+"  -oo ovirt-verifypeer[=true|false] Verifiera serverns identitet (standard: "
+"false).\n"
+"\n"
+"Du kan åsidosätta diskarnas UUID:n i stället för att använda automatiskt "
+"genererade UUID:n\n"
+"efter uppladdningen (ange i så fall ett UUID för varje disk):\n"
+"\n"
+"  -oo ovirt-disk-uuid=UUID      Diskens UUID\n"
+
+#: output/output_qemu.ml:44
+msgid ""
+"Output options (-oo) which can be used with -o qemu:\n"
+"\n"
+"  -oo compressed      Compress the output file (used only with -of qcow2)\n"
+"  -oo qemu-boot       Boot the guest in qemu after conversion\n"
+msgstr ""
+"Utdataalternativ (-oo) som kan användas med -o qemu:\n"
+"\n"
+"  -oo compressed      Komprimera utdatafilen (används endast med -of qcow2)\n"
+"  -oo qemu-boot       Starta gästen i qemu efter konverteringen\n"
+
+#: output/output_vdsm.ml:43
+msgid ""
+"Output options (-oo) which can be used with -o vdsm:\n"
+"\n"
+"  -oo vdsm-compat=0.10|1.1     Write qcow2 with compat=0.10|1.1\n"
+"                                   (default: 0.10)\n"
+"  -oo vdsm-vm-uuid=UUID        VM UUID (required)\n"
+"  -oo vdsm-ovf-output=DIR      OVF metadata directory (required)\n"
+"  -oo vdsm-ovf-flavour=%s\n"
+"                               Set the type of generated OVF (default: "
+"ovirtexp)\n"
+"\n"
+"For each disk you must supply one of each of these options:\n"
+"\n"
+"  -oo vdsm-image-uuid=UUID     Image directory UUID\n"
+"  -oo vdsm-vol-uuid=UUID       Disk volume UUID\n"
+msgstr ""
+"Utdataalternativ (-oo) som kan användas med -o vdsm:\n"
+"\n"
+"  -oo vdsm-compat=0.10|1.1     Skriv qcow2 med compat=0.10|1.1\n"
+"                                   (standard: 0.10)\n"
+"  -oo vdsm-vm-uuid=UUID        VM-UUID (krävs)\n"
+"  -oo vdsm-ovf-output=KAT      OVF-katalog för metadata (krävs)\n"
+"  -oo vdsm-ovf-flavour=%s\n"
+"                               Ange typen av genererad OVF (standard: "
+"ovirtexp)\n"
+"\n"
+"För varje disk måste du ange ett av vart och ett av följande alternativ:\n"
+"\n"
+"  -oo vdsm-image-uuid=UUID     Avbildningskatalogens UUID\n"
+"  -oo vdsm-vol-uuid=UUID       Diskvolymens UUID\n"
+
+#: output/output_disk.ml:44
+msgid ""
+"Output options that can be used with -o disk:\n"
+"\n"
+"  -oo compressed      Compress the output file (used only with -of qcow2)\n"
+msgstr ""
+"Utdataalternativ som kan användas med -o disk:\n"
+"\n"
+"  -oo compressed      Komprimera utdatafilen (används endast med -of qcow2)\n"
+
+#: output/output_kubevirt.ml:51
+msgid ""
+"Output options that can be used with -o kubevirt:\n"
+"\n"
+"  -oo compressed      Compress the output file (used only with -of qcow2)\n"
+"  -oo create=false    Do not create the output disks\n"
+"  -oo disk=disk1      Specify filename of output disk (if used, must be\n"
+"                          given once for each disk, else -os path is used)\n"
+msgstr ""
+"Utdataalternativ som kan användas med -o kubevirt:\n"
+"\n"
+"  -oo compressed      Komprimera utdatafilen (används endast med -of qcow2)\n"
+"  -oo create=false    Skapa inte utdiskarna\n"
+"  -oo disk=disk1      Ange filnamn för utdisken (om det används måste det\n"
+"                          anges en gång per disk, annars används sökvägen -"
+"os)\n"
+
+#: output/output_libvirt.ml:47
+msgid ""
+"Output options that can be used with -o libvirt:\n"
+"\n"
+"  -oo compressed      Compress the output file (used only with -of qcow2)\n"
+msgstr ""
+"Utdataalternativ som kan användas med -o libvirt:\n"
+"\n"
+"  -oo compressed      Komprimera utdatafilen (används endast med -of qcow2)\n"
+
+#. common/mlcustomize/customize_cmdline.ml:247
+#: common/mlcustomize/customize_cmdline.ml:432
+msgid "PATH"
+msgstr "SÖKVÄG"
+
+#: common/mlcustomize/customize_cmdline.ml:193
+msgid "PERMISSIONS:FILE"
+msgstr "BEHÖRIGHETER:FIL"
+
+#. common/mlcustomize/customize_cmdline.ml:312
+#. common/mlcustomize/customize_cmdline.ml:277
+#: common/mlcustomize/customize_cmdline.ml:439
+msgid "PKG,PKG.."
+msgstr "PAKET,PAKET.."
+
+#: v2v/v2v.ml:270 in-place/in_place.ml:214
+msgid "Prefer 'virtio-blk' or 'virtio-scsi'"
+msgstr "Föredra ”virtio-blk” eller ”virtio-scsi”"
+
+#: v2v/v2v.ml:259 in-place/in_place.ml:203
+msgid "Print source and stop"
+msgstr "Skriv ut källan och avsluta"
+
+#: common/mlcustomize/customize_cmdline.ml:220
+msgid "Read customize commands from file"
+msgstr "Läs anpassningskommandon från fil"
+
+#: common/mltools/tools_utils.ml:429
+msgid "Read passphrases from stdin"
+msgstr "Läs lösenfraser från standard in"
+
+#: common/mlcustomize/customize_cmdline.ml:433
+msgid "Recursively truncate all files in directory"
+msgstr "Kapa rekursivt alla filer i katalogen"
+
+#: common/mlcustomize/customize_run.ml:303
+msgid "Recursively truncating: %s"
+msgstr "Kapning rekursivt: %s"
+
+#: v2v/v2v.ml:247
+msgid "Rename guest when converting"
+msgstr "Byt namn på gästen vid konvertering"
+
+#: common/mlcustomize/customize_cmdline.ml:271
+msgid "Run command at first guest boot"
+msgstr "Kör ett kommando vid gästens första uppstart"
+
+#: common/mlcustomize/customize_cmdline.ml:380
+msgid "Run command in disk image"
+msgstr "Kör ett kommando i diskavbildningen"
+
+#: common/mlcustomize/customize_cmdline.ml:265
+msgid "Run script at first guest boot"
+msgstr "Kör ett skript vid gästens första uppstart"
+
+#: common/mlcustomize/customize_cmdline.ml:374
+msgid "Run script in disk image"
+msgstr "Kör ett skript i diskavbildningen"
+
+#: common/mlcustomize/customize_cmdline.ml:421
+msgid "Run touch on a file"
+msgstr "Kör touch på en fil"
+
+#: v2v/v2v.ml:257
+msgid "Run up to N instances of nbdcopy in parallel"
+msgstr "Kör upp till N instanser av nbdcopy parallellt"
+
+#: open/open.ml:188
+msgid "Running external command"
+msgstr "Kör externt kommando"
+
+#: common/mlcustomize/customize_run.ml:312
+msgid "Running touch: %s"
+msgstr "Kör touch: %s"
+
+#. common/mlcustomize/customize_run.ml:164
+#: common/mlcustomize/customize_run.ml:279
+msgid "Running: %s"
+msgstr "Kör: %s"
+
+#. common/mlcustomize/customize_cmdline.ml:264
+#: common/mlcustomize/customize_cmdline.ml:373
+msgid "SCRIPT"
+msgstr "SKRIPT"
+
+#: common/mltools/tools_utils.ml:430
+#: common/mlcustomize/customize_cmdline.ml:363
+msgid "SELECTOR"
+msgstr "VÄLJARE"
+
+#: common/mlcustomize/customize_run.ml:372
+msgid "SELinux relabelling"
+msgstr "Ändring av SELinux-etiketter"
+
+#: common/mlcustomize/customize_run.ml:374
+msgid "SELinux relabelling deferred to first boot"
+msgstr "Ändring av SELinux-etiketter skjuts upp till första uppstarten"
+
+#: common/mlcustomize/customize_run.ml:373
+msgid "SELinux relabelling only FHS"
+msgstr "Ändra SELinux-etiketter endast för FHS-kataloger"
+
+#. common/mlcustomize/customize_cmdline.ml:226
+#: common/mlcustomize/customize_cmdline.ml:340
+msgid "SOURCE:DEST"
+msgstr "KÄLLA:MÅL"
+
+#: common/mlcustomize/customize_run.ml:292
+msgid "SSH key could not be injected for this type of guest"
+msgstr "Det gick inte att installera SSH-nyckeln för den här typen av gäst"
+
+#: common/mlcustomize/customize_run.ml:289
+msgid "SSH key inject: %s"
+msgstr "Installerar SSH-nyckel: %s"
+
+#: common/mlcustomize/customize_cmdline.ml:386
+msgid "Scrub a file"
+msgstr "Rensa en fil"
+
+#: common/mlcustomize/customize_cmdline.ml:478
+msgid "Scrub build log file"
+msgstr "Rensa byggloggen"
+
+#: common/mlcustomize/customize_run.ml:386
+msgid "Scrubbing the log file"
+msgstr "Rensar loggfilen"
+
+#: common/mlcustomize/customize_run.ml:284
+msgid "Scrubbing: %s"
+msgstr "Rensar: %s"
+
+#. in-place/in_place.ml:183
+#: v2v/v2v.ml:219 open/open.ml:76 inspector/inspector.ml:173
+msgid "Set input mode (default: libvirt)"
+msgstr "Ange indataläge (standard: libvirt)"
+
+#: v2v/v2v.ml:235 inspector/inspector.ml:187 in-place/in_place.ml:195
+msgid "Set memory size"
+msgstr "Ange minnesstorlek"
+
+#: v2v/v2v.ml:263 inspector/inspector.ml:197 in-place/in_place.ml:207
+msgid "Set number of vCPUs"
+msgstr "Ange antal vCPU:er"
+
+#. in-place/in_place.ml:189
+#: v2v/v2v.ml:225 open/open.ml:82 inspector/inspector.ml:179
+msgid "Set option for input mode"
+msgstr "Ange alternativ för indataläget"
+
+#: v2v/v2v.ml:249
+msgid "Set option for output mode"
+msgstr "Ange alternativ för utdataläget"
+
+#: v2v/v2v.ml:241
+msgid "Set output allocation mode"
+msgstr "Ange allokeringsläge för utdata"
+
+#: v2v/v2v.ml:245
+msgid "Set output format"
+msgstr "Ange utdataformat"
+
+#: v2v/v2v.ml:239
+msgid "Set output mode (default: libvirt)"
+msgstr "Ange utdataläge (standard: libvirt)"
+
+#: v2v/v2v.ml:253
+msgid "Set output storage location"
+msgstr "Ange plats för utdata"
+
+#: common/mlcustomize/customize_cmdline.ml:488
+msgid "Set password crypto"
+msgstr "Ange lösenordskryptering"
+
+#: common/mltools/tools_utils.ml:438
+msgid "Set program name"
+msgstr "Ange programnamn"
+
+#: common/mlcustomize/customize_cmdline.ml:368
+msgid "Set root password"
+msgstr "Ange root-lösenord"
+
+#: common/mlcustomize/customize_cmdline.ml:415
+msgid "Set the default timezone"
+msgstr "Ange standardtidszon"
+
+#: common/mlcustomize/customize_cmdline.ml:288
+msgid "Set the hostname"
+msgstr "Ange värdnamn"
+
+#: inspector/inspector.ml:193 in-place/in_place.ml:199
+msgid "Set the output filename"
+msgstr "Ange utdatafilens namn"
+
+#: common/mlcustomize/customize_cmdline.ml:357
+msgid "Set user password"
+msgstr "Ange användarlösenord"
+
+#: common/mlcustomize/customize_run.ml:77
+msgid "Setting a random seed"
+msgstr "Anger ett slumpfrö"
+
+#: common/mlcustomize/customize_run.ml:359
+msgid "Setting passwords"
+msgstr "Anger lösenord"
+
+#: common/mlcustomize/password.ml:113
+msgid "Setting random password of %s to %s"
+msgstr "Anger slumpmässigt lösenord för %s till %s"
+
+#: common/mlcustomize/customize_run.ml:212
+msgid "Setting the hostname: %s"
+msgstr "Anger värdnamn: %s"
+
+#: common/mlcustomize/customize_run.ml:95
+msgid "Setting the machine ID in %s"
+msgstr "Anger maskin-ID i %s"
+
+#: common/mlcustomize/customize_run.ml:307
+msgid "Setting the timezone: %s"
+msgstr "Anger tidszon: %s"
+
+#: v2v/v2v.ml:489
+msgid "Setting up the destination: %s"
+msgstr "Förbereder målet: %s"
+
+#. in-place/in_place.ml:353
+#: v2v/v2v.ml:465 open/open.ml:184 inspector/inspector.ml:329
+msgid "Setting up the source: %s"
+msgstr "Förbereder källan: %s"
+
+#: v2v/v2v.ml:471 in-place/in_place.ml:359
+msgid "Source guest information (--print-source option):\n"
+msgstr "Information om källgästen (alternativet --print-source):\n"
+
+#: common/mltools/tools_utils.ml:430
+msgid "Specify a LUKS key"
+msgstr "Ange en LUKS-nyckel"
+
+#: common/mlcustomize/customize_cmdline.ml:404
+msgid "TARFILE:REMOTEDIR"
+msgstr "TARFIL:FJÄRRKATALOG"
+
+#: common/mlcustomize/customize_cmdline.ml:323
+msgid "TARGET:LINK[:LINK..]"
+msgstr "MÅL:LÄNK[:LÄNK..]"
+
+#: common/mlcustomize/customize_cmdline.ml:414
+msgid "TIMEZONE"
+msgstr "TIDSZON"
+
+#: v2v/v2v.ml:205
+msgid ""
+"The --in-place option has been replaced by the ‘virt-v2v-in-place’ program"
+msgstr "Alternativet --in-place har ersatts av programmet ”virt-v2v-in-place”"
+
+#: output/output_qemu.ml:251
+msgid ""
+"The Virt machine has no support for IDE. Please report a bug for virt-v2v -- "
+"refer to virt-v2v(1) section \"BUGS\"."
+msgstr ""
+"Virt-maskinen saknar stöd för IDE. Rapportera ett fel för virt-v2v; se "
+"avsnittet ”BUGS” i virt-v2v(1)."
+
+#: output/output_qemu.ml:272
+msgid ""
+"The Virt machine has no support for floppies. Please report a bug for virt-"
+"v2v -- refer to virt-v2v(1) section \"BUGS\"."
+msgstr ""
+"Virt-maskinen saknar stöd för disketter. Rapportera ett fel för virt-v2v; se "
+"avsnittet ”BUGS” i virt-v2v(1)."
+
+#: lib/create_ovf.ml:785
+msgid ""
+"This guest required a password for connection to its display, but this is "
+"not supported by oVirt.  Therefore the converted guest’s display will not "
+"require a separate password to connect."
+msgstr ""
+"Den här gästen krävde ett lösenord för att ansluta till dess skärm, men "
+"detta stöds inte av oVirt. Därför kräver den konverterade gästens skärm "
+"inget separat anslutningslösenord."
+
+#: input/input_vmx.ml:112
+msgid ""
+"This transport does not support guests with snapshots. Either collapse the "
+"snapshots for this guest and try the conversion again, or use one of the "
+"alternate conversion methods described in virt-v2v-input-vmware(1) section "
+"\"NOTES\"."
+msgstr ""
+"Den här transporten stöder inte gäster med ögonblicksbilder. Slå antingen "
+"ihop gästens ögonblicksbilder och prova konverteringen igen, eller använd "
+"någon av de alternativa konverteringsmetoderna som beskrivs i avsnittet ”"
+"NOTES” i virt-v2v-input-vmware(1)."
+
+#: common/mlcustomize/customize_cmdline.ml:427
+msgid "Truncate a file to zero size"
+msgstr "Kapa en fil till storleken noll"
+
+#: common/mlcustomize/customize_run.ml:299
+msgid "Truncating: %s"
+msgstr "Kapning: %s"
+
+#: common/mlcustomize/customize_cmdline.ml:204
+msgid "UID:GID:PATH"
+msgstr "ANVÄNDAR-ID:GRUPP-ID:SÖKVÄG"
+
+#: common/mlcustomize/customize_cmdline.ml:351
+msgid "USER:SELECTOR"
+msgstr "ANVÄNDARE:VÄLJARE"
+
+#: common/mlcustomize/customize_cmdline.ml:392
+msgid "USER[:SELECTOR]"
+msgstr "ANVÄNDARE[:VÄLJARE]"
+
+#: common/mlcustomize/customize_cmdline.ml:444
+msgid "Uninstall package(s)"
+msgstr "Avinstallera paket"
+
+#: common/mlcustomize/customize_run.ml:316
+msgid "Uninstalling packages: %s"
+msgstr "Avinstallerar paket: %s"
+
+#: common/mlcustomize/customize_run.ml:295
+msgid "Unpack tar file: %s to %s"
+msgstr "Packar upp tar-filen: %s till %s"
+
+#: common/mlcustomize/customize_cmdline.ml:450
+msgid "Update packages"
+msgstr "Uppdatera paket"
+
+#: common/mlcustomize/customize_run.ml:321
+msgid "Updating packages"
+msgstr "Uppdaterar paket"
+
+#: common/mlcustomize/customize_cmdline.ml:461
+msgid "Upload local file to destination"
+msgstr "Ladda upp lokal fil till destinationen"
+
+#: common/mlcustomize/customize_run.ml:326
+msgid "Uploading: %s to %s"
+msgstr "Laddar upp: %s till %s"
+
+#: common/mltools/tools_utils.ml:395
+msgid "Use ANSI colour sequences even if not tty"
+msgstr "Använd ANSI-färgsekvenser även om utdata inte går till en terminal"
+
+#. in-place/in_place.ml:191
+#: v2v/v2v.ml:227 open/open.ml:84 inspector/inspector.ml:181
+msgid "Use password from file to connect to input hypervisor"
+msgstr "Använd lösenord från fil för att ansluta till indatahypervisorn"
+
+#: v2v/v2v.ml:251
+msgid "Use password from file to connect to output hypervisor"
+msgstr "Använd lösenord från fil för att ansluta till utdatahypervisorn"
+
+#: v2v/v2v.ml:231
+msgid "Use virt-v2v-in-place instead"
+msgstr "Använd virt-v2v-in-place i stället"
+
+#: common/mltools/tools_utils.ml:396
+msgid "Wrap log messages even if not tty"
+msgstr "Radbryt loggmeddelanden även om utdata inte går till en terminal"
+
+#: common/mlcustomize/customize_cmdline.ml:472
+msgid "Write file"
+msgstr "Skriv fil"
+
+#: common/mlcustomize/customize_run.ml:351
+msgid "Writing: %s"
+msgstr "Skriver: %s"
+
+#: lib/YAML.ml:167
+msgid ""
+"YAML block contains newline character.  This should not happen, please "
+"report a bug against virt-v2v."
+msgstr ""
+"YAML-blocket innehåller ett radbrytningstecken. Detta ska inte hända; "
+"rapportera ett fel i virt-v2v."
+
+#: output/output_libvirt.ml:96
+msgid ""
+"a libvirt domain called ‘%s’ already exists on the target.\n"
+"\n"
+"If using virt-v2v directly, use the ‘-on’ option to select a different name. "
+"Or delete the existing domain on the target using the ‘virsh undefine’ "
+"command.\n"
+"\n"
+"If using virt-p2v, select a different ‘Name’ in the ‘Target properties’. Or "
+"delete the existing domain on the target using the ‘virsh undefine’ command."
+msgstr ""
+"en libvirt-domän med namnet ”%s” finns redan på målet.\n"
+"\n"
+"Om du kör virt-v2v direkt använder du alternativet ”-on” för att välja ett "
+"annat namn. Du kan också ta bort den befintliga domänen på målet med "
+"kommandot ”virsh undefine”.\n"
+"\n"
+"Om du använder virt-p2v väljer du ett annat ”Name” under ”Target properties"
+"”. Du kan också ta bort den befintliga domänen på målet med kommandot ”virsh "
+"undefine”."
+
+#: common/mlcustomize/append_line.ml:44
+msgid "append_line: %s is not a file"
+msgstr "append_line: %s är inte en fil"
+
+#: input/input_libvirt.ml:239
+msgid ""
+"bad checksum for disk %d/%d\n"
+"Expected checksum: %s\n"
+"Actual checksum: %s"
+msgstr ""
+"fel kontrollsumma för disk %d/%d\n"
+"Förväntad kontrollsumma: %s\n"
+"Faktisk kontrollsumma: %s"
+
+#: lib/libvirt_utils.ml:59
+msgid "cannot find libvirt domain ‘%s’: %s"
+msgstr "kan inte hitta libvirt-domänen ”%s”: %s"
+
+#: lib/libvirt_utils.ml:96
+msgid ""
+"cannot find libvirt pool ‘%s’: %s\n"
+"\n"
+"Use ‘virsh pool-list --all’ to list all available pools, and ‘virsh pool-"
+"dumpxml <pool>’ to display details about a particular pool.\n"
+"\n"
+"To set the pool which virt-v2v uses, add the ‘-os <pool>’ option."
+msgstr ""
+"kan inte hitta libvirt-poolen ”%s”: %s\n"
+"\n"
+"Använd ”virsh pool-list --all” för att visa alla tillgängliga pooler och ”"
+"virsh pool-dumpxml <pool>” för att visa information om en viss pool.\n"
+"\n"
+"Ange vilken pool virt-v2v ska använda genom att lägga till alternativet ”-os "
+"<pool>”."
+
+#: lib/libvirt_utils.ml:110
+msgid "cannot find libvirt volume ‘%s’: %s"
+msgstr "kan inte hitta libvirt-volymen ”%s”: %s"
+
+#: common/mlcustomize/firstboot.ml:235
+msgid ""
+"cannot finish firstboot installation by running ‘%s’ because host cpu (%s) "
+"and guest arch (%s) are not compatible.  The firstboot service may not run "
+"at boot."
+msgstr ""
+"kan inte slutföra firstboot-installationen genom att köra ”%s” eftersom "
+"värdens processor (%s) och gästens arkitektur (%s) inte är kompatibla. "
+"Firstboot-tjänsten kanske inte körs vid uppstart."
+
+#: output/output_libvirt.ml:180
+msgid "cannot get libvirt domain capabilities: %s"
+msgstr "kan inte hämta libvirt-domänens funktioner: %s"
+
+#: output/output_libvirt.ml:85
+msgid "cannot get libvirt hypervisor capabilities: %s"
+msgstr "kan inte hämta libvirt-hypervisorns funktioner: %s"
+
+#: v2v/v2v.ml:110 inspector/inspector.ml:101 in-place/in_place.ml:107
+msgid "cannot parse --mac \"%s\" parameter"
+msgstr "kan inte tolka parametern --mac ”%s”"
+
+#: v2v/v2v.ml:134 inspector/inspector.ml:125 in-place/in_place.ml:131
+msgid "cannot parse --mac ip %s: doesn’t look like “%s” is an IP address"
+msgstr "kan inte tolka --mac ip %s: ”%s” verkar inte vara en IP-adress"
+
+#: v2v/v2v.ml:148 inspector/inspector.ml:139 in-place/in_place.ml:145
+msgid "cannot parse --mac ip prefix length field as an integer: %s"
+msgstr "kan inte tolka fältet för --mac ip-prefixlängd som ett heltal: %s"
+
+#: common/mlcustomize/guest_packages.ml:29
+msgid ""
+"cannot use ‘%s’ because no package manager has been detected for this guest "
+"OS.\n"
+"\n"
+"If this guest OS is a common one with ordinary package management then this "
+"may have been caused by a failure of libguestfs inspection.\n"
+"\n"
+"For OSes such as Windows that lack package management, this is not "
+"possible.  Try using one of the ‘--firstboot*’ flags instead (described in "
+"the virt-customize(1) manual)."
+msgstr ""
+"kan inte använda ”%s” eftersom ingen pakethanterare har identifierats för "
+"gästens operativsystem.\n"
+"\n"
+"Om operativsystemet är vanligt och har normal pakethantering kan detta bero "
+"på att libguestfs-inspektionen misslyckades.\n"
+"\n"
+"För operativsystem som Windows, som saknar pakethantering, är detta inte "
+"möjligt. Prova i stället någon av flaggorna ”--firstboot*” (beskrivs i "
+"manualen virt-customize(1))."
+
+#: output/output_ovirt.ml:91
+msgid ""
+"cannot write files to the NFS server as %d:%d, even though we appear to be "
+"running as root. This probably means the NFS client or idmapd is not "
+"configured properly.\n"
+"\n"
+"You will have to chown the files that virt-v2v creates after the run, "
+"otherwise oVirt will not be able to import the VM."
+msgstr ""
+"kan inte skriva filer till NFS-servern som %d:%d, trots att vi verkar köras "
+"som root. Det betyder troligen att NFS-klienten eller idmapd inte är korrekt "
+"konfigurerad.\n"
+"\n"
+"Du måste köra chown på filerna som virt-v2v skapar efter körningen, annars "
+"kan oVirt inte importera den virtuella maskinen."
+
+#: output/output_ovirt.ml:99
+msgid ""
+"cannot write files to the NFS server as %d:%d. You might want to stop virt-"
+"v2v (^C) and rerun it as root."
+msgstr ""
+"kan inte skriva filer till NFS-servern som %d:%d. Du kan stoppa virt-v2v "
+"(^C) och köra det igen som root."
+
+#: common/mlcustomize/customize_cmdline.ml:541
+msgid "command '%s' cannot be used in command files, see the man page"
+msgstr "kommandot '%s' kan inte användas i kommandofiler; se manualsidan"
+
+#: common/mlcustomize/customize_cmdline.ml:558
+msgid "command '%s' not valid, see the man page"
+msgstr "kommandot '%s' är ogiltigt; se manualsidan"
+
+#: common/mldrivers/linux_bootloaders.ml:333
+msgid "could not add grub2 serial console (ignored)"
+msgstr "kunde inte lägga till Grub2-seriekonsol (ignoreras)"
+
+#: input/ssh.ml:52
+msgid ""
+"could not copy the VMX file from the remote server, see earlier error "
+"messages"
+msgstr ""
+"kunde inte kopiera VMX-filen från fjärrservern; se tidigare felmeddelanden"
+
+#: output/output_libvirt.ml:211
+msgid ""
+"could not define libvirt domain: %s.\n"
+"The libvirt XML is still available in ‘%s’.  Try running ‘virsh -c %s define "
+"%s’ yourself instead."
+msgstr ""
+"kunde inte definiera libvirt-domänen: %s.\n"
+"Libvirt-XML-filen finns fortfarande i ”%s”. Prova i stället att köra ”virsh -"
+"c %s define %s” själv."
+
+#: common/mldrivers/linux_bootloaders.ml:225
+msgid "could not determine a way to update the configuration of Grub2"
+msgstr "kunde inte avgöra hur Grub2-konfigurationen ska uppdateras"
+
+#: input/input_vddk.ml:243
+msgid ""
+"could not fetch thumbprint from the server, you mus use ‘-io vddk-"
+"thumbprint=XX:XX...’"
+msgstr ""
+"kunde inte hämta tumavtrycket från servern; använd ”-io vddk-"
+"thumbprint=XX:XX...”"
+
+#: common/mldrivers/linux_bootloaders.ml:391
+msgid "could not find bootloader mount point (%s): %s"
+msgstr "kunde inte hitta starthanterarens monteringspunkt (%s): %s"
+
+#: common/mldrivers/windows_drivers.ml:91
+msgid ""
+"could not find registry entry "
+"HKEY_LOCAL_MACHINE\\SYSTEM\\DriverDatabase\\DeviceIds in this Windows "
+"guest.  It may be either a very old or very new version of Windows that we "
+"cannot process."
+msgstr ""
+"kunde inte hitta registerposten HKEY_LOCAL_MACHINE\\SYSTEM\\DriverDatabase\\D"
+"eviceIds i den här Windows-gästen. Det kan vara en mycket gammal eller "
+"mycket ny Windows-version som vi inte kan hantera."
+
+#: common/mlcustomize/firstboot.ml:232
+msgid ""
+"could not finish firstboot installation by running ‘%s’ because the command "
+"failed: %s"
+msgstr ""
+"kunde inte slutföra firstboot-installationen genom att köra ”%s” eftersom "
+"kommandot misslyckades: %s"
+
+#: common/mldrivers/linux_bootloaders.ml:275
+msgid ""
+"could not get the default kernel using Perl Bootloader::Tools, ignoring: %s"
+msgstr ""
+"kunde inte hämta standardkärnan med Perl Bootloader::Tools; ignorerar: %s"
+
+#. input/input_vcenter_https.ml:94
+#. input/input_nfc.ml:108
+#: input/select_input.ml:66 input/input_xen_ssh.ml:71 input/input_vddk.ml:151
+msgid "could not parse '-ic %s'.  Original error message was: %s"
+msgstr "kunde inte tolka '-ic %s'. Ursprungligt felmeddelande: %s"
+
+#: input/parse_libvirt_xml.ml:410 input/parse_libvirt_xml.ml:54
+msgid "could not parse device name ‘%s’ from the source libvirt XML"
+msgstr "kunde inte tolka enhetsnamnet ”%s” från källans libvirt-XML"
+
+#: input/OVF.ml:181
+msgid "could not parse disk rasd:HostResource from OVF document"
+msgstr "kunde inte tolka diskens rasd:HostResource från OVF-dokumentet"
+
+#: input/input_ova.ml:106
+msgid "could not parse ovf:Name from OVF document"
+msgstr "kunde inte tolka ovf:Name från OVF-dokumentet"
+
+#: output/output_ovirt.ml:247
+msgid ""
+"could not read the %s specified by the '-os %s' parameter on the command "
+"line.  Is it really an OVirt %s?  The original error is: %s"
+msgstr ""
+"kunde inte läsa %s som angavs med parametern '-os %s' på kommandoraden. Är "
+"det verkligen en OVirt-%s? Ursprungligt fel: %s"
+
+#: common/mldrivers/linux_bootloaders.ml:351
+msgid ""
+"could not rebuild grub2 configuration file (%s).  This may mean that grub "
+"output will not be sent to the serial port, but otherwise should be "
+"harmless.  Original error message: %s"
+msgstr ""
+"kunde inte återskapa Grub2-konfigurationsfilen (%s). Det kan innebära att "
+"Grub-utdata inte skickas till serieporten, men är annars ofarligt. "
+"Ursprungligt felmeddelande: %s"
+
+#: output/output_libvirt.ml:156
+msgid "could not refresh libvirt pool ‘%s’: %s"
+msgstr "kunde inte uppdatera libvirt-poolen ”%s”: %s"
+
+#: common/mldrivers/linux_bootloaders.ml:335
+msgid "could not remove grub2 serial console (ignored)"
+msgstr "kunde inte ta bort Grub2-seriekonsolen (ignoreras)"
+
+#: common/mldrivers/linux_bootloaders.ml:315
+msgid ""
+"could not set the default kernel using Perl Bootloader::Tools, ignoring: %s"
+msgstr ""
+"kunde inte ange standardkärnan med Perl Bootloader::Tools; ignorerar: %s"
+
+#: common/mltools/registry.ml:93
+msgid ""
+"decode_utf16le: Windows UTF16-LE string contains non-7-bit characters.  This "
+"is a bug in %s, please report it."
+msgstr ""
+"decode_utf16le: Windows-strängen UTF16-LE innehåller tecken som inte är 7-"
+"bitars. Detta är ett fel i %s; rapportera det."
+
+#: common/mltools/registry.ml:87
+msgid ""
+"decode_utf16le: Windows string does not appear to be in UTF16-LE encoding.  "
+"This could be a bug in %s."
+msgstr ""
+"decode_utf16le: Windows-strängen verkar inte vara kodad i UTF16-LE. Detta "
+"kan vara ett fel i %s."
+
+#: common/mldrivers/linux_bootloaders.ml:130
+msgid "didn't find grub entry for kernel %s"
+msgstr "hittade ingen Grub-post för kärnan %s"
+
+#: input/parse_libvirt_xml.ml:194
+msgid "display <graphics type='%s'> in the input libvirt XML was ignored"
+msgstr ""
+"visningselementet <graphics type='%s'> i indatafilens libvirt-XML ignorerades"
+
+#: output/output_qemu.ml:147
+msgid "don’t know how to convert UEFI guests for architecture %s"
+msgstr "vet inte hur UEFI-gäster för arkitekturen %s konverteras"
+
+#: common/mldrivers/linux.ml:158
+msgid "don’t know how to find file owner using %s"
+msgstr "vet inte hur filägaren hittas med %s"
+
+#: common/mldrivers/linux.ml:89
+msgid "don’t know how to get list of files from package using %s"
+msgstr "vet inte hur en lista över paketfiler hämtas med %s"
+
+#: common/mltools/curl.ml:82
+msgid "downloading %s"
+msgstr "hämtar %s"
+
+#: lib/networks.ml:84
+msgid ""
+"duplicate --mac parameter.  Duplicate mappings specified for MAC address %s."
+msgstr ""
+"parametern --mac angavs flera gånger. Dubbla mappningar angavs för MAC-"
+"adressen %s."
+
+#: lib/networks.ml:102
+msgid ""
+"duplicate -b/--bridge parameter.  Duplicate mappings specified for bridge %s."
+msgstr ""
+"parametern -b/--bridge angavs flera gånger. Dubbla mappningar angavs för "
+"bryggan %s."
+
+#: lib/networks.ml:108
+msgid "duplicate -b/--bridge parameter.  Only one default mapping is allowed."
+msgstr ""
+"parametern -b/--bridge angavs flera gånger. Endast en standardmappning "
+"tillåts."
+
+#: lib/networks.ml:90
+msgid ""
+"duplicate -n/--network parameter.  Duplicate mappings specified for network "
+"%s."
+msgstr ""
+"parametern -n/--network angavs flera gånger. Dubbla mappningar angavs för "
+"nätverket %s."
+
+#: lib/networks.ml:96
+msgid "duplicate -n/--network parameter.  Only one default mapping is allowed."
+msgstr ""
+"parametern -n/--network angavs flera gånger. Endast en standardmappning "
+"tillåts."
+
+#: input/OVF.ml:145
+msgid "error parsing disk fileRef"
+msgstr "fel vid tolkning av diskens fileRef"
+
+#: input/input_ova.ml:134
+msgid "error uncompressing %s, see earlier error messages"
+msgstr "fel vid dekomprimering av %s; se tidigare felmeddelanden"
+
+#: input/OVA.ml:210 input/OVA.ml:112
+msgid "error unpacking %s, see earlier error messages"
+msgstr "fel vid uppackning av %s; se tidigare felmeddelanden"
+
+#: common/mltools/tools_utils.ml:252
+msgid "exception: %s"
+msgstr "undantag: %s"
+
+#: common/mltools/tools_utils.ml:463
+msgid "exited with error %d"
+msgstr "avslutades med fel %d"
+
+#: lib/utils.ml:34
+msgid "exited with non-zero error code %d"
+msgstr "avslutades med felkod %d"
+
+#: common/mltools/xpath_helpers.ml:36
+msgid ""
+"expecting XML expression to return an integer (expression: %s, matching "
+"string: %s)"
+msgstr ""
+"förväntade att XML-uttrycket skulle returnera ett heltal (uttryck: %s, "
+"matchande sträng: %s)"
+
+#: common/mltools/tools_utils.ml:448
+msgid "external command"
+msgstr "externt kommando"
+
+#: output/output_ovirt_upload.ml:265
+msgid "failed server prechecks, see earlier errors"
+msgstr "serverns förkontroller misslyckades; se tidigare fel"
+
+#: output/output_ovirt_upload.ml:507
+msgid "failed to create virtual machine, see earlier errors"
+msgstr "kunde inte skapa den virtuella maskinen; se tidigare fel"
+
+#: output/output_ovirt_upload.ml:479
+msgid "failed to finalize the transfers, see earlier errors"
+msgstr "kunde inte slutföra överföringarna; se tidigare fel"
+
+#: common/mldrivers/linux_bootloaders.ml:212
+msgid "failed to find grub2-mkconfig binary (but Grub2 was detected on guest)"
+msgstr ""
+"det gick inte att hitta binärfilen grub2-mkconfig (men Grub2 identifierades "
+"i gästen)"
+
+#: input/OVA.ml:461
+msgid "failed to parse line returned by tar: %S"
+msgstr "kunde inte tolka raden som returnerades av tar: %S"
+
+#: output/output_ovirt_upload.ml:394
+msgid "failed to start transfer, see earlier errors"
+msgstr "kunde inte starta överföringen; se tidigare fel"
+
+#: output/output_ovirt_upload.ml:311
+msgid "failed vmchecks, see earlier errors"
+msgstr "vmchecks misslyckades; se tidigare fel"
+
+#: common/mltools/tools_utils.ml:243
+msgid "failure: %s"
+msgstr "fel: %s"
+
+#: input/input_ova.ml:339 input/input_ova.ml:144
+msgid "file ‘%s’ not found in the ova"
+msgstr "filen ”%s” hittades inte i ova-filen"
+
+#: common/mlcustomize/firstboot.ml:143
+msgid ""
+"firstboot: unknown version for old firstboot.service file %s (md5=%s), it "
+"will not be removed"
+msgstr ""
+"firstboot: okänd version i den gamla firstboot.service-filen %s (md5=%s); "
+"den tas inte bort"
+
+#: common/mltools/tools_utils.ml:262
+msgid "generated by %s %s"
+msgstr "genererat av %s %s"
+
+#: output/create_libvirt_xml.ml:39
+msgid "get_osinfo_id: unknown guest operating system: %s"
+msgstr "get_osinfo_id: okänt gästoperativsystem: %s"
+
+#: output/output_glance.ml:66
+msgid ""
+"glance: glance client is not installed or set up correctly.  You may need to "
+"set environment variables or source a script to enable authentication.  See "
+"preceding messages for details."
+msgstr ""
+"glance: glance-klienten är inte installerad eller korrekt konfigurerad. Du "
+"kan behöva ställa in miljövariabler eller läsa in ett skript för att "
+"aktivera autentisering. Se tidigare meddelanden för mer information."
+
+#: output/output_glance.ml:139
+msgid "glance: image upload to glance failed, see earlier errors"
+msgstr ""
+"glance: uppladdning av avbildningen till glance misslyckades; se tidigare fel"
+
+#: common/mlcustomize/firstboot.ml:409 common/mlcustomize/firstboot.ml:164
+msgid "guest type %s is not supported"
+msgstr "gästtypen %s stöds inte"
+
+#: common/mlcustomize/firstboot.ml:436
+msgid "guest type %s/%s is not supported"
+msgstr "gästtypen %s/%s stöds inte"
+
+#: common/mltools/tools_utils.ml:757
+msgid ""
+"host (%s/%s) and guest (%s/%s) are not compatible, so you cannot use command "
+"line options that involve running commands in the guest.  Use --firstboot "
+"scripts instead."
+msgstr ""
+"värden (%s/%s) och gästen (%s/%s) är inte kompatibla, så du kan inte använda "
+"kommandoradsalternativ som kör kommandon i gästen. Använd --firstboot-skript "
+"i stället."
+
+#: common/mlcustomize/customize_run.ml:214
+msgid "hostname could not be set for this type of guest"
+msgstr "det gick inte att ange värdnamn för den här typen av gäst"
+
+#: common/mldrivers/linux_kernels.ml:342
+msgid "ignoring kernel %s in bootloader, as it does not exist."
+msgstr "ignorerar kärnan %s i starthanteraren eftersom den inte finns."
+
+#: output/output_vdsm.ml:160
+msgid "image directory (%s) does not exist or is not a directory"
+msgstr "avbildningskatalogen (%s) finns inte eller är inte en katalog"
+
+#: input/parse_libvirt_xml.ml:81
+msgid "in the libvirt XML metadata, <domain type='...'> is missing or empty"
+msgstr "<domain type='...'> saknas eller är tomt i libvirt-XML-metadata"
+
+#: input/parse_libvirt_xml.ml:87
+msgid "in the libvirt XML metadata, <name> is missing or empty"
+msgstr "<name> saknas eller är tomt i libvirt-XML-metadata"
+
+#: input/input_vcenter_https.ml:52 input/input_libvirt.ml:140
+msgid "in-place mode does not work with HTTP source"
+msgstr "läget in-place fungerar inte med HTTP-källa"
+
+#: input/input_nfc.ml:103
+msgid "in-place mode does not work with NFC (-it nfc) source"
+msgstr "läget in-place fungerar inte med NFC-källa (-it nfc)"
+
+#: input/input_vddk.ml:146
+msgid "in-place mode does not work with VDDK source"
+msgstr "läget in-place fungerar inte med VDDK-källa"
+
+#: input/input_vmx.ml:43
+msgid "in-place mode does not work with VMX source"
+msgstr "läget in-place fungerar inte med VMX-källa"
+
+#: input/input_xen_ssh.ml:50
+msgid "in-place mode does not work with Xen over SSH source"
+msgstr "läget in-place fungerar inte med Xen-källa via SSH"
+
+#: output/output_kubevirt.ml:116
+msgid ""
+"incorrect number of '-oo disk' parameters.  This guest has %d disks, but the "
+"parameter was used %d times."
+msgstr ""
+"fel antal '-oo disk'-parametrar. Gästen har %d diskar, men parametern "
+"användes %d gånger."
+
+#: input/input_xen_ssh.ml:119
+msgid ""
+"input from xen over ssh does not support disks stored on remote block "
+"devices.  See virt-v2v-input-xen(1) section \"Xen or ssh conversions from "
+"block devices\"."
+msgstr ""
+"indata från Xen via ssh stöder inte diskar som lagras på fjärrblockenheter.  "
+"Se avsnittet ”Xen- eller ssh-konverteringar från blockenheter” i virt-v2v-"
+"input-xen(1)."
+
+#. in-place/in_place.ml:408
+#: v2v/v2v.ml:598 open/open.ml:238 inspector/inspector.ml:372
+msgid ""
+"insufficient free space in the conversion server temporary directory %s "
+"(%s).\n"
+"\n"
+"Either free up space in that directory, or set the LIBGUESTFS_CACHEDIR "
+"environment variable to point to another directory with more than 1GB of "
+"free space.\n"
+"\n"
+"See also the virt-v2v(1) manual, section \"Minimum free space check in the "
+"host\"."
+msgstr ""
+"otillräckligt med ledigt utrymme i konverteringsserverns temporära katalog "
+"%s (%s).\n"
+"\n"
+"Frigör utrymme i katalogen eller ställ in miljövariabeln LIBGUESTFS_CACHEDIR "
+"så att den pekar på en annan katalog med mer än 1 GB ledigt utrymme.\n"
+"\n"
+"Se även avsnittet ”Minimum free space check in the host” i manualen virt-v2v"
+"(1)."
+
+#: common/mltools/tools_utils.ml:250
+msgid "internal error: Not_found exception was thrown"
+msgstr "internt fel: undantaget Not_found kastades"
+
+#: common/mltools/tools_utils.ml:247
+msgid "internal error: assertion failed at %s, line %d, char %d"
+msgstr "internt fel: kontrollen misslyckades vid %s, rad %d, tecken %d"
+
+#: common/mltools/tools_utils.ml:245
+msgid "internal error: invalid argument: %s"
+msgstr "internt fel: ogiltigt argument: %s"
+
+#: common/mldrivers/linux.ml:128
+msgid "internal error: is_file_owned: dpkg command returned no output"
+msgstr "internt fel: is_file_owned: kommandot dpkg returnerade ingen utdata"
+
+#: common/mldrivers/linux.ml:133
+msgid "internal error: is_file_owned: unexpected output from dpkg command: %s"
+msgstr "internt fel: is_file_owned: oväntad utdata från kommandot dpkg: %s"
+
+#: common/mldrivers/linux_bootloaders.ml:134
+msgid "internal error: regular expression did not match ‘%s’"
+msgstr "internt fel: det reguljära uttrycket matchade inte ”%s”"
+
+#: v2v/v2v.ml:556
+msgid "internal error: wait returned unexpected process ID %d status \"%s\""
+msgstr "internt fel: wait returnerade oväntat process-ID %d med status ”%s”"
+
+#: v2v/v2v.ml:119 inspector/inspector.ml:110 in-place/in_place.ml:116
+msgid "invalid --mac ip option"
+msgstr "ogiltigt --mac ip-alternativ"
+
+#: v2v/v2v.ml:103 inspector/inspector.ml:94 in-place/in_place.ml:100
+msgid "invalid -b/--bridge parameter"
+msgstr "ogiltig parameter för -b/--bridge"
+
+#: v2v/v2v.ml:95 inspector/inspector.ml:86 in-place/in_place.ml:92
+msgid "invalid -n/--network parameter"
+msgstr "ogiltig parameter för -n/--network"
+
+#: input/parse_domain_from_vmx.ml:402
+msgid "invalid cpuid.coresPerSocket < number of vCPUs"
+msgstr "ogiltigt cpuid.coresPerSocket < antal vCPU:er"
+
+#. common/mlcustomize/customize_cmdline.ml:165
+#. common/mlcustomize/customize_cmdline.ml:157
+#: common/mlcustomize/customize_cmdline.ml:173
+msgid "invalid format for '--%s' parameter, see the man page"
+msgstr "ogiltigt format för parametern '--%s'; se manualsidan"
+
+#: common/mltools/tools_utils.ml:363
+msgid "invalid format string for --machine-readable: %s"
+msgstr "ogiltig formatsträng för --machine-readable: %s"
+
+#: lib/utils.ml:279
+msgid "invalid input filename (%s)"
+msgstr "ogiltigt indatanamn (%s)"
+
+#: input/OVA.ml:445
+msgid "invalid offset returned by tar: %S"
+msgstr "ogiltig offset returnerad av tar: %S"
+
+#: common/mltools/tools_utils.ml:378
+msgid "invalid output fd for --machine-readable: %s"
+msgstr "ogiltig utdata-fd för --machine-readable: %s"
+
+#: common/mltools/tools_utils.ml:380
+msgid "invalid output for --machine-readable: %s"
+msgstr "ogiltig utdata för --machine-readable: %s"
+
+#: common/mltools/tools_utils.ml:372
+msgid "invalid output stream for --machine-readable: %s"
+msgstr "ogiltig utdataström för --machine-readable: %s"
+
+#: common/mlcustomize/password.ml:73
+msgid "invalid password selector ‘%s’; see the man page"
+msgstr "ogiltig lösenordsväljare ”%s”; se manualsidan"
+
+#: input/OVA.ml:450
+msgid "invalid size returned by tar: %S"
+msgstr "ogiltig storlek returnerad av tar: %S"
+
+#: common/mlcustomize/ssh_key.ml:45
+msgid "invalid ssh-inject selector ‘%s’; see the man page"
+msgstr "ogiltig ssh-inject-väljare ”%s”; se manualsidan"
+
+#: input/OVF.ml:84
+msgid "invalid vmw:CoresPerSocket (%d) ignored"
+msgstr "ogiltig vmw:CoresPerSocket (%d); ignoreras"
+
+#: input/OVF.ml:90
+msgid "invalid vmw:CoresPerSocket < number of cores"
+msgstr "ogiltigt vmw:CoresPerSocket < antal kärnor"
+
+#: common/mldrivers/linux_bootloaders.ml:118
+msgid "kernel %s is not under grub tree %s"
+msgstr "kärnan %s finns inte i Grub-trädet %s"
+
+#: common/mltools/tools_utils.ml:547 common/mltools/tools_utils.ml:466
+msgid "killed by signal %d"
+msgstr "dödad av signal %d"
+
+#: common/mltools/tools_utils.ml:241
+msgid "libguestfs error: %s"
+msgstr "libguestfs-fel: %s"
+
+#: lib/libvirt_utils.ml:72
+msgid ""
+"libvirt domain ‘%s’ is running or paused.  Converting a live guest will "
+"result in corrupted output. However this is safe if you're converting from a "
+"snapshot"
+msgstr ""
+"libvirt-domänen ”%s” körs eller är pausad. Om du konverterar en aktiv gäst "
+"blir resultatet skadat. Detta är dock säkert om du konverterar från en "
+"ögonblicksbild"
+
+#: common/mlcustomize/customize_run.ml:49
+msgid "log file %s: %s (ignored)"
+msgstr "loggfil %s: %s (ignoreras)"
+
+#: input/OVA.ml:147
+msgid ""
+"making OVA directory public readable to work around libvirt bug https://"
+"bugzilla.redhat.com/1045069"
+msgstr ""
+"gör OVA-katalogen läsbar för alla för att kringgå libvirt-felet https://"
+"bugzilla.redhat.com/1045069"
+
+#: input/input_ova.ml:94
+msgid "manifest has a checksum for non-existent file %s (ignored)"
+msgstr ""
+"manifestet innehåller en kontrollsumma för filen %s, som inte finns "
+"(ignoreras)"
+
+#: common/mlcustomize/customize_cmdline.ml:484
+msgid "md5|sha256|sha512"
+msgstr ""
+
+#: common/mlcustomize/customize_run.ml:124
+msgid "method '%s' is no longer supported"
+msgstr "metoden '%s' stöds inte längre"
+
+#: common/mltools/JSON_parser.ml:39
+msgid "missing value for the key ‘%s’"
+msgstr "värde saknas för nyckeln ”%s”"
+
+#: input/OVA.ml:276
+msgid "more than one .ovf file was found in %s"
+msgstr "fler än en .ovf-fil hittades i %s"
+
+#: common/mltools/JSON_parser.ml:34
+msgid "more than value for the key ‘%s’"
+msgstr "fler än ett värde för nyckeln ”%s”"
+
+#: output/output_ovirt.ml:222
+msgid ""
+"mount command failed, see earlier errors.\n"
+"\n"
+"This probably means you didn't specify the right %s path [-os %s], or else "
+"you need to rerun virt-v2v as root."
+msgstr ""
+"monteringskommandot misslyckades; se tidigare fel.\n"
+"\n"
+"Du angav troligen fel sökväg %s [-os %s], eller så måste du köra virt-v2v "
+"igen som root."
+
+#: common/mlcustomize/customize_run.ml:108
+msgid ""
+"multiple --root-password/--password options set the password for user ‘%s’ "
+"twice"
+msgstr ""
+"flera --root-password/--password-alternativ anger lösenordet för användaren "
+"”%s” två gånger"
+
+#: input/input_vddk.ml:319
+msgid ""
+"nbdkit VDDK plugin is not installed or not working.  It is required if you "
+"want to use VDDK.\n"
+"\n"
+"It looks like you did not set the right path in the ‘-io vddk-libdir’ "
+"option, or your copy of the VDDK directory is incomplete.  There should be a "
+"library called ’<libdir>/%s/libvixDiskLib.so.?’.\n"
+"\n"
+"See also the virt-v2v-input-vmware(1) manual."
+msgstr ""
+"nbdkit-pluginen för VDDK är inte installerad eller fungerar inte. Den krävs "
+"för att använda VDDK.\n"
+"\n"
+"Det verkar som att du inte angav rätt sökväg med alternativet ”-io vddk-"
+"libdir”, eller att din VDDK-katalog är ofullständig. Där ska finnas ett "
+"bibliotek med namnet ’<libdir>/%s/libvixDiskLib.so.?’.\n"
+"\n"
+"Se även manualen virt-v2v-input-vmware(1)."
+
+#: input/input_vddk.ml:313
+msgid ""
+"nbdkit VDDK plugin is not installed or not working.  It is required if you "
+"want to use VDDK.\n"
+"\n"
+"The VDDK plugin is not enabled by default when you compile nbdkit.  You have "
+"to read the instructions in the nbdkit sources under ‘plugins/vddk/"
+"README.VDDK’ to find out how to enable the VDDK plugin.\n"
+"\n"
+"See also the virt-v2v-input-vmware(1) manual."
+msgstr ""
+"nbdkit-pluginen för VDDK är inte installerad eller fungerar inte. Den krävs "
+"för att använda VDDK.\n"
+"\n"
+"VDDK-pluginen aktiveras inte som standard när du kompilerar nbdkit. Läs "
+"instruktionerna i nbdkits källkod under ”plugins/vddk/README.VDDK” för att "
+"ta reda på hur pluginen aktiveras.\n"
+"\n"
+"Se även manualen virt-v2v-input-vmware(1)."
+
+#: lib/nbdkit.ml:226
+msgid "nbdkit did not start up.  See previous debugging messages for problems."
+msgstr ""
+"nbdkit startade inte. Se tidigare felsökningsmeddelanden för information."
+
+#: lib/nbdkit.ml:228
+msgid ""
+"nbdkit did not start up.  There may be errors printed by nbdkit above.\n"
+"\n"
+"If the messages above are not sufficient to diagnose the problem then add "
+"the ‘virt-v2v -v -x’ options and examine the debugging output carefully."
+msgstr ""
+"nbdkit startade inte. Det kan finnas felmeddelanden från nbdkit ovan.\n"
+"\n"
+"Om meddelandena ovan inte räcker för att diagnostisera problemet lägger du "
+"till alternativen ”virt-v2v -v -x” och granskar felsökningsutdata noggrant."
+
+#. input/input_nfc.ml:208
+#: input/nbdkit_ssh.ml:36 input/nbdkit_curl.ml:32 input/input_vddk.ml:283
+msgid "nbdkit is not installed or not working"
+msgstr "nbdkit är inte installerat eller fungerar inte"
+
+#: input/input_disk.ml:48
+msgid ""
+"nbdkit is not installed or not working.  It is required to use ‘-i disk’."
+msgstr ""
+"nbdkit är inte installerat eller fungerar inte. Det krävs för att använda ”-"
+"i disk”."
+
+#: input/input_libvirt.ml:83
+msgid ""
+"nbdkit is not installed or not working.  It is required to use ‘-i libvirt|"
+"libvirtxml’."
+msgstr ""
+"nbdkit är inte installerat eller fungerar inte. Det krävs för att använda ”-"
+"i libvirt|libvirtxml”."
+
+#: output/output.ml:178 output/output.ml:77
+msgid ""
+"nbdkit is not installed or not working.  It is required to use ‘-o disk’."
+msgstr ""
+"nbdkit är inte installerat eller fungerar inte. Det krävs för att använda ”-"
+"o disk”."
+
+#: output/output_null.ml:57
+msgid ""
+"nbdkit is not installed or not working.  It is required to use ‘-o null’."
+msgstr ""
+"nbdkit är inte installerat eller fungerar inte. Det krävs för att använda ”-"
+"o null”."
+
+#: output/output_ovirt_upload.ml:163
+msgid ""
+"nbdkit is not installed or not working.  It is required to use ‘-o ovirt-"
+"upload’.  See the virt-v2v-output-ovirt(1) manual."
+msgstr ""
+"nbdkit är inte installerat eller fungerar inte. Det krävs för att använda ”-"
+"o ovirt-upload”. Se manualen virt-v2v-output-ovirt(1)."
+
+#: input/input_disk.ml:51
+msgid "nbdkit must be >= 1.44.0 for input from local files"
+msgstr "nbdkit måste vara >= 1.44.0 för indata från lokala filer"
+
+#: input/input_vddk.ml:285
+msgid "nbdkit must be >= 1.45.11 for input from VDDK"
+msgstr "nbdkit måste vara >= 1.45.11 för indata från VDDK"
+
+#: input/input_nfc.ml:222
+msgid ""
+"nbdkit nfc plugin is not installed or not working.  It is required if you "
+"want to use ‘-it nfc’.\n"
+"\n"
+"See also the virt-v2v-input-vmware(1) manual."
+msgstr ""
+"nbdkit-pluginen nfc är inte installerad eller fungerar inte. Den krävs för "
+"att använda ”-it nfc”.\n"
+"\n"
+"Se även manualen virt-v2v-input-vmware(1)."
+
+#: output/output_ovirt_upload.ml:176
+msgid ""
+"nbdkit python plugin is not installed or not working.  It is required if you "
+"want to use ‘-o ovirt-upload’.\n"
+"\n"
+"See also the virt-v2v-output-ovirt(1) manual."
+msgstr ""
+"nbdkit-pluginen python är inte installerad eller fungerar inte. Den krävs "
+"för att använda ”-o ovirt-upload”.\n"
+"\n"
+"Se även manualen virt-v2v-output-ovirt(1)."
+
+#: output/output_ovirt_upload.ml:190
+msgid ""
+"nbdkit was compiled without SELinux support.  You will have to recompile "
+"nbdkit with libselinux-devel installed, or else set SELinux to Permissive "
+"mode while doing the conversion."
+msgstr ""
+"nbdkit kompilerades utan SELinux-stöd. Du måste kompilera om nbdkit med "
+"libselinux-devel installerat eller ställa SELinux i läget Permissive under "
+"konverteringen."
+
+#. input/input_nfc.ml:212
+#. input/input_libvirt.ml:102
+#. input/input_disk.ml:55
+#: input/nbdkit_ssh.ml:42 input/nbdkit_curl.ml:38 input/input_vddk.ml:289
+msgid "nbdkit-cow-filter is not installed or not working"
+msgstr "nbdkit-cow-filter är inte installerat eller fungerar inte"
+
+#: input/nbdkit_curl.ml:35
+msgid "nbdkit-curl-plugin is not installed"
+msgstr "nbdkit-curl-plugin är inte installerat"
+
+#. input/input_disk.ml:53
+#: output/output.ml:181 output/output.ml:80 input/input_libvirt.ml:97
+msgid "nbdkit-file-plugin is not installed or not working"
+msgstr "nbdkit-file-plugin är inte installerat eller fungerar inte"
+
+#: input/input_libvirt.ml:99 input/input_disk.ml:73
+msgid "nbdkit-nbd-plugin is not installed or not working"
+msgstr "nbdkit-nbd-plugin är inte installerat eller fungerar inte"
+
+#: input/input_nfc.ml:210
+msgid "nbdkit-nfc-plugin is not installed"
+msgstr "nbdkit-nfc-plugin är inte installerat"
+
+#: output/output_null.ml:60
+msgid "nbdkit-null-plugin is not installed or not working"
+msgstr "nbdkit-null-plugin är inte installerat eller fungerar inte"
+
+#: input/nbdkit_ssh.ml:39
+msgid "nbdkit-ssh-plugin is not installed"
+msgstr "nbdkit-ssh-plugin är inte installerat"
+
+#: input/input_vddk.ml:287
+msgid "nbdkit-vddk-plugin is not installed"
+msgstr "nbdkit-vddk-plugin är inte installerat"
+
+#: lib/nbdkit.ml:56
+msgid "nbdkit: unexpected version in --dump-config: %s"
+msgstr "nbdkit: oväntad version i --dump-config: %s"
+
+#. input/input_vcenter_https.ml:49
+#. input/input_ova.ml:54
+#. input/input_libvirt.ml:35
+#. input/input_disk.ml:39
+#: input/input_xen_ssh.ml:47 input/input_vmx.ml:40
+msgid "no -io (input options) are allowed here"
+msgstr "inga -io-alternativ (indataalternativ) tillåts här"
+
+#: output/output_ovirt.ml:44 output/output_null.ml:42
+#: output/output_glance.ml:44
+msgid "no -oo (output options) are allowed here"
+msgstr "inga -oo-alternativ (utdataalternativ) tillåts här"
+
+#: input/OVA.ml:273
+msgid "no .ovf file was found in %s"
+msgstr "ingen .ovf-fil hittades i %s"
+
+#: common/mldrivers/linux_bootloaders.ml:417
+msgid "no bootloader detected"
+msgstr "ingen starthanterare identifierades"
+
+#: input/parse_domain_from_vmx.ml:359
+msgid "no displayName key found in VMX file"
+msgstr "ingen displayName-nyckel hittades i VMX-filen"
+
+#: input/OVF.ml:150
+msgid "no href in ovf:File (id=%s)"
+msgstr "inget href i ovf:File (id=%s)"
+
+#: common/mldrivers/linux_kernels.ml:194
+msgid "no initrd was found in /boot matching %s %s."
+msgstr "ingen initrd hittades i /boot som matchar %s %s."
+
+#: common/mldrivers/linux_kernels.ml:317
+msgid ""
+"no installed kernel packages were found.\n"
+"\n"
+"This probably indicates that %s was unable to inspect this guest properly."
+msgstr ""
+"inga installerade kärnpaket hittades.\n"
+"\n"
+"Detta tyder troligen på att %s inte kunde inspektera gästen korrekt."
+
+#: common/mldrivers/linux_kernels.ml:354
+msgid ""
+"no kernels were found in the bootloader configuration.\n"
+"\n"
+"This probably indicates that %s was unable to parse the bootloader "
+"configuration of this guest."
+msgstr ""
+"inga kärnor hittades i starthanterarens konfiguration.\n"
+"\n"
+"Detta tyder troligen på att %s inte kunde tolka gästens "
+"starthanterarkonfiguration."
+
+#: output/python_script.ml:55
+msgid "no python binary called ‘%s’ can be found on the $PATH"
+msgstr "ingen Python-binär med namnet ”%s” hittades i $PATH"
+
+#: input/select_input.ml:110
+msgid ""
+"no support for remote libvirt connections to '-ic %s'.  The conversion may "
+"fail when it tries to read the source disks."
+msgstr ""
+"fjärranslutningar till libvirt med '-ic %s' stöds inte. Konverteringen kan "
+"misslyckas när källdiskarna ska läsas."
+
+#: lib/create_ovf.ml:1027
+msgid ""
+"oVirt cannot emulate ‘%s’ sound cards.  This sound card will be dropped from "
+"the output."
+msgstr ""
+"oVirt kan inte emulera ljudkort av typen ”%s”. Ljudkortet tas bort från "
+"utdata."
+
+#: lib/create_ovf.ml:875 lib/create_ovf.ml:512
+msgid "oVirt does not support the output format ‘%s’, only raw or qcow2"
+msgstr "oVirt stöder inte utdataformatet ”%s”, endast raw eller qcow2"
+
+#: output/output_openstack.ml:120
+msgid "openstack: -oo server-id=<NAME|UUID> not present"
+msgstr "openstack: -oo server-id=<NAME|UUID> saknas"
+
+#: output/output_openstack.ml:338
+msgid ""
+"openstack: failed to attach cinder volume to VM, see earlier error messages"
+msgstr ""
+"openstack: det gick inte att ansluta Cinder-volymen till den virtuella "
+"maskinen; se tidigare felmeddelanden"
+
+#: output/output_openstack.ml:291
+msgid "openstack: failed to create a cinder volume, see earlier error messages"
+msgstr ""
+"openstack: det gick inte att skapa en Cinder-volym; se tidigare "
+"felmeddelanden"
+
+#: output/output_openstack.ml:304
+msgid ""
+"openstack: failed to query cinder volume status, see earlier error messages"
+msgstr ""
+"openstack: det gick inte att fråga efter Cinder-volymens status; se tidigare "
+"felmeddelanden"
+
+#: output/output_openstack.ml:442
+msgid ""
+"openstack: failed to set image properties on cinder volume, see earlier "
+"error messages"
+msgstr ""
+"openstack: det gick inte att ange avbildningsegenskaper för Cinder-volymen; "
+"se tidigare felmeddelanden"
+
+#: output/output_openstack.ml:199
+msgid ""
+"openstack: precheck failed, there may be a problem with authentication, see "
+"earlier error messages"
+msgstr ""
+"openstack: förkontrollen misslyckades; det kan finnas ett "
+"autentiseringsproblem. Se tidigare felmeddelanden"
+
+#: output/output_openstack.ml:311
+msgid ""
+"openstack: unknown volume status \"%s\": expected \"creating\" or "
+"\"available\""
+msgstr ""
+"openstack: okänd volymstatus ”%s”: förväntade ”creating” eller ”available”"
+
+#: output/output.ml:133
+msgid "output mode only supports raw or qcow2 format (format: %s)"
+msgstr "utläget stöder endast formaten raw eller qcow2 (format: %s)"
+
+#: input/OVF.ml:276
+msgid ""
+"ova disk has an unknown VMware controller type (%d), please report this as a "
+"bug supplying the *.ovf file extracted from the ova"
+msgstr ""
+"ova-disken har en okänd VMware-styrenhetstyp (%d). Rapportera detta som ett "
+"fel och bifoga *.ovf-filen som extraherats från ova-filen"
+
+#: input/OVF.ml:272
+msgid ""
+"ova disk has no parent controller, please report this as a bug supplying the "
+"*.ovf file extracted from the ova"
+msgstr ""
+"ova-disken saknar en överordnad styrenhet. Rapportera detta som ett fel och "
+"bifoga *.ovf-filen som extraherats från ova-filen"
+
+#: output/output_ovirt_upload.ml:367
+msgid ""
+"ovirt-upload: -of %s: Only output format ‘raw’ or ‘qcow2’ is supported.  If "
+"the input is in a different format then force one of these output formats by "
+"adding either ‘-of raw’ or ‘-of qcow2’ on the command line."
+msgstr ""
+"ovirt-upload: -of %s: Endast utdataformaten ”raw” och ”qcow2” stöds. Om "
+"indata har ett annat format tvingar du fram ett av dessa utdataformat genom "
+"att lägga till ”-of raw” eller ”-of qcow2” på kommandoraden."
+
+#: common/mlcustomize/password.ml:51
+msgid ""
+"password-crypto: unknown algorithm %s, use \"md5\", \"sha256\", \"sha512\" "
+"or \"yescrypt\""
+msgstr ""
+"password-crypto: okänd algoritm %s; använd \"md5\", \"sha256\", \"sha512\" "
+"eller \"yescrypt\""
+
+#: common/mlcustomize/password.ml:197
+msgid ""
+"password: using insecure md5 password encryption for guest of type %s "
+"version %d.%d.\n"
+"If this is incorrect, use --password-crypto option and file a bug."
+msgstr ""
+"password: använder osäker md5-lösenordskryptering för gästen av typen %s "
+"version %d.%d.\n"
+"Om detta är fel använder du alternativet --password-crypto och rapporterar "
+"ett fel."
+
+#: common/mlcustomize/customize_run.ml:364
+msgid "passwords could not be set for this type of guest"
+msgstr "det gick inte att ange lösenord för den här typen av gäst"
+
+#: lib/qemuNBD.ml:125
+msgid ""
+"qemu-nbd did not start up.  See previous debugging messages for problems."
+msgstr ""
+"qemu-nbd startade inte. Se tidigare felsökningsmeddelanden för information."
+
+#: lib/qemuNBD.ml:127
+msgid ""
+"qemu-nbd did not start up.  There may be errors printed by qemu-nbd above.\n"
+"\n"
+"If the messages above are not sufficient to diagnose the problem then add "
+"the ‘virt-v2v -v -x’ options and examine the debugging output carefully."
+msgstr ""
+"qemu-nbd startade inte. Det kan finnas felmeddelanden från qemu-nbd ovan.\n"
+"\n"
+"Om meddelandena ovan inte räcker för att diagnostisera problemet lägger du "
+"till alternativen ”virt-v2v -v -x” och granskar felsökningsutdata noggrant."
+
+#: lib/qemuNBD.ml:47
+msgid "qemu-nbd: unexpected version in --version: %s"
+msgstr "qemu-nbd: oväntad version i --version: %s"
+
+#: common/mlcustomize/customize_run.ml:79
+msgid "random seed could not be set for this type of guest"
+msgstr "det gick inte att ange slumpfrö för den här typen av gäst"
+
+#: input/parse_domain_from_vmx.ml:44
+msgid "remote vmx ‘%s’ could not be parsed as a URI"
+msgstr "fjärranslutna vmx-filen ”%s” kunde inte tolkas som en URI"
+
+#. common/mlcustomize/inject_virtio_win.ml:399
+#. common/mlcustomize/inject_virtio_win.ml:394
+#: common/mlcustomize/inject_virtio_win.ml:404
+msgid ""
+"root directory ‘/’ is missing from the virtio-win directory or ISO.\n"
+"\n"
+"This should not happen and may indicate that virtio-win or virt-v2v is "
+"broken in some way.  Please report this as a bug with a full debug log."
+msgstr ""
+"rotkatalogen ”/” saknas i katalogen eller ISO-avbildningen för virtio-win.\n"
+"\n"
+"Detta ska inte hända och kan tyda på att virtio-win eller virt-v2v är "
+"trasigt. Rapportera detta som ett fel och bifoga en fullständig "
+"felsökningslogg."
+
+#: common/mltools/tools_utils.ml:425 common/options/keys.c:310
+#, c-format
+msgid "selector '%s': invalid TYPE"
+msgstr "väljaren '%s': ogiltig TYPE"
+
+#: common/mltools/tools_utils.ml:413 common/options/keys.c:300
+#, c-format
+msgid "selector '%s': missing FILENAME, or too many fields"
+msgstr "väljaren '%s': FILENAME saknas eller för många fält"
+
+#: common/mltools/tools_utils.ml:403 common/options/keys.c:278
+#, c-format
+msgid "selector '%s': missing ID"
+msgstr "väljaren '%s': ID saknas"
+
+#: common/mltools/tools_utils.ml:408 common/options/keys.c:291
+#, c-format
+msgid "selector '%s': missing KEY_STRING, or too many fields"
+msgstr "väljaren '%s': KEY_STRING saknas eller för många fält"
+
+#: common/mltools/tools_utils.ml:405 common/options/keys.c:285
+#, c-format
+msgid "selector '%s': missing TYPE"
+msgstr "väljaren '%s': TYPE saknas"
+
+#: common/mltools/tools_utils.ml:421 common/mltools/tools_utils.ml:417
+#: common/options/keys.c:308
+#, c-format
+msgid "selector '%s': too many fields"
+msgstr "väljaren '%s': för många fält"
+
+#: lib/utils.ml:35
+msgid "signalled by signal %d"
+msgstr "avbröts av signal %d"
+
+#: common/mlcustomize/guest_packages.ml:40
+msgid ""
+"sorry, ‘%s’ with the ‘%s’ package manager has not been implemented yet.\n"
+"\n"
+"You can work around this by using one of the ‘--run*’ or ‘--firstboot*’ "
+"options instead (described in the virt-customize(1) manual)."
+msgstr ""
+"tyvärr har ”%s” med pakethanteraren ”%s” inte implementerats ännu.\n"
+"\n"
+"Du kan komma runt detta genom att i stället använda något av alternativen ”--"
+"run*” eller ”--firstboot*” (beskrivs i manualen virt-customize(1))."
+
+#: common/mlcustomize/ssh_key.ml:57
+msgid "ssh-inject: $HOME environment variable is not set"
+msgstr "ssh-inject: miljövariabeln $HOME är inte inställd"
+
+#: common/mlcustomize/ssh_key.ml:93
+msgid "ssh-inject: key is an empty string"
+msgstr "ssh-inject: nyckeln är en tom sträng"
+
+#: common/mlcustomize/ssh_key.ml:66
+msgid "ssh-inject: no public key file found in %s"
+msgstr "ssh-inject: ingen publik nyckelfil hittades i %s"
+
+#: common/mlcustomize/ssh_key.ml:83
+msgid "ssh-inject: public key file (%s) is empty"
+msgstr "ssh-inject: den publika nyckelfilen (%s) är tom"
+
+#: common/mlcustomize/ssh_key.ml:112
+msgid "ssh-inject: the user %s does not exist on the guest"
+msgstr "ssh-inject: användaren %s finns inte i gästen"
+
+#. common/mltools/tools_utils.ml:469
+#: lib/utils.ml:36 common/mltools/tools_utils.ml:550
+msgid "stopped by signal %d"
+msgstr "stoppades av signal %d"
+
+#: output/changeuid.ml:58
+msgid "subprocess exited with non-zero error code %d"
+msgstr "underprocessen avslutades med felkod %d"
+
+#: output/changeuid.ml:60
+msgid "subprocess signalled or stopped by signal %d"
+msgstr "underprocessen signalerades eller stoppades av signal %d"
+
+#: lib/utils.ml:33
+msgid "success"
+msgstr "lyckades"
+
+#: output/create_libvirt_xml.ml:297
+msgid ""
+"target hypervisor does not support floppy devices, but floppy devices were "
+"found in the source guest"
+msgstr ""
+"målhypervisorn stöder inte diskettenheter, men sådana hittades i källgästen"
+
+#: output/output_ovirt_upload.ml:156
+msgid ""
+"the Python module ‘ovirtsdk4’ could not be loaded, is it installed?  See "
+"previous messages for problems."
+msgstr ""
+"Python-modulen ”ovirtsdk4” kunde inte läsas in. Är den installerad? Se "
+"tidigare felmeddelanden."
+
+#: output/output_ovirt_upload.ml:453
+msgid "the cluster ‘%s’ does not support the architecture %s but %s"
+msgstr "klustret ”%s” stöder inte arkitekturen %s, utan %s"
+
+#: common/mlcustomize/customize_run.ml:61
+msgid ""
+"the command may have failed because the network is disabled.  Try either "
+"removing ‘--no-network’ or adding ‘--network’ on the command line."
+msgstr ""
+"kommandot kan ha misslyckats eftersom nätverket är inaktiverat. Prova att ta "
+"bort ”--no-network” eller lägga till ”--network” på kommandoraden."
+
+#: common/mltools/JSON_parser.ml:84
+msgid "the key ‘%s’ was not found in a list of objects"
+msgstr "nyckeln ”%s” hittades inte i någon objektlista"
+
+#: output/output_ovirt_upload.ml:288
+msgid ""
+"the number of ‘-oo ovirt-disk-uuid’ parameters passed on the command line "
+"has to match the number of guest disk images (for this guest: %d)"
+msgstr ""
+"antalet ”-oo ovirt-disk-uuid”-parametrar på kommandoraden måste motsvara "
+"antalet diskavbildningar i gästen (för den här gästen: %d)"
+
+#: output/output_vdsm.ml:133
+msgid ""
+"the number of ‘-oo vdsm-image-uuid’ and ‘-oo vdsm-vol-uuid’ parameters "
+"passed on the command line has to match the number of guest disk images (for "
+"this guest: %d)"
+msgstr ""
+"antalet parametrar ”-oo vdsm-image-uuid” och ”-oo vdsm-vol-uuid” på "
+"kommandoraden måste motsvara antalet diskavbildningar i gästen (för den här "
+"gästen: %d)"
+
+#: output/output_libvirt.ml:239
+msgid "the target hypervisor does not support a %s KVM guest"
+msgstr "målhypervisorn stöder inte en KVM-gäst av typen %s"
+
+#: common/mltools/JSON_parser.ml:78
+msgid "the value for key ‘%s’ is not a string as expected"
+msgstr "värdet för nyckeln ”%s” är inte en sträng som förväntat"
+
+#: common/mltools/JSON_parser.ml:50
+msgid "the value for the key ‘%s’ is not a bool"
+msgstr "värdet för nyckeln ”%s” är inte ett booleskt värde"
+
+#: common/mltools/JSON_parser.ml:45
+msgid "the value for the key ‘%s’ is not a string"
+msgstr "värdet för nyckeln ”%s” är inte en sträng"
+
+#: common/mltools/JSON_parser.ml:70
+msgid "the value for the key ‘%s’ is not an integer"
+msgstr "värdet för nyckeln ”%s” är inte ett heltal"
+
+#: common/mltools/JSON_parser.ml:55
+msgid "the value for the key ‘%s’ is not an object"
+msgstr "värdet för nyckeln ”%s” är inte ett objekt"
+
+#: common/mltools/JSON_parser.ml:59
+msgid "the value is not an object"
+msgstr "värdet är inte ett objekt"
+
+#: common/mltools/JSON_parser.ml:35
+msgid "the value of the key ‘%s’ is not an object"
+msgstr "värdet som hör till nyckeln ”%s” är inte ett objekt"
+
+#: lib/create_ovf.ml:519
+msgid ""
+"the virtual size of the input disk %d is not an exact multiple of 512 "
+"bytes.  The virtual size is: %Ld.\n"
+"\n"
+"This probably means something unexpected is going on, so please file a bug "
+"about this issue."
+msgstr ""
+"den virtuella storleken på indatadisk %d är inte en jämn multipel av 512 "
+"byte. Den virtuella storleken är: %Ld.\n"
+"\n"
+"Detta tyder troligen på ett oväntat problem. Rapportera gärna ett fel om "
+"detta."
+
+#: output/output_openstack.ml:144
+msgid ""
+"the ‘%s’ program is not available.  It is needed to communicate with "
+"OpenStack."
+msgstr ""
+"programmet ”%s” är inte tillgängligt. Det behövs för att kommunicera med "
+"OpenStack."
+
+#: output/output_ovirt.ml:265
+msgid ""
+"there are multiple UUIDs in the %s (%s).  This is unexpected, and may be a "
+"bug in virt-v2v or OVirt."
+msgstr ""
+"det finns flera UUID:er i %s (%s). Detta är oväntat och kan vara ett fel i "
+"virt-v2v eller oVirt."
+
+#: output/output_ovirt.ml:262
+msgid "there are no UUIDs in the %s (%s).  Is it really an OVirt %s?"
+msgstr "det finns inga UUID:er i %s (%s). Är det verkligen en oVirt-%s?"
+
+#: common/mlcustomize/inject_virtio_win.ml:194
+msgid ""
+"there are no virtio drivers available for this version of Windows (%d.%d %s "
+"%s %s).  virt-v2v looks for drivers in %s\n"
+"\n"
+"The guest will be configured to use slower emulated devices."
+msgstr ""
+"det finns inga virtio-drivrutiner tillgängliga för den här Windows-versionen "
+"(%d.%d %s %s %s). virt-v2v söker efter drivrutiner i %s\n"
+"\n"
+"Gästen konfigureras att använda långsammare emulerade enheter."
+
+#: common/mlcustomize/inject_virtio_win.ml:218
+msgid ""
+"there is no virtio block device driver for this version of Windows (%d.%d "
+"%s).  virt-v2v looks for this driver in %s\n"
+"\n"
+"The guest will be configured to use a slower emulated device."
+msgstr ""
+"det finns ingen virtio-drivrutin för blockenheter för den här Windows-"
+"versionen (%d.%d %s). virt-v2v söker efter drivrutinen i %s\n"
+"\n"
+"Gästen konfigureras att använda en långsammare emulerad enhet."
+
+#: common/mlcustomize/inject_virtio_win.ml:249
+msgid ""
+"there is no virtio network driver for this version of Windows (%d.%d %s).  "
+"virt-v2v looks for this driver in %s\n"
+"\n"
+"The guest will be configured to use a slower emulated device."
+msgstr ""
+"det finns ingen virtio-nätverksdrivrutin för den här Windows-versionen "
+"(%d.%d %s). virt-v2v söker efter drivrutinen i %s\n"
+"\n"
+"Gästen konfigureras att använda en långsammare emulerad enhet."
+
+#: input/parse_libvirt_xml.ml:548
+msgid "this guest has a direct network interface which will be ignored"
+msgid_plural "this guest has direct network interfaces which will be ignored"
+msgstr[0] ""
+"den här gästen har ett direkt nätverksgränssnitt som kommer att ignoreras"
+msgstr[1] "den här gästen har direkta nätverksgränssnitt som kommer att ignoreras"
+
+#: input/parse_libvirt_xml.ml:530
+msgid "this guest has a passthrough host device which will be ignored"
+msgid_plural "this guest has passthrough host devices which will be ignored"
+msgstr[0] ""
+"den här gästen har en värdenhet med genomkoppling som kommer att ignoreras"
+msgstr[1] ""
+"den här gästen har värdenheter med genomkoppling som kommer att ignoreras"
+
+#: input/parse_libvirt_xml.ml:248
+msgid "this guest has no non-removable disks"
+msgstr "den här gästen har inga ej flyttbara diskar"
+
+#: output/output.ml:65
+msgid "this output module doesn't support copying more than %d disks"
+msgstr "den här utdatatmodulen stöder inte kopiering av fler än %d diskar"
+
+#: common/mlcustomize/timezone.ml:35
+msgid "timezone '%s' does not exist, use a location like 'Europe/London'"
+msgstr "tidszonen '%s' finns inte; använd en plats som 'Europe/London'"
+
+#: common/mlcustomize/customize_run.ml:309
+msgid "timezone could not be set for this type of guest"
+msgstr "det gick inte att ange tidszon för den här typen av gäst"
+
+#: input/OVA.ml:318
+msgid "unable to parse line from manifest file: %S"
+msgstr "kan inte tolka raden från manifestfilen: %S"
+
+#: common/mltools/urandom.ml:37
+msgid "unexpected end of file while reading /dev/urandom"
+msgstr "oväntat filslut vid läsning av /dev/urandom"
+
+#: input/input_libvirt.ml:229
+msgid "unexpected output from the %s command"
+msgstr "oväntad utdata från kommandot %s"
+
+#: common/mltools/checksums.ml:58
+msgid "unhandled checksum type ‘%s’"
+msgstr "okänd typ av kontrollsumma ”%s”"
+
+#: lib/types.ml:524
+msgid "unknown --root option: %s"
+msgstr "okänt --root-alternativ: %s"
+
+#: input/select_input.ml:51
+msgid "unknown -i option: %s"
+msgstr "okänt -i-alternativ: %s"
+
+#: output/select_output.ml:74
+msgid "unknown -o option: %s"
+msgstr "okänt -o-alternativ: %s"
+
+#: v2v/v2v.ml:169
+msgid "unknown -oa option: %s"
+msgstr "okänt -oa-alternativ: %s"
+
+#: input/input_libvirt.ml:222
+msgid "unknown <checksum> method='%s'"
+msgstr "okänd <checksum>-metod='%s'"
+
+#: input/OVF.ml:105
+msgid "unknown Config:firmware value %s (expected \"bios\" or \"efi\")"
+msgstr "okänt värde för Config:firmware: %s (förväntade ”bios” eller ”efi”)"
+
+#: lib/create_ovf.ml:446 lib/create_ovf.ml:247
+msgid "unknown Windows 10 variant: %s (%s)"
+msgstr "okänd Windows 10-variant: %s (%s)"
+
+#: input/parse_domain_from_vmx.ml:415
+msgid "unknown firmware value '%s', assuming BIOS"
+msgstr "okänt värde för fast programvara '%s'; antar BIOS"
+
+#: lib/create_ovf.ml:454 lib/create_ovf.ml:255
+msgid "unknown guest operating system: %s %s %d.%d %s (%s)"
+msgstr "okänt gästoperativsystem: %s %s %d.%d %s (%s)"
+
+#: v2v/v2v.ml:338 open/open.ml:133 inspector/inspector.ml:254
+msgid "unknown input transport ‘-it %s’"
+msgstr "okänd indatatransport ”-it %s”"
+
+#: input/parse_domain_from_vmx.ml:428
+msgid "unknown sound device '%s' ignored"
+msgstr "okänd ljudenhet '%s' ignoreras"
+
+#: input/parse_libvirt_xml.ml:215
+msgid "unknown sound model %s ignored"
+msgstr "okänd ljudmodell %s ignoreras"
+
+#: input/OVF.ml:158
+msgid "unsupported compression in OVF: %s"
+msgstr "komprimering i OVF stöds inte: %s"
+
+#: input/input_vcenter_https.ml:123
+msgid ""
+"vcenter: <vmware:datacenterpath> was not found in the XML.  You need to "
+"upgrade to libvirt ≥ 1.2.20."
+msgstr ""
+"vcenter: <vmware:datacenterpath> hittades inte i XML-filen. Du måste "
+"uppgradera till libvirt ≥ 1.2.20."
+
+#: input/vCenter.ml:79
+msgid "vcenter: URL not found: %s"
+msgstr "vcenter: URL hittades inte: %s"
+
+#: input/vCenter.ml:70
+msgid "vcenter: incorrect username or password"
+msgstr "vcenter: felaktigt användarnamn eller lösenord"
+
+#: input/vCenter.ml:72
+msgid ""
+"vcenter: incorrect username or password.  You might need to specify the "
+"username in the URI like this: [vpx|esx|..]://USERNAME@[etc]"
+msgstr ""
+"vcenter: felaktigt användarnamn eller lösenord. Du kan behöva ange "
+"användarnamnet i URI:n så här: [vpx|esx|..]://USERNAME@[etc]"
+
+#: input/vCenter.ml:84
+msgid "vcenter: invalid response from server: %s"
+msgstr "vcenter: ogiltigt svar från servern: %s"
+
+#: input/vCenter.ml:194
+msgid "vcenter: no status code in output of ‘curl’ command."
+msgstr "vcenter: ingen statuskod i utdata från kommandot ”curl”."
+
+#: output/output_vdsm.ml:148
+msgid "vdsm: invalid -os parameter does not contain a valid UUID: %s"
+msgstr "vdsm: ogiltig -os-parameter innehåller ingen giltig UUID: %s"
+
+#: output/output_openstack.ml:56
+msgid ""
+"virt-v2v -oo server-id=<NAME|UUID> [os-*=...]\n"
+"\n"
+"Specify the name or UUID of the conversion appliance using\n"
+"\n"
+"  virt-v2v ... -o openstack -oo server-id=<NAME|UUID>\n"
+"\n"
+"When virt-v2v runs it will attach the Cinder volumes to the\n"
+"conversion appliance, so this name or UUID must be the name\n"
+"of the virtual machine on OpenStack where virt-v2v is running.\n"
+"\n"
+"In addition, all usual OpenStack “os-*” parameters or “OS_*”\n"
+"environment variables can be used.\n"
+"\n"
+"Openstack “--os-*” parameters must be written as “virt-v2v -oo os-*”.\n"
+"\n"
+"For example:\n"
+"\n"
+"  virt-v2v -oo os-username=<NAME>\n"
+"\n"
+"                equivalent to openstack: --os-username=<NAME>\n"
+"            or the environment variable: OS_USERNAME=<NAME>\n"
+"\n"
+"  virt-v2v -oo os-project-name=<NAME>\n"
+"\n"
+"                equivalent to openstack: --os-project-name=<NAME>\n"
+"            or the environment variable: OS_PROJECT_NAME=<NAME>\n"
+"\n"
+"The os-* parameters and environment variables are optional.\n"
+msgstr ""
+"virt-v2v -oo server-id=<NAME|UUID> [os-*=...]\n"
+"\n"
+"Ange konverteringsapparatens namn eller UUID med\n"
+"\n"
+"  virt-v2v ... -o openstack -oo server-id=<NAME|UUID>\n"
+"\n"
+"När virt-v2v körs ansluts Cinder-volymerna till\n"
+"konverteringsapparaten. Namnet eller UUID:t måste därför vara namnet\n"
+"på den virtuella maskin i OpenStack där virt-v2v körs.\n"
+"\n"
+"Dessutom kan vanliga OpenStack-parametrar ”os-*” eller\n"
+"miljövariabler ”OS_*” användas.\n"
+"\n"
+"OpenStacks ”--os-*”-parametrar måste skrivas som ”virt-v2v -oo os-*”.\n"
+"\n"
+"Exempel:\n"
+"\n"
+"  virt-v2v -oo os-username=<NAME>\n"
+"\n"
+"                motsvarar openstack: --os-username=<NAME>\n"
+"            eller miljövariabeln: OS_USERNAME=<NAME>\n"
+"\n"
+"  virt-v2v -oo os-project-name=<NAME>\n"
+"\n"
+"                motsvarar openstack: --os-project-name=<NAME>\n"
+"            eller miljövariabeln: OS_PROJECT_NAME=<NAME>\n"
+"\n"
+"Parametrarna os-* och miljövariablerna är valfria.\n"
+
+#: input/parse_libvirt_xml.ml:189
+msgid ""
+"virt-v2v does not support local displays, so <graphics type='%s'> in the "
+"input libvirt XML was ignored"
+msgstr ""
+"virt-v2v stöder inte lokala skärmar, så <graphics type='%s'> i indatans "
+"libvirt-XML ignorerades"
+
+#: input/select_input.ml:83
+msgid "virt-v2v-in-place does not support remote libvirt URIs"
+msgstr "virt-v2v-in-place stöder inte fjärranslutna libvirt-URI:er"
+
+#: input/parse_domain_from_vmx.ml:50
+msgid "vmx URI path component looks incorrect"
+msgstr "sökvägskomponenten i vmx-URI:n verkar felaktig"
+
+#: input/parse_domain_from_vmx.ml:48
+msgid "vmx URI remote server name omitted"
+msgstr "fjärrserverns namn saknas i vmx-URI:n"
+
+#: input/parse_domain_from_vmx.ml:46
+msgid "vmx URI start with ‘ssh://...’"
+msgstr "vmx-URI:n måste börja med ”ssh://...”"
+
+#: input/VMX.ml:313
+msgid "vmx parser: cannot parse this line, ignoring: %s"
+msgstr "vmx-parser: kan inte tolka den här raden, ignorerar: %s"
+
+#: input/VMX.ml:346
+msgid "vmx parser: duplicate key '%s' ignored"
+msgstr "vmx-parser: dubblettnyckeln '%s' ignoreras"
+
+#: output/output_openstack.ml:299
+msgid "wait for cinder volume status to change to \"available\""
+msgstr "väntar på att Cinder-volymens status ska ändras till ”available”"
+
+#: output/output_openstack.ml:360
+msgid "waiting for cinder volume %s to attach to the conversion appliance"
+msgstr ""
+"väntar på att Cinder-volymen %s ska anslutas till konverteringsapparaten"
+
+#: open/open.ml:137
+msgid "you must supply the --run parameter"
+msgstr "du måste ange parametern --run"
+
+#: input/input_xen_ssh.ml:87 input/input_vddk.ml:189 input/input_nfc.ml:146
+msgid "‘-ic %s’ URL does not contain a host name field"
+msgstr "URL:en ”-ic %s” saknar ett värdnamnsfält"
+
+#: input/input_nfc.ml:198
+msgid "‘-io nfc-file=’ must be used exactly %d times"
+msgstr "”-io nfc-file=” måste användas exakt %d gånger"
+
+#: input/input_vddk.ml:273
+msgid "‘-io vddk-file=’ must be used exactly %d times"
+msgstr "”-io vddk-file=” måste användas exakt %d gånger"
+
+#: input/input_vddk.ml:297
+msgid ""
+"‘-io vddk-libdir=%s’ does not point to a directory.  See the virt-v2v-input-"
+"vmware(1) manual."
+msgstr ""
+"”-io vddk-libdir=%s” pekar inte på en katalog. Se manualen virt-v2v-input-"
+"vmware(1)."
+
+#: output/output.ml:85
+msgid ""
+"‘-oo compressed’ is only allowed when the output format is a local qcow2-"
+"format file, i.e. ‘-of qcow2’"
+msgstr ""
+"”-oo compressed” tillåts endast när utdataformatet är en lokal qcow2-fil, "
+"dvs. ”-of qcow2”"
+
+#: input/input_vddk.ml:232
+msgid ""
+"‘openssl’ command not found: automatically detecting thumbprint is not "
+"possible, so you must use ‘-io vddk-thumbprint=XX:XX...’"
+msgstr ""
+"kommandot ”openssl” hittades inte. Tumavtrycket kan inte identifieras "
+"automatiskt; du måste använda ”-io vddk-thumbprint=XX:XX...”"
+
+#: common/mltools/getopt-c.c:68
+#, c-format
+msgid "Try ‘%s --help’ or consult %s(1) for more information.\n"
+msgstr "Kör ”%s --help” eller läs %s(1) för mer information.\n"
+
+#: common/mltools/getopt-c.c:187
+#, c-format
+msgid "%s: ‘%s’ is not a numeric value.\n"
+msgstr "%s: ”%s” är inte ett numeriskt värde.\n"
+
+#: common/mltools/getopt-c.c:193
+#, c-format
+msgid "%s: %s: integer out of range\n"
+msgstr "%s: %s: heltal utanför intervallet\n"
+
+#: common/mltools/getopt-c.c:383
+#, c-format
+msgid "%s: ‘%s’ is not allowed for -%c; allowed values are:\n"
+msgstr "%s: ”%s” är inte tillåtet för -%c; tillåtna värden är:\n"
+
+#: common/mltools/getopt-c.c:386
+#, c-format
+msgid "%s: ‘%s’ is not allowed for %s%s; allowed values are:\n"
+msgstr "%s: ”%s” är inte tillåtet för %s%s; tillåtna värden är:\n"
+
+#: common/mltools/getopt-c.c:421
+#, c-format
+msgid "Extra parameter on the command line: ‘%s’.\n"
+msgstr "Extra parameter på kommandoraden: ”%s”.\n"
+
+#: common/options/config.c:72
+#, c-format
+msgid "%s: line %d: error parsing configuration file: %s"
+msgstr "%s: rad %d: fel vid tolkning av konfigurationsfilen: %s"
+
+#: common/options/decrypt.c:52
+#, c-format
+msgid "string size overflow"
+msgstr "strängstorleken överskred gränsen"
+
+#: common/options/decrypt.c:170
+#, c-format
+msgid ""
+"'clevis_luks_unlock', needed for decrypting %s, is unavailable in this "
+"libguestfs version"
+msgstr ""
+"'clevis_luks_unlock', som behövs för att dekryptera %s, är inte tillgänglig "
+"i den här versionen av libguestfs"
+
+#: common/options/decrypt.c:184
+#, c-format
+msgid ""
+"could not find key to open LUKS encrypted %s.\n"
+"\n"
+"Try using --key on the command line.\n"
+"\n"
+"Original error: %s (%d)"
+msgstr ""
+"det gick inte att hitta en nyckel för att öppna LUKS-krypterade %s.\n"
+"\n"
+"Prova att använda --key på kommandoraden.\n"
+"\n"
+"Ursprungligt fel: %s (%d)"
+
+#: common/options/inspect.c:78
+#, c-format
+msgid ""
+"%s: no operating system was found on this disk\n"
+"\n"
+"If using guestfish ‘-i’ option, remove this option and instead\n"
+"use the commands ‘run’ followed by ‘list-filesystems’.\n"
+"You can then mount filesystems you want by hand using the\n"
+"‘mount’ or ‘mount-ro’ command.\n"
+"\n"
+"If using guestmount ‘-i’, remove this option and choose the\n"
+"filesystem(s) you want to see by manually adding ‘-m’ option(s).\n"
+"Use ‘virt-filesystems’ to see what filesystems are available.\n"
+"\n"
+"If using other virt tools, this disk image won’t work\n"
+"with these tools.  Use the guestfish equivalent commands\n"
+"(see the virt tool manual page).\n"
+msgstr ""
+"%s: inget operativsystem hittades på den här disken\n"
+"\n"
+"Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
+"stället\n"
+"kommandona ”run” följt av ”list-filesystems”.\n"
+"Därefter kan du montera önskade filsystem manuellt med kommandot\n"
+"”mount” eller ”mount-ro”.\n"
+"\n"
+"Om du använder ”-i” i guestmount tar du bort alternativet och väljer\n"
+"vilka filsystem du vill visa genom att lägga till ”-m”-alternativ manuellt.\n"
+"Använd ”virt-filesystems” för att visa tillgängliga filsystem.\n"
+"\n"
+"Om du använder andra virt-verktyg fungerar den här diskavbildningen inte\n"
+"med dem. Använd motsvarande guestfish-kommandon\n"
+"(se manualsidan för virt-verktyget).\n"
+
+#: common/options/inspect.c:99
+#, c-format
+msgid ""
+"%s: multi-boot operating systems are not supported\n"
+"\n"
+"If using guestfish ‘-i’ option, remove this option and instead\n"
+"use the commands ‘run’ followed by ‘list-filesystems’.\n"
+"You can then mount filesystems you want by hand using the\n"
+"‘mount’ or ‘mount-ro’ command.\n"
+"\n"
+"If using guestmount ‘-i’, remove this option and choose the\n"
+"filesystem(s) you want to see by manually adding ‘-m’ option(s).\n"
+"Use ‘virt-filesystems’ to see what filesystems are available.\n"
+"\n"
+"If using other virt tools, multi-boot operating systems won’t work\n"
+"with these tools.  Use the guestfish equivalent commands\n"
+"(see the virt tool manual page).\n"
+msgstr ""
+"%s: operativsystem med multiboot stöds inte\n"
+"\n"
+"Om du använder alternativet ”-i” i guestfish tar du bort det och använder i "
+"stället\n"
+"kommandona ”run” följt av ”list-filesystems”.\n"
+"Därefter kan du montera önskade filsystem manuellt med kommandot\n"
+"”mount” eller ”mount-ro”.\n"
+"\n"
+"Om du använder ”-i” i guestmount tar du bort alternativet och väljer\n"
+"vilka filsystem du vill visa genom att lägga till ”-m”-alternativ manuellt.\n"
+"Använd ”virt-filesystems” för att visa tillgängliga filsystem.\n"
+"\n"
+"Om du använder andra virt-verktyg fungerar inte operativsystem med "
+"multiboot\n"
+"med dem. Använd motsvarande guestfish-kommandon\n"
+"(se manualsidan för virt-verktyget).\n"
+
+#: common/options/inspect.c:161
+#, c-format
+msgid "%s: some filesystems could not be mounted (ignored)\n"
+msgstr "%s: vissa filsystem kunde inte monteras (ignoreras)\n"
+
+#: common/options/inspect.c:178
+#, c-format
+msgid "Operating system: %s\n"
+msgstr "Operativsystem: %s\n"
+
+#: common/options/inspect.c:196
+#, c-format
+msgid "%s mounted on %s\n"
+msgstr "%s monterat på %s\n"
+
+#: common/options/keys.c:69
+#, c-format
+msgid "Enter key or passphrase (\"%s\"): "
+msgstr "Ange nyckel eller lösenfras (”%s”): "
+
+#: common/options/keys.c:189
+#, c-format
+msgid "size_t overflow"
+msgstr "överskridning av size_t"
+
+#: common/options/keys.c:228
+#, c-format
+msgid "encrypted device %s matched --key ...:error"
+msgstr "den krypterade enheten %s matchade --key ...:error"
+
+#: common/options/keys.c:239
+#, c-format
+msgid "could not read key from user"
+msgstr "kunde inte läsa nyckeln från användaren"
+
+#: common/options/options.c:283
+#, c-format
+msgid "%s: ‘%s’ could not be mounted.\n"
+msgstr "%s: ”%s” kunde inte monteras.\n"
+
+#: common/options/options.c:287
+#, c-format
+msgid ""
+"%s: Check mount(8) man page to ensure options ‘%s’\n"
+"%s: are supported by the filesystem that is being mounted.\n"
+msgstr ""
+"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen ”%s"
+"”\n"
+"%s: stöds av filsystemet som monteras.\n"
+
+#: common/options/options.c:291
+#, c-format
+msgid "%s: Did you mean to mount one of these filesystems?\n"
+msgstr "%s: Menade du att montera något av dessa filsystem?\n"
+
+#: common/options/options.c:304
+#, c-format
+msgid "cannot determine the subvolume for %s: %s (%d)"
+msgstr "kan inte fastställa under volymen för %s: %s (%d)"
+
+#: common/options/uri.c:119
+#, c-format
+msgid "%s: --add: could not parse URI ‘%s’\n"
+msgstr "%s: --add: kunde inte tolka URI ”%s”\n"
+
+#: common/options/uri.c:130
+#, c-format
+msgid "%s: %s: scheme of URI is NULL or empty\n"
+msgstr "%s: %s: URI-schemat är NULL eller tomt\n"
+
+#: common/options/uri.c:138
+#, c-format
+msgid "%s: %s: cannot have both a server name and a socket query parameter\n"
+msgstr ""
+"%s: %s: det går inte att ange både ett servernamn och en socket-"
+"frågeparameter\n"
+
+#: common/utils/utils.c:107
+#, c-format
+msgid "%s exited successfully"
+msgstr "%s avslutades utan fel"
+
+#: common/utils/utils.c:110
+#, c-format
+msgid "%s exited with error status %d"
+msgstr "%s avslutades med felstatus %d"
+
+#: common/utils/utils.c:114
+#, c-format
+msgid "%s killed by signal %d (%s)"
+msgstr "%s dödades av signal %d (%s)"
+
+#: common/utils/utils.c:118
+#, c-format
+msgid "%s stopped by signal %d (%s)"
+msgstr "%s stoppades av signal %d (%s)"
+
+#: common/utils/utils.c:122
+#, c-format
+msgid "%s exited for an unknown reason (status %d)"
+msgstr "%s avslutades av okänd anledning (status %d)"
