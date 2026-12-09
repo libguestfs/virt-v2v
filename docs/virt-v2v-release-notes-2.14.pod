@@ -1,0 +1,348 @@
+=head1 NAME
+
+virt-v2v-release-notes - virt-v2v release notes for 2.14
+
+=head1 DESCRIPTION
+
+These are the release notes for S<B<virt-v2v 2.14>>.
+This describes the major changes since 2.12.
+
+Virt-v2v 2.14.0 was released on S<B<XX XXXX 2026>>.
+
+=begin comment
+
+=head2 Security
+
+=end comment
+
+=head2 New features
+
+New command line flags to control SELinux relabelling.  Use all of
+these with caution, as they may prevent the guest from booting after
+conversion.
+
+=over 4
+
+=item I<--selinux-relabel-fhs>
+
+Only relabel mountpoints that are part of the Linux
+L<Filesystem Hierarchy Standard|https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html>
+and ignore others.
+
+=item I<--selinux-relabel-excludes>
+
+This lets you pass a list of directories to exclude from relabelling.
+
+=item I<--selinux-relabel-at-boot>
+
+Defer SELinux relabelling at boot.  This option is very hard to use
+correctly, and should not be used unless you exactly know what you are
+doing (you probably don't).
+
+=back
+
+Add new I<-it nfc> conversion mode.  This uses the new
+nbdkit-nfc-plugin, replacing the functionality of VDDK with a [soon to
+be] open source equivalent.
+
+Log the SHA256 of injected virtio-win files.  This allows better
+tracking of exactly what drivers were injected when looking through
+conversion logs (Surya Gupta).
+
+Add I<--key ...:error> selector to reject conversion of disk images
+with encrypted devices.
+
+Allow Windows block driver pre-installation to be skipped using
+I<--block-driver=none>.  This can be used for Windows guests that have
+SATA or NVMe drivers already, in case you wish to use these drivers
+intead of virtio.  At the moment we still recommend using virtio
+drivers as these are generally both fastest and most tested.
+
+Allow I<-i libvirtxml> XML to reference remote NBD drives, including
+TLS encrypted NBD endpoints (Martin Necas).
+
+In I<-i ova> mode, permit conversion of OVA disks that are split into
+chunked files as specified in
+L<DSP0243|https://www.dmtf.org/dsp/DSP0243> (Erico Mendonca).
+
+Filesystem checks (introduced in virt-v2v 2.8) are now optional and
+default to off.  Use the new I<--fsck> flag to enable these checks.
+(Thanks Eric Sandeen)
+
+New I<--setxattr> customization flag which can be used to set an
+extended file attribute or SELinux label on a file during conversion.
+
+
+
+=head2 Features removed
+
+The I<--bandwidth> options were removed.  They were not tested and
+significantly complicated input methods.  It is better to use a method
+outside virt-v2v (like L<tc(8)>) if you need copy bandwidth limits.
+
+
+
+=head2 Other fixes
+
+Modify Windows firstboot scripts to work in PowerShell Constrained
+Language Mode (Nijin Ashok).
+
+For RHEL conversions, disable subscription-manager repositories when
+we are removing packages (Nijin Ashok).
+
+Add yum flag I<--setopt=skip_if_unavailable=True> which should make it
+more reliable in case of network problems.  Also add
+I<--setopt=clean_requirements_on_remove=False> so that it will only
+remove requested packages (the minimum change), and not dependencies.
+(Thanks Sebastian Rodriguez Isaziga).
+
+In Windows firstboot scripts, we now print the version of Windows,
+which helps with debugging.
+
+In Windows firstboot scripts, use C<rem> for comments, instead of a
+mix of C<rem> and C<::> because the latter has unexpected pitfalls.
+
+When injecting drivers from a virtio-win ISO, reduce the number of
+times we had to launch a libguestfs handle to access the ISO (Surya
+Gupta).
+
+Treat Oracle kernel-uek-debug-core as a debug kernel (Nijin Ashok).
+
+Fix misleading wording when a Windows firstboot script fails with an
+error code (Surya Gupta).
+
+Fix conversion of UEFI Debian and Ubuntu guests (Surya Gupta, Andrija Panic).
+
+In the I<--root first> option, prefer filesystems which are not Btrfs
+subvolumes.  This particularly affected guests that have Docker
+installed (Surya Gupta).
+
+If firstboot installation of a Windows driver fails, continue to
+install the remaining drivers instead of aborting (Andrija Panic).
+
+If a Windows firstboot script exits with 249 (meaning, retry), bound
+the number of retries we will make to avoid infinite reboots (Andrija
+Panic).
+
+Fix accidental creation of multiple F<C:\Windows\Drivers> directories
+differing only by case in certain Windows guests (Surya Gupta).
+
+Do not fail SLES conversions if running C<perl-Bootloader> fails
+(Alejandro Bonilla).
+
+Quote C<ImagePath> in the Windows registry so that we don't
+accidentally run unintended files which broke Windows firstboot (Surya
+Gupta).
+
+When converting RHEL 7 UEFI guests, handle legacy C<linux16> and
+C<initrd16> directives (Srihari Parimi).
+
+Fix check for pending reboot when installing virtio-win drivers so it
+uses the native 64 bit registry even if RHSRVANY is compiled as a 32
+bit binary (Andrija Panic).
+
+Suppress multiple confusing log messages which appeared to be errors
+but were in fact harmless warnings (Ganesh Hubale).
+
+Use new C<guestfs_kill_procs> API for cleaning up after running yum
+and similar commands in Linux guests (Ganesh Hubale).
+
+Fix bootindex in I<-o qemu> mode (Ganesh Hubale).
+
+Greatly reduce noisy log messages for Windows conversions (Cole
+Robinson).
+
+Fix I<-o kubevirt> CPU topology (thanks Bimal Chollera).
+
+When detecting the bootloader in guests, ignore EFI System Partitions
+that are blank (Cole Robinson).
+
+=begin comment
+
+=head2 Documentation
+
+=end comment
+
+=head2 Build changes
+
+libguestfs E<ge> 1.61.6 is now required for building virt-v2v.
+
+If L<nbdkit-nbd-plugin(1)> is not installed then tests will skip
+instead of failing.  For maximum test coverage it is still recommended
+to install this plugin.
+
+=head2 Internals
+
+Remove legacy mode where we ran one instance of
+L<nbdkit-vddk-plugin(1)> per disk.  We will now only run one instance
+even if the guest has multiple disks, and select the disk via the
+C<export> parameter.  This requires nbdkit E<ge> 1.43.8, but we
+already required a higher version.
+
+Only run a single instance of L<nbdkit-file-plugin(1)> even for guests
+with mutiple local file disks.  This would require nbdkit E<ge> 1.44,
+but we already required a higher version.
+
+=head2 Bugs fixed
+
+=begin comment
+
+./bugs-in-changelog.sh v2.12.0..
+
+=end comment
+
+=over 4
+
+=item L<https://issues.redhat.com/browse/RHEL-124854>
+
+log SHA of injected virtio-win files
+
+=item L<https://issues.redhat.com/browse/RHEL-167109>
+
+Debian 11 EFI migrated from VMware doesn't boot
+
+=item L<https://issues.redhat.com/browse/RHEL-173538>
+
+Can't boot UEFI VM after migration: "error: can't find command `linux16`"
+
+=item L<https://issues.redhat.com/browse/RHEL-210639>
+
+virt-v2v: online-disks firstboot script fails on Windows guests with PowerShell Constrained Language Mode
+
+=item L<https://issues.redhat.com/browse/RHEL-214049>
+
+"dnf remove open-vm-tools" will take time during the conversion if the RHSM is unreachable during conversion
+
+=item L<https://issues.redhat.com/browse/RHEL-216746>
+
+MTV migration fails with "error: no bootloader detected" when source VM contains multiple Btrfs subvolumes (Docker layers)
+
+=item L<https://issues.redhat.com/browse/RHEL-233944>
+
+libxslt library got missed after VM migration from VMware to Openshift
+
+=item L<https://issues.redhat.com/browse/RHEL-249754>
+
+Increase virt-v2v time out for nbdkit-nfc-plugin
+
+=item L<https://issues.redhat.com/browse/RHEL-256976>
+
+The drivers folder in an MTV-migrated Windows guest has unsafe permissions
+
+=item L<https://issues.redhat.com/browse/RHEL-264744>
+
+virt-v2v: Allow non localhost nbd disks
+
+=item L<https://issues.redhat.com/browse/RHEL-284228>
+
+Add --selinux-relabel-fhs option
+
+=item L<https://issues.redhat.com/browse/RHEL-294255>
+
+Remove filesystem checks from virt-v2v conversions
+
+=item L<https://issues.redhat.com/browse/RHEL-300828>
+
+Fix uninteresting guestfsd: error: messages in log output
+
+=item L<https://issues.redhat.com/browse/RHEL-301946>
+
+Add kill-procs (or think of a better name) API to libguestfs and use it in virt-v2v and virt-customize
+
+=item L<https://issues.redhat.com/browse/RHEL-306436>
+
+-o qemu writes -drive bootindex, which qemu does not support
+
+=item L<https://github.com/libguestfs/virt-v2v/issues/154>
+
+-o qemu writes -drive bootindex, which qemu does not support
+
+=item L<https://github.com/libguestfs/virt-v2v/issues/178>
+
+Windows firstboot driver install retries forever when a single optional driver persistently fails — one bad .inf turns the guest into an infinite reboot loop (Windows Server 2025 + smbus.inf)
+
+=item L<https://github.com/libguestfs/virt-v2v/issues/189>
+
+-i ova: chunked disks (DSP0243 ovf:chunkSize) misread as VMware snapshot deltas — picks only the last chunk, breaks OS inspection
+
+=item L<https://github.com/libguestfs/virt-v2v/issues/210>
+
+Windows pnputil first-boot script: the Windows Update and CBS pending-reboot checks read the 32-bit registry view, so they never see the real keys
+
+=back
+
+=head1 SEE ALSO
+
+L<virt-v2v(1)>.
+
+=head1 AUTHORS
+
+Authors of virt-v2v 2.14:
+
+=begin comment
+
+git shortlog -s v2.12.0..
+
+=end comment
+
+=over 4
+
+=item Alejandro Bonilla
+
+=item Andi Chandler
+
+=item Andrei Stepanov
+
+=item Andrija Panic
+
+=item Cole Robinson
+
+=item Emilio Herrera
+
+=item Enrico Mendonca
+
+=item Ettore Atalan
+
+=item Fco. Javier F. Serrador
+
+=item Ganesh Hubale
+
+=item grimst
+
+=item Hela Basa
+
+=item Jan Kuparinen
+
+=item Krascovict Petrov
+
+=item Kung Kun
+
+=item Martin Necas
+
+=item Nathan
+
+=item Nijin Ashok
+
+=item Pavel Borecki
+
+=item Piotr Drąg
+
+=item Rafael Fontenelle
+
+=item Richard W.M. Jones
+
+=item Ricky Tigg
+
+=item Srihari Parimi
+
+=item Surya Gupta
+
+=item Temuri Doghonadze
+
+=item Yuri Chornoivan
+
+=back
+
+=head1 COPYRIGHT
+
+Copyright (C) 2009-2026 Red Hat Inc.
