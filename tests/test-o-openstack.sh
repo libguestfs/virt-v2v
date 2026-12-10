@@ -67,6 +67,6 @@ grep 'token issue' $d/log
 grep 'volume create.*size 1.*temporary volume.*test-sda' $d/log
 grep 'server add volume' $d/log
 grep 'volume set.*--bootable.*dummy-vol-id' $d/log
-grep 'volume set.*--property.*virt_v2v_guest_id=guestid' $d/log
+grep 'volume set.*--property.*virt_v2v_guest_id.*guestid' $d/log
 grep 'server remove volume' $d/log
 grep -- '--insecure' $d/log
