@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: virt-v2v 2.13.10\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
-"POT-Creation-Date: 2026-11-16 17:43+0000\n"
+"POT-Creation-Date: 2026-12-01 12:19+0000\n"
 "PO-Revision-Date: 2026-11-30 16:40+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
@@ -314,7 +314,7 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:88
 #: common/mlcustomize/v2v-customize-options.pod:88
-msgid "See also: I<--upload>."
+msgid "See also: I<--setxattr>, I<--upload>."
 msgstr ""
 
 #. type: =item
@@ -326,7 +326,8 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:92
 #: common/mlcustomize/v2v-customize-options.pod:92
-msgid "Read the customize commands from a file, one (and its arguments)  each line."
+msgid ""
+"Read the customize commands from a file, one (and its arguments)  each line."
 msgstr ""
 
 #. type: textblock
@@ -563,8 +564,8 @@ msgstr ""
 #: common/mlcustomize/v2v-customize-options.pod:182
 #: common/mlcustomize/v2v-customize-options.pod:196
 msgid ""
-"For an overview on the different ways to install packages, see "
-"L<virt-builder(1)/INSTALLING PACKAGES>."
+"For an overview on the different ways to install packages, see L<virt-"
+"builder(1)/INSTALLING PACKAGES>."
 msgstr ""
 
 #. type: =item
@@ -597,7 +598,8 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:196
 #: common/mlcustomize/customize-options.pod:210
-msgid "The parameter is the same as used by the I<--inject-virtio-win> operation."
+msgid ""
+"The parameter is the same as used by the I<--inject-virtio-win> operation."
 msgstr ""
 
 #. type: textblock
@@ -651,8 +653,8 @@ msgstr ""
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:230
 msgid ""
-"The path to the ISO image containing the virtio-win drivers "
-"(eg. F</usr/share/virtio-win/virtio-win.iso>)."
+"The path to the ISO image containing the virtio-win drivers (eg. F</usr/"
+"share/virtio-win/virtio-win.iso>)."
 msgstr ""
 
 #. type: =item
@@ -663,8 +665,8 @@ msgstr "KATALOG"
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:235
 msgid ""
-"The directory containing the unpacked virtio-win drivers "
-"(eg. F</usr/share/virtio-win>)."
+"The directory containing the unpacked virtio-win drivers (eg. F</usr/share/"
+"virtio-win>)."
 msgstr ""
 
 #. type: =item
@@ -854,9 +856,8 @@ msgstr ""
 msgid ""
 "Note this does not change the default password encryption used by the guest "
 "when you create new user accounts inside the guest.  If you want to do that, "
-"then you should use the I<--edit> option to modify "
-"C</etc/sysconfig/authconfig> (Fedora, RHEL) or C</etc/pam.d/common-password> "
-"(Debian, Ubuntu)."
+"then you should use the I<--edit> option to modify C</etc/sysconfig/"
+"authconfig> (Fedora, RHEL) or C</etc/pam.d/common-password> (Debian, Ubuntu)."
 msgstr ""
 
 #. type: =item
@@ -1081,8 +1082,8 @@ msgstr ""
 #: common/mlcustomize/customize-options.pod:440
 #: common/mlcustomize/v2v-customize-options.pod:386
 msgid ""
-"You can pass the option multiple times, eg.  "
-"I<--selinux-relabel-exclude=/foo> I<--selinux-relabel-exclude=/bar>"
+"You can pass the option multiple times, eg.  I<--selinux-relabel-exclude=/"
+"foo> I<--selinux-relabel-exclude=/bar>"
 msgstr ""
 
 #. type: =item
@@ -1096,8 +1097,8 @@ msgstr ""
 #: common/mlcustomize/v2v-customize-options.pod:391
 msgid ""
 "This option lets you only relabel in Linux Filesystem Hierarchy Standard "
-"(FHS) mountpoints "
-"(L<https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard>)."
+"(FHS) mountpoints (L<https://en.wikipedia.org/wiki/"
+"Filesystem_Hierarchy_Standard>)."
 msgstr ""
 
 #. type: textblock
@@ -1151,40 +1152,98 @@ msgstr ""
 #. type: =item
 #: common/mlcustomize/customize-options.pod:467
 #: common/mlcustomize/v2v-customize-options.pod:413
-msgid "B<--ssh-inject> USER[:SELECTOR]"
+msgid "B<--setxattr> FILE:NAME:VALUE"
 msgstr ""
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:469
 #: common/mlcustomize/v2v-customize-options.pod:415
+msgid "Set an extended attribute on a single file or directory."
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:472
+#: common/mlcustomize/v2v-customize-options.pod:418
+msgid "The most common use is to set the SELinux label of a file:"
+msgstr ""
+
+#. type: verbatim
+#: common/mlcustomize/customize-options.pod:474
+#: common/mlcustomize/v2v-customize-options.pod:420
+#, no-wrap
+msgid ""
+" virt-customize --setxattr /etc/passwd:security.selinux:system_u:object_r:passwd_file_t:s0\n"
+"\n"
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:476
+#: common/mlcustomize/v2v-customize-options.pod:422
+msgid "But other attributes can be set too, eg:"
+msgstr ""
+
+#. type: verbatim
+#: common/mlcustomize/customize-options.pod:478
+#: common/mlcustomize/v2v-customize-options.pod:424
+#, no-wrap
+msgid ""
+" virt-customize --setxattr /home/user/file:user.md5:a1514c9bd...\n"
+"\n"
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:480
+#: common/mlcustomize/v2v-customize-options.pod:426
+msgid ""
+"Note that the parameter has three colon-separated fields, the filename, the "
+"extended attribute name, and the extended attribute value.  The filename and "
+"attribute name cannot contain C<:> but the value can."
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:485
+#: common/mlcustomize/v2v-customize-options.pod:431
+msgid "See also: I<--chown>, I<--upload>."
+msgstr ""
+
+#. type: =item
+#: common/mlcustomize/customize-options.pod:487
+#: common/mlcustomize/v2v-customize-options.pod:433
+msgid "B<--ssh-inject> USER[:SELECTOR]"
+msgstr ""
+
+#. type: textblock
+#: common/mlcustomize/customize-options.pod:489
+#: common/mlcustomize/v2v-customize-options.pod:435
 msgid ""
 "Inject an ssh key so the given C<USER> will be able to log in over ssh "
 "without supplying a password.  The C<USER> must exist already in the guest."
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:473
-#: common/mlcustomize/v2v-customize-options.pod:419
-msgid "See L<virt-builder(1)/SSH KEYS> for the format of the C<SELECTOR> field."
+#: common/mlcustomize/customize-options.pod:493
+#: common/mlcustomize/v2v-customize-options.pod:439
+msgid ""
+"See L<virt-builder(1)/SSH KEYS> for the format of the C<SELECTOR> field."
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:476
-#: common/mlcustomize/v2v-customize-options.pod:422
+#: common/mlcustomize/customize-options.pod:496
+#: common/mlcustomize/v2v-customize-options.pod:442
 msgid ""
 "You can have multiple I<--ssh-inject> options, for different users and also "
 "for more keys for each user."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:479
-#: common/mlcustomize/v2v-customize-options.pod:425
+#: common/mlcustomize/customize-options.pod:499
+#: common/mlcustomize/v2v-customize-options.pod:445
 msgid "B<--tar-in> TARFILE:REMOTEDIR"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:481
-#: common/mlcustomize/v2v-customize-options.pod:427
+#: common/mlcustomize/customize-options.pod:501
+#: common/mlcustomize/v2v-customize-options.pod:447
 msgid ""
 "Copy local files or directories from a local tar file called C<TARFILE> into "
 "the disk image, placing them in the directory C<REMOTEDIR> (which must "
@@ -1193,66 +1252,67 @@ msgid ""
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:487
-#: common/mlcustomize/v2v-customize-options.pod:433
+#: common/mlcustomize/customize-options.pod:507
+#: common/mlcustomize/v2v-customize-options.pod:453
 msgid "B<--timezone> TIMEZONE"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:489
-#: common/mlcustomize/v2v-customize-options.pod:435
+#: common/mlcustomize/customize-options.pod:509
+#: common/mlcustomize/v2v-customize-options.pod:455
 msgid ""
 "Set the default timezone of the guest to C<TIMEZONE>.  Use a location string "
 "like C<Europe/London>"
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:492
-#: common/mlcustomize/v2v-customize-options.pod:438
+#: common/mlcustomize/customize-options.pod:512
+#: common/mlcustomize/v2v-customize-options.pod:458
 msgid "B<--touch> FILE"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:494
-#: common/mlcustomize/v2v-customize-options.pod:440
+#: common/mlcustomize/customize-options.pod:514
+#: common/mlcustomize/v2v-customize-options.pod:460
 msgid "This command performs a L<touch(1)>-like operation on C<FILE>."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:496
-#: common/mlcustomize/v2v-customize-options.pod:442
+#: common/mlcustomize/customize-options.pod:516
+#: common/mlcustomize/v2v-customize-options.pod:462
 msgid "B<--truncate> FILE"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:498
-#: common/mlcustomize/v2v-customize-options.pod:444
+#: common/mlcustomize/customize-options.pod:518
+#: common/mlcustomize/v2v-customize-options.pod:464
 msgid ""
 "This command truncates C<FILE> to a zero-length file. The file must exist "
 "already."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:501
-#: common/mlcustomize/v2v-customize-options.pod:447
+#: common/mlcustomize/customize-options.pod:521
+#: common/mlcustomize/v2v-customize-options.pod:467
 msgid "B<--truncate-recursive> PATH"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:503
-#: common/mlcustomize/v2v-customize-options.pod:449
-msgid "This command recursively truncates all files under C<PATH> to zero-length."
+#: common/mlcustomize/customize-options.pod:523
+#: common/mlcustomize/v2v-customize-options.pod:469
+msgid ""
+"This command recursively truncates all files under C<PATH> to zero-length."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:505
-#: common/mlcustomize/v2v-customize-options.pod:451
+#: common/mlcustomize/customize-options.pod:525
+#: common/mlcustomize/v2v-customize-options.pod:471
 msgid "B<--uninstall> PKG,PKG.."
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:507
-#: common/mlcustomize/v2v-customize-options.pod:453
+#: common/mlcustomize/customize-options.pod:527
+#: common/mlcustomize/v2v-customize-options.pod:473
 msgid ""
 "Uninstall the named packages (a comma-separated list).  These are removed "
 "during the image build using the guest’s package manager (eg. apt, yum, "
@@ -1261,20 +1321,20 @@ msgid ""
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:512
-#: common/mlcustomize/v2v-customize-options.pod:458
+#: common/mlcustomize/customize-options.pod:532
+#: common/mlcustomize/v2v-customize-options.pod:478
 msgid "See also I<--install>, I<--update>."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:514
-#: common/mlcustomize/v2v-customize-options.pod:460
+#: common/mlcustomize/customize-options.pod:534
+#: common/mlcustomize/v2v-customize-options.pod:480
 msgid "B<--update>"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:516
-#: common/mlcustomize/v2v-customize-options.pod:462
+#: common/mlcustomize/customize-options.pod:536
+#: common/mlcustomize/v2v-customize-options.pod:482
 msgid ""
 "Do the equivalent of C<yum update>, C<apt-get upgrade>, or whatever command "
 "is required to update the packages already installed in the template to "
@@ -1282,20 +1342,20 @@ msgid ""
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:520
-#: common/mlcustomize/v2v-customize-options.pod:466
+#: common/mlcustomize/customize-options.pod:540
+#: common/mlcustomize/v2v-customize-options.pod:486
 msgid "See also I<--install>, I<--uninstall>."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:522
-#: common/mlcustomize/v2v-customize-options.pod:468
+#: common/mlcustomize/customize-options.pod:542
+#: common/mlcustomize/v2v-customize-options.pod:488
 msgid "B<--upload> FILE:DEST"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:524
-#: common/mlcustomize/v2v-customize-options.pod:470
+#: common/mlcustomize/customize-options.pod:544
+#: common/mlcustomize/v2v-customize-options.pod:490
 msgid ""
 "Upload local file C<FILE> to destination C<DEST> in the disk image.  File "
 "owner and permissions from the original are preserved, so you should set "
@@ -1303,16 +1363,16 @@ msgid ""
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:528
-#: common/mlcustomize/v2v-customize-options.pod:474
+#: common/mlcustomize/customize-options.pod:548
+#: common/mlcustomize/v2v-customize-options.pod:494
 msgid ""
 "C<DEST> could be the final filename.  This can be used to rename the file on "
 "upload."
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:531
-#: common/mlcustomize/v2v-customize-options.pod:477
+#: common/mlcustomize/customize-options.pod:551
+#: common/mlcustomize/v2v-customize-options.pod:497
 msgid ""
 "If C<DEST> is a directory name (which must already exist in the guest)  then "
 "the file is uploaded into that directory, and it keeps the same name as on "
@@ -1320,20 +1380,20 @@ msgid ""
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:535
-#: common/mlcustomize/v2v-customize-options.pod:481
+#: common/mlcustomize/customize-options.pod:555
+#: common/mlcustomize/v2v-customize-options.pod:501
 msgid "See also: I<--mkdir>, I<--delete>, I<--scrub>."
 msgstr ""
 
 #. type: =item
-#: common/mlcustomize/customize-options.pod:537
-#: common/mlcustomize/v2v-customize-options.pod:483
+#: common/mlcustomize/customize-options.pod:557
+#: common/mlcustomize/v2v-customize-options.pod:503
 msgid "B<--write> FILE:CONTENT"
 msgstr ""
 
 #. type: textblock
-#: common/mlcustomize/customize-options.pod:539
-#: common/mlcustomize/v2v-customize-options.pod:485
+#: common/mlcustomize/customize-options.pod:559
+#: common/mlcustomize/v2v-customize-options.pod:505
 msgid "Write C<CONTENT> to C<FILE>."
 msgstr ""
 
@@ -1356,10 +1416,10 @@ msgstr ""
 #: common/options/blocksize-option.pod:7
 msgid ""
 "This parameter sets the sector size of the disk image.  It affects all "
-"explicitly added subsequent disks after this parameter.  Using "
-"I<--blocksize> with no argument switches the disk sector size to the default "
-"value which is usually 512 bytes.  See also "
-"L<guestfs(3)/guestfs_add_drive_opts>."
+"explicitly added subsequent disks after this parameter.  Using I<--"
+"blocksize> with no argument switches the disk sector size to the default "
+"value which is usually 512 bytes.  See also L<guestfs(3)/"
+"guestfs_add_drive_opts>."
 msgstr ""
 
 #. type: =item
@@ -1811,8 +1871,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:67
 msgid ""
-"This transport is incompatible with guests that have snapshots; refer to "
-"L</NOTES>."
+"This transport is incompatible with guests that have snapshots; refer to L</"
+"NOTES>."
 msgstr ""
 
 #. type: =item
@@ -1939,8 +1999,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:130
 msgid ""
-"You have enabled SSH access to the VMware ESXi hypervisor and there is a "
-"C</vmfs/volumes> folder containing the virtual machines."
+"You have enabled SSH access to the VMware ESXi hypervisor and there is a C</"
+"vmfs/volumes> folder containing the virtual machines."
 msgstr ""
 
 #. type: textblock
@@ -1996,11 +2056,11 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:161
 msgid ""
-"If you are not using password authentication, an alternative is to use "
-"ssh-agent, and add your ssh public key to "
-"F</etc/ssh/keys-root/authorized_keys> (on the ESXi hypervisor).  After doing "
-"this, you should check that passwordless access works from the virt-v2v "
-"server to the ESXi hypervisor.  For example:"
+"If you are not using password authentication, an alternative is to use ssh-"
+"agent, and add your ssh public key to F</etc/ssh/keys-root/authorized_keys> "
+"(on the ESXi hypervisor).  After doing this, you should check that "
+"passwordless access works from the virt-v2v server to the ESXi hypervisor.  "
+"For example:"
 msgstr ""
 
 #. type: verbatim
@@ -2037,8 +2097,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:180
 #, no-wrap
 msgid ""
-" "
-"ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/my%20guest.vmx\n"
+" ssh://root@esxi.example.com/vmfs/volumes/datastore1/my%20guest/my%20guest.vmx\n"
 "\n"
 msgstr ""
 
@@ -2074,9 +2133,9 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:193
 msgid ""
 "Subsequently, on the virt-v2v command line, L<percent-encode any reserved "
-"characters|https://en.wikipedia.org/wiki/Percent-encoding#Reserved_characters> "
-"that you find in the individual pathname components.  For example, space "
-"characters must be specified as C<%20>:"
+"characters|https://en.wikipedia.org/wiki/Percent-"
+"encoding#Reserved_characters> that you find in the individual pathname "
+"components.  For example, space characters must be specified as C<%20>:"
 msgstr ""
 
 #. type: verbatim
@@ -2123,8 +2182,7 @@ msgstr ""
 msgid ""
 " $ virt-v2v \\\n"
 "     -i vmx -it ssh \\\n"
-"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" "
-"\\\n"
+"     \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "     -o local -os /var/tmp\n"
 "\n"
 msgstr ""
@@ -2221,9 +2279,8 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:262
 msgid ""
 "These can be caused by resource limits set on the VMware server.  You can "
-"increase the limit for the NFC service by editing "
-"F</etc/vmware/hostd/config.xml> and adjusting the C<E<lt>maxMemoryE<gt>> "
-"setting:"
+"increase the limit for the NFC service by editing F</etc/vmware/hostd/"
+"config.xml> and adjusting the C<E<lt>maxMemoryE<gt>> setting:"
 msgstr ""
 
 #. type: verbatim
@@ -2259,7 +2316,8 @@ msgstr ""
 
 #. type: =head2
 #: docs/virt-v2v-input-vmware.pod:280
-msgid "VDDK: \"error: VixDiskLibVim: Failed to open disk using NFC. VixError 1\""
+msgid ""
+"VDDK: \"error: VixDiskLibVim: Failed to open disk using NFC. VixError 1\""
 msgstr ""
 
 #. type: textblock
@@ -2271,8 +2329,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:284
 #, no-wrap
 msgid ""
-" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using "
-"NFC. VixError 1 at 1166.\n"
+" nbdkit: vddk[2]: error: VixDiskLibVim: Failed to open disk using NFC. VixError 1 at 1166.\n"
 "\n"
 msgstr ""
 
@@ -2351,8 +2408,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:315 docs/virt-v2v-input-vmware.pod:564
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"list --all\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' list --all\n"
 "\n"
 msgstr ""
 
@@ -2368,8 +2424,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:320
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
@@ -2399,7 +2454,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:336
-msgid "The I<-it vddk> parameter selects VDDK as the input transport for disks."
+msgid ""
+"The I<-it vddk> parameter selects VDDK as the input transport for disks."
 msgstr ""
 
 #. type: textblock
@@ -2427,8 +2483,8 @@ msgstr ""
 msgid ""
 "Other options that you might need to add in rare circumstances include I<-io "
 "vddk-compression>, I<-io vddk-config>, I<-io vddk-cookie>, I<-io vddk-file>, "
-"I<-io vddk-nfchostport>, I<-io vddk-port>, I<-io vddk-snapshot>, I<-io "
-"vddk-thumbprint> and I<-io vddk-transports>, which are all explained in the "
+"I<-io vddk-nfchostport>, I<-io vddk-port>, I<-io vddk-snapshot>, I<-io vddk-"
+"thumbprint> and I<-io vddk-transports>, which are all explained in the "
 "L<nbdkit-vddk-plugin(1)> documentation.  Do not use these options unless you "
 "know what you are doing."
 msgstr ""
@@ -2441,9 +2497,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:357
 msgid ""
-"You may specify the thumbprint of the VMware server using the I<-io "
-"vddk-thumbprint=XX:XX...> parameter.  Doing so increases security against "
-"some man-in-the-middle attacks."
+"You may specify the thumbprint of the VMware server using the I<-io vddk-"
+"thumbprint=XX:XX...> parameter.  Doing so increases security against some "
+"man-in-the-middle attacks."
 msgstr ""
 
 #. type: textblock
@@ -2624,15 +2680,15 @@ msgstr ""
 msgid ""
 "oVirt provides a graphical user interface for importing from OVA files which "
 "uses this method.  It requires that oVirt is able to access the OVA file "
-"which can be a problem if the file is owned by root (oVirt runs as a "
-"non-root user)."
+"which can be a problem if the file is owned by root (oVirt runs as a non-"
+"root user)."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:444
 msgid ""
-"The suggested workaround is to copy the OVA to a public directory such as "
-"F</var/tmp> before doing the import and perhaps change the user and group "
+"The suggested workaround is to copy the OVA to a public directory such as F</"
+"var/tmp> before doing the import and perhaps change the user and group "
 "ownership of the file."
 msgstr ""
 
@@ -2643,7 +2699,10 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:454
-msgid "L<https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/html-single/virtual_machine_management_guide/index#Importing_a_virtual_machine_from_a_host>"
+msgid ""
+"L<https://access.redhat.com/documentation/en-us/red_hat_virtualization/4.4/"
+"html-single/virtual_machine_management_guide/"
+"index#Importing_a_virtual_machine_from_a_host>"
 msgstr ""
 
 #. type: textblock
@@ -2722,8 +2781,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:493
 msgid ""
-"The user's password must be supplied in a local file using the separate "
-"I<-ip> parameter."
+"The user's password must be supplied in a local file using the separate I<-"
+"ip> parameter."
 msgstr ""
 
 #. type: =item
@@ -2748,7 +2807,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:504
-msgid "If the name contains a space, replace it with the URI-escape code C<%20>."
+msgid ""
+"If the name contains a space, replace it with the URI-escape code C<%20>."
 msgstr ""
 
 #. type: =item
@@ -2778,7 +2838,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:518
-msgid "For full details of libvirt URIs, see: L<http://libvirt.org/drvesx.html>"
+msgid ""
+"For full details of libvirt URIs, see: L<http://libvirt.org/drvesx.html>"
 msgstr ""
 
 #. type: textblock
@@ -2827,8 +2888,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:569
 #, no-wrap
 msgid ""
-" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml "
-"\"Windows 2003\"\n"
+" $ virsh -c 'vpx://root@vcenter.example.com/Datacenter/esxi' dumpxml \"Windows 2003\"\n"
 " <domain type='vmware'>\n"
 "   <name>Windows 2003</name>\n"
 "   [...]\n"
@@ -2872,8 +2932,7 @@ msgstr ""
 #: docs/virt-v2v-input-vmware.pod:590
 #, no-wrap
 msgid ""
-" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' "
-"\\\n"
+" $ virt-v2v -ic 'vpx://root@vcenter.example.com/Datacenter/esxi?no_verify=1' \\\n"
 "   -ip passwordfile \\\n"
 "   \"Windows 2003\" \\\n"
 "   -o local -os /var/tmp\n"
@@ -2882,7 +2941,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:595
-msgid "where C<Windows 2003> is the name of the guest (which must be shut down)."
+msgid ""
+"where C<Windows 2003> is the name of the guest (which must be shut down)."
 msgstr ""
 
 #. type: textblock
@@ -2901,10 +2961,10 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:604
 msgid ""
-"Instead of using the vCenter Administrator role, you can create a custom "
-"non-administrator role to perform the conversion.  You will however need "
-"enable the following permissions (or as many as are available, older "
-"versions of VMware were missing some of these settings):"
+"Instead of using the vCenter Administrator role, you can create a custom non-"
+"administrator role to perform the conversion.  You will however need enable "
+"the following permissions (or as many as are available, older versions of "
+"VMware were missing some of these settings):"
 msgstr ""
 
 #. type: textblock
@@ -3060,8 +3120,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:690
 msgid ""
-"(You may need to enable debugging with ‘virt-v2v -v -x’ to see this "
-"message)."
+"(You may need to enable debugging with ‘virt-v2v -v -x’ to see this message)."
 msgstr ""
 
 #. type: textblock
@@ -3092,9 +3151,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-vmware.pod:707
 msgid ""
-"VMware vCenter appears to limit HTTP sessions and in some circumstances "
-"virt-v2v may exceed this number.  You can adjust or remove the limit by "
-"editing F</etc/vmware-vpx/vpxd.cfg> on the vCenter server.  Increase the "
+"VMware vCenter appears to limit HTTP sessions and in some circumstances virt-"
+"v2v may exceed this number.  You can adjust or remove the limit by editing "
+"F</etc/vmware-vpx/vpxd.cfg> on the vCenter server.  Increase the "
 "C<E<lt>maxSessionCountE<gt>> field, or set it to C<0> which makes it "
 "unlimited:"
 msgstr ""
@@ -3172,9 +3231,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-xen.pod:26
 msgid ""
-"If you are not using password authentication, an alternative is to use "
-"ssh-agent, and add your ssh public key to F</root/.ssh/authorized_keys> (on "
-"the Xen host).  After doing this, you should check that passwordless access "
+"If you are not using password authentication, an alternative is to use ssh-"
+"agent, and add your ssh public key to F</root/.ssh/authorized_keys> (on the "
+"Xen host).  After doing this, you should check that passwordless access "
 "works from the virt-v2v server to the Xen host.  For example:"
 msgstr ""
 
@@ -3212,10 +3271,10 @@ msgstr ""
 #: docs/virt-v2v-input-xen.pod:51
 msgid ""
 "(C<PubkeyAcceptedKeyTypes> and C<PubkeyAcceptedAlgorithms> have identical "
-"meaning; the former is the old option name, the latter is the new "
-"one. Virt-v2v uses both C<libssh> and C<ssh> when converting a guest from "
-"Xen, and on some operating systems, C<libssh> and C<ssh> may not both accept "
-"the same option variant.)"
+"meaning; the former is the old option name, the latter is the new one. Virt-"
+"v2v uses both C<libssh> and C<ssh> when converting a guest from Xen, and on "
+"some operating systems, C<libssh> and C<ssh> may not both accept the same "
+"option variant.)"
 msgstr ""
 
 #. type: textblock
@@ -3334,8 +3393,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-input-xen.pod:112
 msgid ""
-"where C<rhel49-x86_64-pv> is the name of the guest (which must be shut "
-"down)."
+"where C<rhel49-x86_64-pv> is the name of the guest (which must be shut down)."
 msgstr ""
 
 #. type: =head2
@@ -3451,15 +3509,14 @@ msgstr ""
 #: docs/virt-v2v-output-local.pod:28
 msgid ""
 "This converts the guest to a libvirt directory pool call C<POOL>, and "
-"instantiates the guest in libvirt (but does not start it running).  See "
-"L</OUTPUT TO LIBVIRT> below."
+"instantiates the guest in libvirt (but does not start it running).  See L</"
+"OUTPUT TO LIBVIRT> below."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-local.pod:32
 msgid ""
-"I<-o libvirt> is the default if no I<-o> option is given, so you can omit "
-"it."
+"I<-o libvirt> is the default if no I<-o> option is given, so you can omit it."
 msgstr ""
 
 #. type: =item
@@ -3533,8 +3590,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-local.pod:66
 msgid ""
-"The I<-o libvirt> option lets you upload the converted guest to a "
-"libvirt-managed host.  There are several limitations:"
+"The I<-o libvirt> option lets you upload the converted guest to a libvirt-"
+"managed host.  There are several limitations:"
 msgstr ""
 
 #. type: textblock
@@ -3666,7 +3723,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:3
-msgid "virt-v2v-output-openstack - Using virt-v2v to convert guests to OpenStack"
+msgid ""
+"virt-v2v-output-openstack - Using virt-v2v to convert guests to OpenStack"
 msgstr ""
 
 #. type: verbatim
@@ -3768,8 +3826,7 @@ msgid ""
 "When virt-v2v is converting to OpenStack, it is unusual in that virt-v2v "
 "B<must> be running inside a virtual machine running on top of the OpenStack "
 "overcloud.  This virtual machine is called the \"conversion appliance\".  "
-"Note this virtual machine is unrelated to the guest which is being "
-"converted."
+"Note this virtual machine is unrelated to the guest which is being converted."
 msgstr ""
 
 #. type: textblock
@@ -3890,9 +3947,9 @@ msgstr ""
 msgid ""
 "If you need to copy F<overcloudrc> to another machine, check if it "
 "references the C<OS_CLOUD> environment variable.  If so, you may have to "
-"copy the F<clouds.yaml> file from F</etc/openstack/> or "
-"F<$HOME/.config/openstack/> to the other machine as well.  See the section "
-"\"CLOUD CONFIGURATION\" in the openstack CLI manual."
+"copy the F<clouds.yaml> file from F</etc/openstack/> or F<$HOME/.config/"
+"openstack/> to the other machine as well.  See the section \"CLOUD "
+"CONFIGURATION\" in the openstack CLI manual."
 msgstr ""
 
 #. type: =head2
@@ -3904,8 +3961,8 @@ msgstr ""
 #: docs/virt-v2v-output-openstack.pod:123
 msgid ""
 "Because virt-v2v must access Cinder volumes which are presented as F</dev> "
-"devices to the conversion appliance, virt-v2v must usually run as root in "
-"I<-o openstack> mode."
+"devices to the conversion appliance, virt-v2v must usually run as root in I<-"
+"o openstack> mode."
 msgstr ""
 
 #. type: textblock
@@ -4036,7 +4093,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:185
-msgid "The following options are B<not> supported with OpenStack: I<-oa>, I<-of>."
+msgid ""
+"The following options are B<not> supported with OpenStack: I<-oa>, I<-of>."
 msgstr ""
 
 #. type: =head1
@@ -4059,8 +4117,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:197
 msgid ""
-"This runs the L<glance(1)> CLI program which must be installed on the "
-"virt-v2v conversion host.  For authentication to work, you will need to set "
+"This runs the L<glance(1)> CLI program which must be installed on the virt-"
+"v2v conversion host.  For authentication to work, you will need to set "
 "C<OS_*> environment variables.  See L</OpenStack: Authentication> above."
 msgstr ""
 
@@ -4113,8 +4171,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-openstack.pod:230
 msgid ""
-"L<virt-v2v(1)>, ifelse(ENABLE_GLANCE, yes, L<glance(1)>,)  "
-"L<https://docs.openstack.org/python-openstackclient/latest/cli/man/openstack.html>."
+"L<virt-v2v(1)>, ifelse(ENABLE_GLANCE, yes, L<glance(1)>,)  L<https://"
+"docs.openstack.org/python-openstackclient/latest/cli/man/openstack.html>."
 msgstr ""
 
 #. type: textblock
@@ -4252,9 +4310,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:72
 msgid ""
-"The URL of the REST API which is usually the server name with "
-"C</ovirt-engine/api> appended, but might be different if you installed oVirt "
-"Engine on a different path."
+"The URL of the REST API which is usually the server name with C</ovirt-"
+"engine/api> appended, but might be different if you installed oVirt Engine "
+"on a different path."
 msgstr ""
 
 #. type: textblock
@@ -4272,7 +4330,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:83
-msgid "Currently you must use I<-of raw> and you cannot use I<-oa preallocated>."
+msgid ""
+"Currently you must use I<-of raw> and you cannot use I<-oa preallocated>."
 msgstr ""
 
 #. type: textblock
@@ -4312,8 +4371,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:100
 msgid ""
-"The F<ca.pem> file (Certificate Authority), copied from "
-"F</etc/pki/ovirt-engine/ca.pem> on the oVirt engine."
+"The F<ca.pem> file (Certificate Authority), copied from F</etc/pki/ovirt-"
+"engine/ca.pem> on the oVirt engine."
 msgstr ""
 
 #. type: textblock
@@ -4392,8 +4451,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-output-ovirt.pod:146
 msgid ""
-"This section only applies to the I<-o ovirt> output mode.  If you use "
-"virt-v2v from the oVirt user interface, then behind the scenes the import is "
+"This section only applies to the I<-o ovirt> output mode.  If you use virt-"
+"v2v from the oVirt user interface, then behind the scenes the import is "
 "managed by VDSM using the I<-o vdsm> output mode (which end users should not "
 "try to use directly)."
 msgstr ""
@@ -4404,9 +4463,9 @@ msgid ""
 "You have to specify I<-o ovirt> and an I<-os> option that points to the "
 "oVirt Export Storage Domain.  You can either specify the NFS server and "
 "mountpoint, eg. S<C<-os ovirt-storage:/ovirt/export>>, or you can mount that "
-"first and point to the directory where it is mounted, eg. S<C<-os "
-"/tmp/mnt>>.  Be careful not to point to the Data Storage Domain by accident "
-"as that will not work."
+"first and point to the directory where it is mounted, eg. S<C<-os /tmp/"
+"mnt>>.  Be careful not to point to the Data Storage Domain by accident as "
+"that will not work."
 msgstr ""
 
 #. type: textblock
@@ -4641,9 +4700,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:51
 msgid ""
-"Check RHV cluster exists before trying to convert when using I<-o "
-"rhv-upload> mode.  Also allows us to detect and reject various other "
-"conditions early.  (Pino Toscano)."
+"Check RHV cluster exists before trying to convert when using I<-o rhv-"
+"upload> mode.  Also allows us to detect and reject various other conditions "
+"early.  (Pino Toscano)."
 msgstr ""
 
 #. type: textblock
@@ -4831,8 +4890,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:128
 msgid ""
-"When converting SUSE guests, always try to install QXL driver (Mike "
-"Latimer)."
+"When converting SUSE guests, always try to install QXL driver (Mike Latimer)."
 msgstr ""
 
 #. type: textblock
@@ -4888,7 +4946,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:155
-msgid "update-crypto-policies command example is incorrect in virt-v2v-input-xen"
+msgid ""
+"update-crypto-policies command example is incorrect in virt-v2v-input-xen"
 msgstr ""
 
 #. type: =item
@@ -4909,8 +4968,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:163
 msgid ""
-"Should remove info about \"Remove VMware tools from Windows guests\" in "
-"virt-v2v-input-vmware man page"
+"Should remove info about \"Remove VMware tools from Windows guests\" in virt-"
+"v2v-input-vmware man page"
 msgstr ""
 
 #. type: =item
@@ -4943,8 +5002,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-1.42.pod:175
 msgid ""
-"Delete info \"export PATH=/path/to/nbdkit-1.1.x:$PATH\" in "
-"virt-v2v-input-vmware manual page"
+"Delete info \"export PATH=/path/to/nbdkit-1.1.x:$PATH\" in virt-v2v-input-"
+"vmware manual page"
 msgstr ""
 
 #. type: =item
@@ -5109,7 +5168,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:10
-msgid "No release notes were published for 1.44, so that release is covered here."
+msgid ""
+"No release notes were published for 1.44, so that release is covered here."
 msgstr ""
 
 #. type: textblock
@@ -5157,8 +5217,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:41
 msgid ""
-"There is a new L<virt-v2v-in-place(1)> tool which replaces the existing "
-"virt-v2v I<--in-place> option."
+"There is a new L<virt-v2v-in-place(1)> tool which replaces the existing virt-"
+"v2v I<--in-place> option."
 msgstr ""
 
 #. type: textblock
@@ -5180,8 +5240,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:52
 msgid ""
-"The following command line options were removed: I<--print-estimate>, "
-"I<--debug-overlays>, I<--no-copy>."
+"The following command line options were removed: I<--print-estimate>, I<--"
+"debug-overlays>, I<--no-copy>."
 msgstr ""
 
 #. type: textblock
@@ -5292,8 +5352,8 @@ msgstr ""
 #: docs/virt-v2v-release-notes-2.0.pod:105
 msgid ""
 "When virt-v2v prints messages to a pipe or file it no longer wraps them, "
-"making parsing simpler.  You can enable wrapping in this mode using "
-"I<--wrap> (Laszlo Ersek)."
+"making parsing simpler.  You can enable wrapping in this mode using I<--"
+"wrap> (Laszlo Ersek)."
 msgstr ""
 
 #. type: textblock
@@ -5447,7 +5507,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:180
-msgid "Conversion performance is not good when convert guest by modular virt-v2v"
+msgid ""
+"Conversion performance is not good when convert guest by modular virt-v2v"
 msgstr ""
 
 #. type: =item
@@ -5526,8 +5587,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:208
 msgid ""
-"virt-v2v can't convert bitblocker windows guest with libguestfs error: "
-"/dev/mapper/cryptsda: No such file or directory"
+"virt-v2v can't convert bitblocker windows guest with libguestfs error: /dev/"
+"mapper/cryptsda: No such file or directory"
 msgstr ""
 
 #. type: =item
@@ -5583,7 +5644,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:228
-msgid "virt-v2v can't install qemu-guest-agent for rhel9 guest during conversion"
+msgid ""
+"virt-v2v can't install qemu-guest-agent for rhel9 guest during conversion"
 msgstr ""
 
 #. type: =item
@@ -5614,8 +5676,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:240
 msgid ""
-"v2v import from vCenter fails when using interactive password because "
-"cookie-script tries to be interactive"
+"v2v import from vCenter fails when using interactive password because cookie-"
+"script tries to be interactive"
 msgstr ""
 
 #. type: =item
@@ -5719,7 +5781,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:276
-msgid "Should correct info about 'UEFI on OpenStack' in virt-v2v-support man page"
+msgid ""
+"Should correct info about 'UEFI on OpenStack' in virt-v2v-support man page"
 msgstr ""
 
 #. type: =item
@@ -5742,8 +5805,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:284
 msgid ""
-"RFE: Should clarify which file is correct authentication file for "
-"openstack/glance conversion in virt-v2v-output-openstack man page"
+"RFE: Should clarify which file is correct authentication file for openstack/"
+"glance conversion in virt-v2v-output-openstack man page"
 msgstr ""
 
 #. type: =item
@@ -5791,7 +5854,8 @@ msgstr ""
 #: docs/virt-v2v-release-notes-2.0.pod:300
 #: docs/virt-v2v-release-notes-2.2.pod:261
 #: docs/virt-v2v-release-notes-2.6.pod:102
-msgid "document that vmx+ssh \"-ip\" auth doesn't cover ssh / scp shell commands"
+msgid ""
+"document that vmx+ssh \"-ip\" auth doesn't cover ssh / scp shell commands"
 msgstr ""
 
 #. type: =item
@@ -5801,7 +5865,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:304
-msgid "nbdkit cannot read the password interactively when started from virt-v2v"
+msgid ""
+"nbdkit cannot read the password interactively when started from virt-v2v"
 msgstr ""
 
 #. type: =item
@@ -5952,8 +6017,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.0.pod:362
 msgid ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, "
-"L<guestfs-release-notes-1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-"
+"notes-1.40(1)>."
 msgstr ""
 
 #. type: textblock
@@ -6207,7 +6272,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:138
-msgid "Handle .vmdk files in subdirectories on the ESXi server (thanks Ming Xie)."
+msgid ""
+"Handle .vmdk files in subdirectories on the ESXi server (thanks Ming Xie)."
 msgstr ""
 
 #. type: textblock
@@ -6266,9 +6332,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:165
 msgid ""
-"New configure I<--disable-block-driver>, I<--disable-glance>, "
-"I<--disable-ovirt> and I<--disable-xen> options allowing you to disable "
-"those features at compile time."
+"New configure I<--disable-block-driver>, I<--disable-glance>, I<--disable-"
+"ovirt> and I<--disable-xen> options allowing you to disable those features "
+"at compile time."
 msgstr ""
 
 #. type: textblock
@@ -6362,7 +6428,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:217
-msgid "RFE: Set boot order for Linux BIOS guests based on grub location [rhel-10.1]"
+msgid ""
+"RFE: Set boot order for Linux BIOS guests based on grub location [rhel-10.1]"
 msgstr ""
 
 #. type: =item
@@ -6434,7 +6501,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:247
-msgid "Should remove floppy device for the guest after v2v conversion [rhel-10.2]"
+msgid ""
+"Should remove floppy device for the guest after v2v conversion [rhel-10.2]"
 msgstr ""
 
 #. type: =item
@@ -6467,8 +6535,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.10.pod:261
 msgid ""
-"Improve info about guest must not be running or must be shut down in "
-"virt-v2v related man page [rhel-10.1]"
+"Improve info about guest must not be running or must be shut down in virt-"
+"v2v related man page [rhel-10.1]"
 msgstr ""
 
 #. type: =item
@@ -6666,8 +6734,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:75
 msgid ""
-"Immutable F</etc/resolv.conf> no longer prevents conversion (Srihari "
-"Parimi)."
+"Immutable F</etc/resolv.conf> no longer prevents conversion (Srihari Parimi)."
 msgstr ""
 
 #. type: textblock
@@ -6677,7 +6744,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:80
-msgid "Fix output filenames if guest name contains C</> character (Susant Sahani)."
+msgid ""
+"Fix output filenames if guest name contains C</> character (Susant Sahani)."
 msgstr ""
 
 #. type: textblock
@@ -6939,8 +7007,7 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:193
 msgid ""
-"Use bind mount to overwrite /sysroot/etc/resolv.conf during \"sh\" "
-"operations"
+"Use bind mount to overwrite /sysroot/etc/resolv.conf during \"sh\" operations"
 msgstr ""
 
 #. type: =item
@@ -6950,7 +7017,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.12.pod:197
-msgid "Set boot disk index for guests in virt-v2v-in-place / inspection XML output"
+msgid ""
+"Set boot disk index for guests in virt-v2v-in-place / inspection XML output"
 msgstr ""
 
 #. type: =item
@@ -7120,9 +7188,9 @@ msgstr ""
 msgid ""
 "When running virt-v2v as root, NBD Unix domain sockets in the v2v directory "
 "were openable by any user.  We now set the directory owner so only qemu can "
-"access the sockets.  See: "
-"https://bugzilla.redhat.com/show_bug.cgi?id=2066773 (thanks Xiaodai Wang, "
-"S<Dr David Gilbert>, Daniel Berrangé, Laszlo Ersek)."
+"access the sockets.  See: https://bugzilla.redhat.com/show_bug.cgi?"
+"id=2066773 (thanks Xiaodai Wang, S<Dr David Gilbert>, Daniel Berrangé, "
+"Laszlo Ersek)."
 msgstr ""
 
 #. type: textblock
@@ -7208,14 +7276,15 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:59
 msgid ""
-"Rewrite device mapping in I<-o qemu> mode, removing some strange / "
-"non-existent cases like SCSI floppies.  This should result in more "
-"consistent device layout when using this mode (Laszlo Ersek)."
+"Rewrite device mapping in I<-o qemu> mode, removing some strange / non-"
+"existent cases like SCSI floppies.  This should result in more consistent "
+"device layout when using this mode (Laszlo Ersek)."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:63
-msgid "Remove more left over open-vm-tools packages from Linux guests (Tim Kent)."
+msgid ""
+"Remove more left over open-vm-tools packages from Linux guests (Tim Kent)."
 msgstr ""
 
 #. type: textblock
@@ -7254,8 +7323,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:81
 msgid ""
-"I<-oo compressed> is now working again.  It was temporarily broken in "
-"virt-v2v 2.0."
+"I<-oo compressed> is now working again.  It was temporarily broken in virt-"
+"v2v 2.0."
 msgstr ""
 
 #. type: textblock
@@ -7298,7 +7367,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:101
-msgid "Fix conflict between fwcfg and qemufwcfg Windows drivers (Laszlo Ersek)."
+msgid ""
+"Fix conflict between fwcfg and qemufwcfg Windows drivers (Laszlo Ersek)."
 msgstr ""
 
 #. type: textblock
@@ -7355,7 +7425,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:130
-msgid "Added F<scripts/git.orderfile> which orders files when we prepare patches."
+msgid ""
+"Added F<scripts/git.orderfile> which orders files when we prepare patches."
 msgstr ""
 
 #. type: textblock
@@ -7395,8 +7466,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:153
 msgid ""
-"The version of Win 11/Win 2019/Win 2022 shows incorrect on RHV after "
-"virt-v2v conversion"
+"The version of Win 11/Win 2019/Win 2022 shows incorrect on RHV after virt-"
+"v2v conversion"
 msgstr ""
 
 #. type: =item
@@ -7543,7 +7614,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:205
-msgid "Virt-v2v can't convert guest when os is installed on nvme disk via vmx+ssh"
+msgid ""
+"Virt-v2v can't convert guest when os is installed on nvme disk via vmx+ssh"
 msgstr ""
 
 #. type: =item
@@ -7636,9 +7708,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:241
 msgid ""
-"There is virt-v2v warning: fstrim on guest filesystem "
-"/dev/mapper/osprober-linux-sdb1 failed if non-os disk of source guest has "
-"few/no inodes lef"
+"There is virt-v2v warning: fstrim on guest filesystem /dev/mapper/osprober-"
+"linux-sdb1 failed if non-os disk of source guest has few/no inodes lef"
 msgstr ""
 
 #. type: =item
@@ -7658,7 +7729,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:249
-msgid "No error shows when using virt-v2v -o rhv to convert guest to data domain"
+msgid ""
+"No error shows when using virt-v2v -o rhv to convert guest to data domain"
 msgstr ""
 
 #. type: =item
@@ -7706,8 +7778,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.2.pod:275
 msgid ""
-"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, "
-"L<virt-v2v-release-notes-1.42(1)>, L<guestfs-release-notes-1.40(1)>."
+"L<virt-v2v(1)>, L<virt-v2v-release-notes-2.0(1)>, L<virt-v2v-release-"
+"notes-1.42(1)>, L<guestfs-release-notes-1.40(1)>."
 msgstr ""
 
 #. type: textblock
@@ -7763,8 +7835,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:23
 msgid ""
-"The virt-v2v I<--key> option now recognizes LVM names like "
-"F</dev/mapper/rhel_bootp--73--75--123-root> (Laszlo Ersek)."
+"The virt-v2v I<--key> option now recognizes LVM names like F</dev/mapper/"
+"rhel_bootp--73--75--123-root> (Laszlo Ersek)."
 msgstr ""
 
 #. type: textblock
@@ -7791,8 +7863,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:40
 msgid ""
-"virt-v2v will now look for bootloader configuration in "
-"F</boot/grub/grub.cfg> for UEFI guests (Andrey Drobyshev)."
+"virt-v2v will now look for bootloader configuration in F</boot/grub/"
+"grub.cfg> for UEFI guests (Andrey Drobyshev)."
 msgstr ""
 
 #. type: textblock
@@ -7804,7 +7876,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:46
-msgid "Skip SELinux relabelling if the guest has disabled SELinux (Roman Kagan)."
+msgid ""
+"Skip SELinux relabelling if the guest has disabled SELinux (Roman Kagan)."
 msgstr ""
 
 #. type: textblock
@@ -7812,8 +7885,8 @@ msgstr ""
 msgid ""
 "Several output modes now generate metadata to indicate whether the guest "
 "requires the RTC to be set to UTC (Linux) or localtime (most Windows).  For "
-"example with I<-o libvirt> this generates S<E<lt>clock "
-"offset=\"utc|localtime\"/E<gt>>.  (Thanks Lee Garrett, Laszlo Ersek)"
+"example with I<-o libvirt> this generates S<E<lt>clock offset=\"utc|"
+"localtime\"/E<gt>>.  (Thanks Lee Garrett, Laszlo Ersek)"
 msgstr ""
 
 #. type: textblock
@@ -7911,8 +7984,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.4.pod:107
 msgid ""
-"virt-v2v failed to inspect RHEL9.2 guest due to kernel-core / "
-"kernel-modules-core subpackage split"
+"virt-v2v failed to inspect RHEL9.2 guest due to kernel-core / kernel-modules-"
+"core subpackage split"
 msgstr ""
 
 #. type: =item
@@ -8227,8 +8300,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.6.pod:124
 msgid ""
-"Re-add the info about non-interactive authentication back into "
-"virt-v2v-input-xen"
+"Re-add the info about non-interactive authentication back into virt-v2v-"
+"input-xen"
 msgstr ""
 
 #. type: =item
@@ -8248,7 +8321,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.6.pod:133
-msgid "qemu-guest-agent not being installed at first boot in Windows Server 2022"
+msgid ""
+"qemu-guest-agent not being installed at first boot in Windows Server 2022"
 msgstr ""
 
 #. type: =item
@@ -8490,7 +8564,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:64
-msgid "Some options that have been deprecated since 2018 and earlier were removed:"
+msgid ""
+"Some options that have been deprecated since 2018 and earlier were removed:"
 msgstr ""
 
 #. type: =item
@@ -8562,9 +8637,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:99
 msgid ""
-"The options I<-o rhv-upload> and I<-o rhv> have been renamed to I<-o "
-"ovirt-upload> and I<-o ovirt> respectively, although aliases for the other "
-"names remain."
+"The options I<-o rhv-upload> and I<-o rhv> have been renamed to I<-o ovirt-"
+"upload> and I<-o ovirt> respectively, although aliases for the other names "
+"remain."
 msgstr ""
 
 #. type: textblock
@@ -8583,9 +8658,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:111
 msgid ""
-"We no longer overwrite the EFI grub2 wrapper file "
-"(F</boot/efi/EFI/E<lt>OSE<gt>/grub.cfg>) on Fedora E<ge> 34 and RHEL E<ge> "
-"9.0."
+"We no longer overwrite the EFI grub2 wrapper file (F</boot/efi/EFI/"
+"E<lt>OSE<gt>/grub.cfg>) on Fedora E<ge> 34 and RHEL E<ge> 9.0."
 msgstr ""
 
 #. type: textblock
@@ -8749,8 +8823,7 @@ msgid ""
 "L<nbdkit(1)> instance to read or write all disks, instead of needing to run "
 "an nbdkit instance per disk, which can greatly reduce the number of external "
 "processes that virt-v2v will run.  The performance and results should not be "
-"different.  To take full advantage of this you have to use nbdkit E<ge> "
-"1.44."
+"different.  To take full advantage of this you have to use nbdkit E<ge> 1.44."
 msgstr ""
 
 #. type: textblock
@@ -8801,7 +8874,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:224
-msgid "Harden grub2-mkconfig to avoid overwriting /boot/efi/EFI/redhat/grub.cfg"
+msgid ""
+"Harden grub2-mkconfig to avoid overwriting /boot/efi/EFI/redhat/grub.cfg"
 msgstr ""
 
 #. type: =item
@@ -8879,7 +8953,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:256
-msgid "RFE: Get the uefi.secureBoot.enabled setting from VMware sources [rhel-9.6]"
+msgid ""
+"RFE: Get the uefi.secureBoot.enabled setting from VMware sources [rhel-9.6]"
 msgstr ""
 
 #. type: =item
@@ -8923,7 +8998,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v-release-notes-2.8.pod:275
-msgid "Improve checksumming and data consistency checks in virt-v2v, libnbd, nbdkit"
+msgid ""
+"Improve checksumming and data consistency checks in virt-v2v, libnbd, nbdkit"
 msgstr ""
 
 #. type: =item
@@ -9107,8 +9183,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v-support.pod:42
 msgid ""
-"Not recently tested.  Requires that you export the disk or use "
-"L<virt-p2v(1)> on Hyper-V."
+"Not recently tested.  Requires that you export the disk or use L<virt-"
+"p2v(1)> on Hyper-V."
 msgstr ""
 
 #. type: =item
@@ -9342,15 +9418,15 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:26
 msgid ""
-"To estimate the disk space needed before conversion, see "
-"L<virt-v2v-inspector(1)>."
+"To estimate the disk space needed before conversion, see L<virt-v2v-"
+"inspector(1)>."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:29
 msgid ""
-"For in-place conversion, there is a separate tool called "
-"L<virt-v2v-in-place(1)>."
+"For in-place conversion, there is a separate tool called L<virt-v2v-in-"
+"place(1)>."
 msgstr ""
 
 #. type: =head2
@@ -9393,10 +9469,10 @@ msgstr ""
 #: docs/virt-v2v.pod:50
 msgid ""
 "Virt-v2v can also customize the guest during conversion, using the same "
-"options as L<virt-customize(1)>.  For example, injecting files using "
-"I<--upload>, or using I<--firstboot-script> to add additional script(s) to "
-"run at the first boot after conversion.  Read the virt-customize manual for "
-"more information on this topic."
+"options as L<virt-customize(1)>.  For example, injecting files using I<--"
+"upload>, or using I<--firstboot-script> to add additional script(s) to run "
+"at the first boot after conversion.  Read the virt-customize manual for more "
+"information on this topic."
 msgstr ""
 
 #. type: =head2
@@ -9418,7 +9494,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:63
-msgid "ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — Input from Xen.  ')"
+msgid ""
+"ifelse(ENABLE_XEN, yes, ` L<virt-v2v-input-xen(1)> — Input from Xen.  ')"
 msgstr ""
 
 #. type: textblock
@@ -9428,7 +9505,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:69
-msgid "ifelse(ENABLE_OVIRT, yes,` L<virt-v2v-output-ovirt(1)> — Output to oVirt ')"
+msgid ""
+"ifelse(ENABLE_OVIRT, yes,` L<virt-v2v-output-ovirt(1)> — Output to oVirt ')"
 msgstr ""
 
 #. type: textblock
@@ -9506,8 +9584,8 @@ msgstr ""
 #: docs/virt-v2v.pod:102
 msgid ""
 "In this case you will most likely have to run virt-v2v as C<root>, since it "
-"needs to talk to the system libvirt daemon and copy the guest disks to "
-"F</var/lib/libvirt/images>."
+"needs to talk to the system libvirt daemon and copy the guest disks to F</"
+"var/lib/libvirt/images>."
 msgstr ""
 
 #. type: textblock
@@ -9539,8 +9617,7 @@ msgstr ""
 #, no-wrap
 msgid ""
 " virt-v2v -ic vpx://vcenter.example.com/Datacenter/esxi vmware_guest \\\n"
-"   -o ovirt-upload -oc https://ovirt-engine.example.com/ovirt-engine/api "
-"\\\n"
+"   -o ovirt-upload -oc https://ovirt-engine.example.com/ovirt-engine/api \\\n"
 "   -os ovirt-data -op /tmp/ovirt-admin-password -of raw \\\n"
 "   -oo ovirt-cafile=/tmp/ca.pem --bridge ovirtmgmt\n"
 "\n"
@@ -9575,8 +9652,7 @@ msgstr ""
 msgid ""
 " virt-v2v \\\n"
 "   -i vmx -it ssh \\\n"
-"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" "
-"\\\n"
+"   \"ssh://root@esxi.example.com/vmfs/volumes/datastore1/guest/guest.vmx\" \\\n"
 "   -o local -os /var/tmp\n"
 "\n"
 msgstr ""
@@ -9594,8 +9670,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:141
 msgid ""
-"For more information about converting from VMX files see "
-"L<virt-v2v-input-vmware(1)>."
+"For more information about converting from VMX files see L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 
 #. type: =head2
@@ -9654,10 +9730,10 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:164
 msgid ""
-"A more complex method is to write some L<libvirt "
-"XML|http://libvirt.org/formatdomain.html> describing the input guest (if you "
-"can get the source hypervisor to provide you with libvirt XML, then so much "
-"the better).  You can then do:"
+"A more complex method is to write some L<libvirt XML|http://libvirt.org/"
+"formatdomain.html> describing the input guest (if you can get the source "
+"hypervisor to provide you with libvirt XML, then so much the better).  You "
+"can then do:"
 msgstr ""
 
 #. type: verbatim
@@ -9677,7 +9753,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:175
-msgid "To convert a local disk image and immediately boot it in local qemu, do:"
+msgid ""
+"To convert a local disk image and immediately boot it in local qemu, do:"
 msgstr ""
 
 #. type: verbatim
@@ -9950,8 +10027,8 @@ msgstr ""
 msgid ""
 "In this mode you can read a VMware ova file.  Virt-v2v will read the ova "
 "manifest file and check the vmdk volumes for validity (checksums)  as well "
-"as analyzing the ovf file, and then convert the guest.  See "
-"L<virt-v2v-input-vmware(1)>."
+"as analyzing the ovf file, and then convert the guest.  See L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 
 #. type: =item
@@ -9969,8 +10046,8 @@ msgstr ""
 msgid ""
 "In this mode you can read a VMware vmx file directly or over SSH.  This is "
 "useful when VMware VMs are stored on an NFS server which you can mount "
-"directly, or where you have access by SSH to an ESXi hypervisor.  See "
-"L<virt-v2v-input-vmware(1)>."
+"directly, or where you have access by SSH to an ESXi hypervisor.  See L<virt-"
+"v2v-input-vmware(1)>."
 msgstr ""
 
 #. type: =item
@@ -9996,8 +10073,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:321
 msgid ""
-"See also: L<virt-v2v-input-vmware(1)> ifelse(ENABLE_XEN, yes, `, "
-"L<virt-v2v-input-xen(1)>')"
+"See also: L<virt-v2v-input-vmware(1)> ifelse(ENABLE_XEN, yes, `, L<virt-v2v-"
+"input-xen(1)>')"
 msgstr ""
 
 #. type: =item
@@ -10139,8 +10216,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:383
 msgid ""
-"When using I<-i vmx>, this enables the ssh transport.  See "
-"L<virt-v2v-input-vmware(1)>."
+"When using I<-i vmx>, this enables the ssh transport.  See L<virt-v2v-input-"
+"vmware(1)>."
 msgstr ""
 
 #. type: =item
@@ -10151,9 +10228,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:388
 msgid ""
-"Use VMware VDDK as a transport to copy the input disks.  See "
-"L<virt-v2v-input-vmware(1)>.  If you use this parameter then you may need to "
-"use other I<-io vddk*> options to specify how to connect through VDDK."
+"Use VMware VDDK as a transport to copy the input disks.  See L<virt-v2v-"
+"input-vmware(1)>.  If you use this parameter then you may need to use other "
+"I<-io vddk*> options to specify how to connect through VDDK."
 msgstr ""
 
 #. type: textblock
@@ -10347,7 +10424,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:479
-msgid "This is a legacy option.  You should probably use I<-o openstack> instead."
+msgid ""
+"This is a legacy option.  You should probably use I<-o openstack> instead."
 msgstr ""
 
 #. type: textblock
@@ -10434,8 +10512,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:515
 msgid ""
-"See L</Starting the libvirt system instance> below, and "
-"L<virt-v2v-output-local(1)>."
+"See L</Starting the libvirt system instance> below, and L<virt-v2v-output-"
+"local(1)>."
 msgstr ""
 
 #. type: =item
@@ -10493,7 +10571,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:545
-msgid "Set the output method to OpenStack.  See L<virt-v2v-output-openstack(1)>."
+msgid ""
+"Set the output method to OpenStack.  See L<virt-v2v-output-openstack(1)>."
 msgstr ""
 
 #. type: =item
@@ -10509,8 +10588,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:553
 msgid ""
-"The converted guest is written to an oVirt Export Storage Domain.  The "
-"I<-os> parameter must also be used to specify the location of the Export "
+"The converted guest is written to an oVirt Export Storage Domain.  The I<-"
+"os> parameter must also be used to specify the location of the Export "
 "Storage Domain.  Note this does not actually import the guest into oVirt.  "
 "You have to do that manually later using the UI."
 msgstr ""
@@ -10581,9 +10660,9 @@ msgstr ""
 #: docs/virt-v2v.pod:587
 msgid ""
 "This mode is similar to I<-o ovirt>, but the full path to the data domain "
-"must be given: "
-"F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-domain-uuidE<gt>>.  "
-"This mode is only used when virt-v2v runs under VDSM control.  ')"
+"must be given: F</ovirt/data-center/E<lt>data-center-uuidE<gt>/E<lt>data-"
+"domain-uuidE<gt>>.  This mode is only used when virt-v2v runs under VDSM "
+"control.  ')"
 msgstr ""
 
 #. type: =item
@@ -10685,8 +10764,8 @@ msgstr ""
 #: docs/virt-v2v.pod:631
 msgid ""
 "For outputs which support qcow2 format (I<-of qcow2>), this writes a "
-"compressed qcow2 file.  It is the equivalent to the I<-c> option of "
-"L<qemu-img(1)>."
+"compressed qcow2 file.  It is the equivalent to the I<-c> option of L<qemu-"
+"img(1)>."
 msgstr ""
 
 #. type: =item
@@ -10846,9 +10925,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:710
 msgid ""
-"Currently I<-oo vdsm-compat=0.10> is the default, but this will change to "
-"I<-oo vdsm-compat=1.1> in a future version of virt-v2v (when we can assume "
-"that everyone is using a modern version of qemu)."
+"Currently I<-oo vdsm-compat=0.10> is the default, but this will change to I<-"
+"oo vdsm-compat=1.1> in a future version of virt-v2v (when we can assume that "
+"everyone is using a modern version of qemu)."
 msgstr ""
 
 #. type: textblock
@@ -10915,8 +10994,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:752
 msgid ""
-"the OVF output directory (default current directory) (I<-oo "
-"vdsm-ovf-output>)."
+"the OVF output directory (default current directory) (I<-oo vdsm-ovf-"
+"output>)."
 msgstr ""
 
 #. type: textblock
@@ -11015,8 +11094,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:801
 msgid ""
-"For I<-o libvirt>, this is a libvirt directory pool (see S<C<virsh "
-"pool-list>>) or pool UUID."
+"For I<-o libvirt>, this is a libvirt directory pool (see S<C<virsh pool-"
+"list>>) or pool UUID."
 msgstr ""
 
 #. type: textblock
@@ -11091,9 +11170,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:836
 msgid ""
-"The default is to run at most one instance of nbdcopy "
-"(ie. I<--parallel=1>).  All versions of virt-v2v E<le> 2.7.2 also did disk "
-"copies one at a time."
+"The default is to run at most one instance of nbdcopy (ie. I<--"
+"parallel=1>).  All versions of virt-v2v E<le> 2.7.2 also did disk copies one "
+"at a time."
 msgstr ""
 
 #. type: textblock
@@ -11424,7 +11503,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:995
-msgid "Virt-v2v can be run in a virtual machine, but may run faster on bare metal."
+msgid ""
+"Virt-v2v can be run in a virtual machine, but may run faster on bare metal."
 msgstr ""
 
 #. type: textblock
@@ -11459,9 +11539,9 @@ msgstr ""
 msgid ""
 "For Linux guests that use SELinux, setfiles can run out of memory if a "
 "single directory contains millions of files.  As there is no simple way for "
-"virt-v2v to detect this problem in advance, you may have to use "
-"I<--memsize=4000> (or larger) to convert such guests.  For details see "
-"L<https://issues.redhat.com/browse/RHEL-125116>"
+"virt-v2v to detect this problem in advance, you may have to use I<--"
+"memsize=4000> (or larger) to convert such guests.  For details see L<https://"
+"issues.redhat.com/browse/RHEL-125116>"
 msgstr ""
 
 #. type: =head2
@@ -11645,9 +11725,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1109
 msgid ""
-"You can avoid needing root here by mounting it yourself before running "
-"virt-v2v, and passing I<-os /mountpoint> instead, but first of all read the "
-"next S<section ...>"
+"You can avoid needing root here by mounting it yourself before running virt-"
+"v2v, and passing I<-os /mountpoint> instead, but first of all read the next "
+"S<section ...>"
 msgstr ""
 
 #. type: =item
@@ -11667,8 +11747,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1119
 msgid ""
 "When you run virt-v2v I<-o ovirt> as root, virt-v2v attempts to create files "
-"and directories with the correct ownership.  If you run virt-v2v as "
-"non-root, it will probably still work, but you will need to manually change "
+"and directories with the correct ownership.  If you run virt-v2v as non-"
+"root, it will probably still work, but you will need to manually change "
 "ownership after virt-v2v has finished.  ')"
 msgstr ""
 
@@ -11821,9 +11901,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1204
 msgid ""
-"To find the current policy use the "
-"L<Get-ExecutionPolicy|https://learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/set-executionpolicy> "
-"command:"
+"To find the current policy use the L<Get-ExecutionPolicy|https://"
+"learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/"
+"set-executionpolicy> command:"
 msgstr ""
 
 #. type: verbatim
@@ -11837,16 +11917,16 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1210
 msgid ""
-"To relax the policy use "
-"L<Set-ExecutionPolicy|https://learn.microsoft.com/en-gb/powershell/module/microsoft.powershell.security/set-executionpolicy>.  "
+"To relax the policy use L<Set-ExecutionPolicy|https://learn.microsoft.com/en-"
+"gb/powershell/module/microsoft.powershell.security/set-executionpolicy>.  "
 "You can set the policy back after conversion."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1214
 msgid ""
-"See also: L<https:/go.microsoft.com/fwlink/?LinkID=135170> "
-"L<https://redhat.atlassian.net/browse/MTV-4424>"
+"See also: L<https:/go.microsoft.com/fwlink/?LinkID=135170> L<https://"
+"redhat.atlassian.net/browse/MTV-4424>"
 msgstr ""
 
 #. type: =head2
@@ -11896,8 +11976,7 @@ msgstr ""
 msgid ""
 "Virt-v2v cannot currently reconfigure a guest’s network configuration.  If "
 "the converted guest is not connected to the same subnet as the source, its "
-"network configuration may have to be updated.  See also "
-"L<virt-customize(1)>."
+"network configuration may have to be updated.  See also L<virt-customize(1)>."
 msgstr ""
 
 #. type: =head2
@@ -11976,17 +12055,17 @@ msgstr ""
 #: docs/virt-v2v.pod:1283
 msgid ""
 "VMware's officially documented method for manually removing VMware Tools is "
-"here: "
-"L<https://knowledge.broadcom.com/external/article/315629/clean-uninstallation-of-vmware-tools-in.html>"
+"here: L<https://knowledge.broadcom.com/external/article/315629/clean-"
+"uninstallation-of-vmware-tools-in.html>"
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1287
 msgid ""
-"Another, unofficial method is described here: "
-"L<https://gist.github.com/broestls/f872872a00acee2fca02017160840624> You "
-"should carefully check this script since it makes very invasive changes to "
-"the Windows Registry and filesystem."
+"Another, unofficial method is described here: L<https://gist.github.com/"
+"broestls/f872872a00acee2fca02017160840624> You should carefully check this "
+"script since it makes very invasive changes to the Windows Registry and "
+"filesystem."
 msgstr ""
 
 #. type: textblock
@@ -12282,8 +12361,7 @@ msgstr ""
 #: docs/virt-v2v.pod:1416
 #, no-wrap
 msgid ""
-" virt-v2v: error: libguestfs error: command lines: rename: "
-"/sysroot/etc/resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
+" virt-v2v: error: libguestfs error: command lines: rename: /sysroot/etc/resolv.conf to /sysroot/etc/lwdhuh36: Operation not permitted\n"
 "\n"
 msgstr ""
 
@@ -12358,8 +12436,8 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1448
 msgid ""
-"You can work around this problem by running this command before running "
-"virt-v2v:"
+"You can work around this problem by running this command before running virt-"
+"v2v:"
 msgstr ""
 
 #. type: verbatim
@@ -12450,16 +12528,15 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1494
 msgid ""
-"First ensure that the guest boots on the source hypervisor before "
-"conversion."
+"First ensure that the guest boots on the source hypervisor before conversion."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1499
 msgid ""
-"Check you have the Windows virtio drivers available in "
-"F</usr/share/virtio-win>, and that virt-v2v did not print any warning about "
-"not being able to install virtio drivers."
+"Check you have the Windows virtio drivers available in F</usr/share/virtio-"
+"win>, and that virt-v2v did not print any warning about not being able to "
+"install virtio drivers."
 msgstr ""
 
 #. type: textblock
@@ -12510,13 +12587,14 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1528
 msgid ""
-"Check there is no anti-virus or other software which implements Group "
-"Policy-like prohibitions on installing or using new drivers."
+"Check there is no anti-virus or other software which implements Group Policy-"
+"like prohibitions on installing or using new drivers."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1533
-msgid "Enable boot debugging and check the F<viostor.sys> driver is being loaded."
+msgid ""
+"Enable boot debugging and check the F<viostor.sys> driver is being loaded."
 msgstr ""
 
 #. type: =head2
@@ -12575,16 +12653,16 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1573
 msgid ""
-"To fix this you must apply SHA-2 Code Signing Support from: "
-"L<https://docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929> "
+"To fix this you must apply SHA-2 Code Signing Support from: L<https://"
+"docs.microsoft.com/en-us/security-updates/SecurityAdvisories/2015/3033929> "
 "before converting the guest."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1577
 msgid ""
-"For further information see: "
-"L<https://bugzilla.redhat.com/show_bug.cgi?id=1624878>"
+"For further information see: L<https://bugzilla.redhat.com/show_bug.cgi?"
+"id=1624878>"
 msgstr ""
 
 #. type: =head2
@@ -12640,7 +12718,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1603
 msgid ""
 "The following C<.reg> file should be merged into the Windows Registry: "
-"L<https://github.com/libguestfs/virt-v2v/blob/master/contrib/remove-guestor.reg>"
+"L<https://github.com/libguestfs/virt-v2v/blob/master/contrib/remove-"
+"guestor.reg>"
 msgstr ""
 
 #. type: verbatim
@@ -12665,12 +12744,14 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1613
-msgid "For further information see: L<https://issues.redhat.com/browse/MTV-2256>"
+msgid ""
+"For further information see: L<https://issues.redhat.com/browse/MTV-2256>"
 msgstr ""
 
 #. type: =head2
 #: docs/virt-v2v.pod:1616
-msgid "Windows: \"Activation of partially decrypted BITLK device is not supported\""
+msgid ""
+"Windows: \"Activation of partially decrypted BITLK device is not supported\""
 msgstr ""
 
 #. type: textblock
@@ -12704,7 +12785,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1634
-msgid "After conversion, you may be presented with a Windows boot screen showing:"
+msgid ""
+"After conversion, you may be presented with a Windows boot screen showing:"
 msgstr ""
 
 #. type: verbatim
@@ -12748,7 +12830,8 @@ msgstr ""
 
 #. type: =head2
 #: docs/virt-v2v.pod:1655
-msgid "Linux: Guests with LUKS encryption and TPM fail to boot after conversion"
+msgid ""
+"Linux: Guests with LUKS encryption and TPM fail to boot after conversion"
 msgstr ""
 
 #. type: textblock
@@ -12801,9 +12884,9 @@ msgstr ""
 #. type: textblock
 #: docs/virt-v2v.pod:1682
 msgid ""
-"If the guest uses B<systemd-cryptenroll> (e.g. Ubuntu 24.04+), "
-"C<systemd-cryptenroll> does not expose the sealed passphrase, so you must "
-"supply the original installation passphrase when adding a new keyslot:"
+"If the guest uses B<systemd-cryptenroll> (e.g. Ubuntu 24.04+), C<systemd-"
+"cryptenroll> does not expose the sealed passphrase, so you must supply the "
+"original installation passphrase when adding a new keyslot:"
 msgstr ""
 
 #. type: verbatim
@@ -12848,13 +12931,14 @@ msgstr ""
 #: docs/virt-v2v.pod:1700
 msgid ""
 "If you want to re-seal LUKS against the new KVM vTPM, you can then run "
-"C<clevis luks bind -d /dev/sda3 tpm2 '{}'> or C<systemd-cryptenroll "
-"--tpm2-device=auto /dev/sda3> inside the converted guest."
+"C<clevis luks bind -d /dev/sda3 tpm2 '{}'> or C<systemd-cryptenroll --tpm2-"
+"device=auto /dev/sda3> inside the converted guest."
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:1705
-msgid "For further information see: L<https://issues.redhat.com/browse/RHEL-85154>"
+msgid ""
+"For further information see: L<https://issues.redhat.com/browse/RHEL-85154>"
 msgstr ""
 
 #. type: =head2
@@ -13224,10 +13308,8 @@ msgstr ""
 #: docs/virt-v2v.pod:1898
 #, no-wrap
 msgid ""
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file "
-"or directory\n"
-" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': "
-"Connection refused\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file or directory\n"
+" Failed to connect socket to '/var/run/libvirt/virtqemud-sock-ro': Connection refused\n"
 "\n"
 msgstr ""
 
@@ -13309,9 +13391,9 @@ msgstr ""
 #: docs/virt-v2v.pod:1938
 msgid ""
 "To reliably ensure large temporary files are cleaned up (for example in case "
-"virt-v2v crashes) you should create a randomly named directory under "
-"F</var/tmp>, set C<VIRT_V2V_TMPDIR> to point to this directory, then when "
-"virt-v2v exits remove the directory."
+"virt-v2v crashes) you should create a randomly named directory under F</var/"
+"tmp>, set C<VIRT_V2V_TMPDIR> to point to this directory, then when virt-v2v "
+"exits remove the directory."
 msgstr ""
 
 #. type: textblock
@@ -13437,7 +13519,8 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:2007
-msgid "For other environment variables, see L<guestfs(3)/ENVIRONMENT VARIABLES>."
+msgid ""
+"For other environment variables, see L<guestfs(3)/ENVIRONMENT VARIABLES>."
 msgstr ""
 
 #. type: =head1
@@ -13473,19 +13556,21 @@ msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:2026
-msgid "L<https://rwmj.wordpress.com/2015/09/18/importing-kvm-guests-to-ovirt-or-rhev/#content>"
+msgid ""
+"L<https://rwmj.wordpress.com/2015/09/18/importing-kvm-guests-to-ovirt-or-"
+"rhev/#content>"
 msgstr ""
 
 #. type: textblock
 #: docs/virt-v2v.pod:2032
 msgid ""
-"L<virt-p2v(1)>, L<virt-v2v-inspector(1)>, L<virt-v2v-in-place(1)>, "
-"L<virt-v2v-open(1)>, L<virt-customize(1)>, L<virt-df(1)>, "
-"L<virt-filesystems(1)>, L<virt-inspector(1)>, L<virt-sparsify(1)>, "
-"L<virt-sysprep(1)>, L<virt-win-reg(1)>, L<guestfs(3)>, L<guestfish(1)>, "
-"L<qemu-img(1)>, L<engine-image-uploader(8)>, "
-"L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-ovirt.git>, "
-"L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/>."
+"L<virt-p2v(1)>, L<virt-v2v-inspector(1)>, L<virt-v2v-in-place(1)>, L<virt-"
+"v2v-open(1)>, L<virt-customize(1)>, L<virt-df(1)>, L<virt-filesystems(1)>, "
+"L<virt-inspector(1)>, L<virt-sparsify(1)>, L<virt-sysprep(1)>, L<virt-win-"
+"reg(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<engine-image-"
+"uploader(8)>, L<import-to-ovirt.pl|http://git.annexia.org/?p=import-to-"
+"ovirt.git>, L<nbdkit(1)>, L<nbdkit-vddk-plugin(1)>, L<http://libguestfs.org/"
+">."
 msgstr ""
 
 #. type: textblock
@@ -13555,8 +13640,8 @@ msgstr ""
 #. type: textblock
 #: in-place/virt-v2v-in-place.pod:23
 msgid ""
-"This manual page only documents the differences between this tool and "
-"virt-v2v.  You should read L<virt-v2v(1)> first."
+"This manual page only documents the differences between this tool and virt-"
+"v2v.  You should read L<virt-v2v(1)> first."
 msgstr ""
 
 #. type: =head2
@@ -13568,8 +13653,7 @@ msgstr ""
 #: in-place/virt-v2v-in-place.pod:28
 msgid ""
 "You normally run virt-v2v with one or more I<-i*> options controlling the "
-"input mode.  Virt-v2v-in-place can only convert guests stored in local "
-"files."
+"input mode.  Virt-v2v-in-place can only convert guests stored in local files."
 msgstr ""
 
 #. type: textblock
@@ -13607,9 +13691,9 @@ msgstr ""
 #: in-place/virt-v2v-in-place.pod:42
 msgid ""
 "Optionally use the I<-O> option to write post-conversion metadata about the "
-"guest to an XML file.  This is in the same format as "
-"L<virt-v2v-inspector(1)>.  This can be used, for example, to find out what "
-"operating system and firmware was found inside the guest during conversion."
+"guest to an XML file.  This is in the same format as L<virt-v2v-"
+"inspector(1)>.  This can be used, for example, to find out what operating "
+"system and firmware was found inside the guest during conversion."
 msgstr ""
 
 #. type: =head2
@@ -13621,8 +13705,7 @@ msgstr ""
 #: in-place/virt-v2v-in-place.pod:50
 msgid ""
 "If virt-v2v-in-place fails it will return a non-zero (error) exit code.  In "
-"this case, the disk image will be in an B<unknown, possibly corrupted "
-"state>."
+"this case, the disk image will be in an B<unknown, possibly corrupted state>."
 msgstr ""
 
 #. type: textblock
@@ -13802,20 +13885,21 @@ msgstr ""
 #: in-place/virt-v2v-in-place.pod:274 inspector/virt-v2v-inspector.pod:233
 #: open/virt-v2v-open.pod:138
 msgid ""
-"Environment variables used are the same as for virt-v2v.  See "
-"L<virt-v2v(1)/ENVIRONMENT VARIABLES>."
+"Environment variables used are the same as for virt-v2v.  See L<virt-v2v(1)/"
+"ENVIRONMENT VARIABLES>."
 msgstr ""
 
 #. type: textblock
 #: in-place/virt-v2v-in-place.pod:279
 msgid ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, "
-"L<qemu-img(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-"
+"img(1)>, L<nbdkit(1)>, L<http://libguestfs.org/>."
 msgstr ""
 
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:3
-msgid "virt-v2v-inspector - Estimate disk space needed before virt-v2v conversion"
+msgid ""
+"virt-v2v-inspector - Estimate disk space needed before virt-v2v conversion"
 msgstr ""
 
 #. type: verbatim
@@ -13842,9 +13926,9 @@ msgstr ""
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:20
 msgid ""
-"This manual page only documents the estimation feature, not all of the "
-"I<-i*> options which are the same as virt-v2v.  You should read "
-"L<virt-v2v(1)> first."
+"This manual page only documents the estimation feature, not all of the I<-"
+"i*> options which are the same as virt-v2v.  You should read L<virt-v2v(1)> "
+"first."
 msgstr ""
 
 #. type: =head2
@@ -14075,8 +14159,8 @@ msgstr ""
 #. type: textblock
 #: inspector/virt-v2v-inspector.pod:174
 msgid ""
-"All of the I<-i*> options supported by virt-v2v and also supported by "
-"virt-v2v-inspector."
+"All of the I<-i*> options supported by virt-v2v and also supported by virt-"
+"v2v-inspector."
 msgstr ""
 
 #. type: textblock
@@ -14118,20 +14202,20 @@ msgstr ""
 #. type: textblock
 #: open/virt-v2v-open.pod:15
 msgid ""
-"Virt-v2v-open is a companion tool for L<virt-v2v(1)> and "
-"L<virt-v2v-inspector(1)> which can be used before conversion to open the "
-"input side of virt-v2v and run a program."
+"Virt-v2v-open is a companion tool for L<virt-v2v(1)> and L<virt-v2v-"
+"inspector(1)> which can be used before conversion to open the input side of "
+"virt-v2v and run a program."
 msgstr ""
 
 #. type: textblock
 #: open/virt-v2v-open.pod:19
 msgid ""
 "Some uses for this include running L<virt-inspector(1)> directly on the "
-"source guest to find source operating systems (to use with the virt-v2v "
-"I<--root> option).  Or running guestfish to take a look inside the source "
-"guest before conversion.  You can follow that by running "
-"L<virt-v2v-inspector(1)> to estimate how much space would be needed to "
-"convert that guest, and if conversion of the guest is possible."
+"source guest to find source operating systems (to use with the virt-v2v I<--"
+"root> option).  Or running guestfish to take a look inside the source guest "
+"before conversion.  You can follow that by running L<virt-v2v-inspector(1)> "
+"to estimate how much space would be needed to convert that guest, and if "
+"conversion of the guest is possible."
 msgstr ""
 
 #. type: textblock
@@ -14204,16 +14288,15 @@ msgstr ""
 #, no-wrap
 msgid ""
 " virt-v2v-open [-i ...] guest \\\n"
-"               --run 'guestfish --ro --format=raw @@ run : "
-"list-filesystems'\n"
+"               --run 'guestfish --ro --format=raw @@ run : list-filesystems'\n"
 "\n"
 msgstr ""
 
 #. type: textblock
 #: open/virt-v2v-open.pod:105
 msgid ""
-"All of the I<-i*> options supported by virt-v2v are also supported by "
-"virt-v2v-open."
+"All of the I<-i*> options supported by virt-v2v are also supported by virt-"
+"v2v-open."
 msgstr ""
 
 #. type: =item
@@ -14232,7 +14315,7 @@ msgstr ""
 #. type: textblock
 #: open/virt-v2v-open.pod:143
 msgid ""
-"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, "
-"L<virt-v2v-inspector(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, "
-"L<nbdkit(1)>, L<http://libguestfs.org/>."
+"L<virt-v2v(1)>, L<virt-p2v(1)>, L<virt-inspector(1)>, L<virt-v2v-"
+"inspector(1)>, L<guestfs(3)>, L<guestfish(1)>, L<qemu-img(1)>, L<nbdkit(1)>, "
+"L<http://libguestfs.org/>."
 msgstr ""
