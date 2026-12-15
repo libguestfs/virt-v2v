@@ -574,7 +574,8 @@ let convert (g : G.guestfs) source inspect i_firmware _ keep_serial_console _ =
              *)
             fbs "wait online"
               (sprintf {|#!/bin/sh
-if conn=$(nmcli networking connectivity); then
+if command -v nmcli >/dev/null 2>&1 &&
+   conn=$(nmcli networking connectivity 2>/dev/null); then
   tries=0
   while
     test $tries -lt %d &&
