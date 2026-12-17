@@ -540,7 +540,8 @@ read the man page virt-v2v(1).
         flush Stdlib.stderr
       );
 
-      let pid = nbdcopy ?request_size output_alloc input_uri output_uri in
+      let pid =
+        nbdcopy ?request_size output_alloc i nr_disks input_uri output_uri in
       List.push_front pid nbdcopy_pids;
 
       copy_loop ();
@@ -605,12 +606,21 @@ and check_host_free_space () =
       large_tmpdir (human_size free_space)
 
 (* Start nbdcopy as a background process, returning the PID. *)
-and nbdcopy ?request_size output_alloc input_uri output_uri =
+and nbdcopy ?request_size output_alloc
+    disk_index nr_disks input_uri output_uri =
   (* XXX It's possible that some output modes know whether
    * --target-is-zero which would be a useful optimization.
    *)
   let cmd = ref [] in
   List.push_back_list cmd [ Config.nbdcopy; input_uri; output_uri ];
+
+  let nbdcopy_supports_name = tool_supports_flag Config.nbdcopy "--name" in
+
+  (* Name the nbdcopy process as disk1of3, disk2of3, etc, if
+   * nbdcopy supports it.
+   *)
+  if nbdcopy_supports_name then
+    List.push_back cmd (sprintf "--name=disk%dof%d" (disk_index+1) nr_disks);
 
   (match request_size with
     | None -> ()
@@ -632,7 +642,12 @@ and nbdcopy ?request_size output_alloc input_uri output_uri =
   List.push_back cmd "--flush";
   (*List.push_back cmd "--verbose";*)
 
-  if not (quiet ()) then List.push_back cmd "--progress";
+  if not (quiet ()) then (
+    (* nbdcopy added both --name and --progress=simple at the same time. *)
+    let use_simple_format = nbdcopy_supports_name && verbose () in
+    List.push_back cmd
+      (if use_simple_format then "--progress=simple" else "--progress")
+  );
   if output_alloc = Types.Preallocated then List.push_back cmd "--allocated";
 
   let args = !cmd in

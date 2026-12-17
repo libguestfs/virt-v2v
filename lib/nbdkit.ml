@@ -66,17 +66,7 @@ let version =
     ) in
   fun () -> Lazy.force v
 
-let probe_server_parameter name =
-  let list_options =
-    if String.length name = 2 &&
-         name.[0] = '-' &&
-         name.[1] <> '-' then
-      "--short-options"
-    else
-      "--long-options" in
-  let regex = sprintf "^%s$" name in
-  let cmd = sprintf "nbdkit %s | grep -sq %s" list_options (quote regex) in
-  Sys.command cmd = 0
+let probe_server_parameter flag = tool_supports_flag Config.nbdkit flag
 
 let probe_plugin name =
   let cmd = sprintf "%s %s --version >/dev/null 2>&1" Config.nbdkit (quote name) in
