@@ -375,6 +375,7 @@ read the man page virt-v2v(1).
       if Config.enable_block_driver then
         pr "block-driver-option\n";
       pr "collect-option\n";
+      pr "simple-progress-output\n";
       Select_input.input_modes |>
         List.map Select_input.string_of_input_mode |>
         List.iter (pr "input:%s\n");
@@ -642,7 +643,12 @@ and nbdcopy ?request_size output_alloc
   List.push_back cmd "--flush";
   (*List.push_back cmd "--verbose";*)
 
-  if not (quiet ()) then List.push_back cmd "--progress";
+  if not (quiet ()) then (
+    (* nbdcopy added both --name and --progress=simple at the same time. *)
+    let use_simple_format = nbdcopy_supports_name && verbose () in
+    List.push_back cmd
+      (if use_simple_format then "--progress=simple" else "--progress")
+  );
   if output_alloc = Types.Preallocated then List.push_back cmd "--allocated";
 
   let args = !cmd in
