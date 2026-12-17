@@ -642,7 +642,12 @@ and nbdcopy ?request_size output_alloc
   List.push_back cmd "--flush";
   (*List.push_back cmd "--verbose";*)
 
-  if not (quiet ()) then List.push_back cmd "--progress";
+  if not (quiet ()) then (
+    (* nbdcopy added both --name and --progress=simple at the same time. *)
+    let use_simple_format = nbdcopy_supports_name && verbose () in
+    List.push_back cmd
+      (if use_simple_format then "--progress=simple" else "--progress")
+  );
   if output_alloc = Types.Preallocated then List.push_back cmd "--allocated";
 
   let args = !cmd in
