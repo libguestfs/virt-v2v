@@ -186,13 +186,28 @@ and libvirt_qemu_user =
     ) in
   fun () -> Lazy.force user
 
-let nbdcopy_supports_blkhash =
-  let check =
-    lazy (
-      let cmd = sprintf "%s --help | grep -sq -- --blkhash" Config.nbdcopy in
-      0 = Sys.command cmd
-    ) in
-  fun () -> Lazy.force check
+let tool_supports_flag =
+  let memo = Hashtbl.create 16 in
+  fun tool flag ->
+    let memo_key = tool, flag in
+    match Hashtbl.find_opt memo memo_key with
+    | Some b -> b
+    | None ->
+       let list_options =
+         if String.length flag = 2 &&
+            flag.[0] = '-' && flag.[1] <> '-' then
+           "--short-options"
+         else
+           "--long-options" in
+       let regex = sprintf "^%s$" flag in
+       let cmd = sprintf "%s %s | grep -sq %s"
+                   tool list_options (quote regex) in
+       let b = Sys.command cmd = 0 in
+       Hashtbl.replace memo memo_key b;
+       b
+
+let nbdcopy_supports_blkhash () =
+  tool_supports_flag Config.nbdcopy "--blkhash"
 
 (* Create the directory containing inX and outX sockets. *)
 let create_v2v_directory () =
