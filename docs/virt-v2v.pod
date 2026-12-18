@@ -1435,6 +1435,25 @@ A recommended procedure is, before using virt-v2v, to check that the
 boot kernel is the best kernel available in the guest (for example
 by making sure the guest is up-to-date).
 
+=head2 Linux: "no kernels were found in the bootloader configuration"
+
+Conversion of a Linux guest which has both GRUB 1 and GRUB 2
+configuration files may fail with:
+
+ virt-v2v: error: no kernels were found in the bootloader configuration.
+
+ This probably indicates that virt-v2v was unable to parse the bootloader configuration of this guest.
+
+This error can have several causes, but a common one is a stale GRUB 1
+configuration (F</boot/grub/grub.conf> or F</boot/grub/menu.lst>) left
+in the guest alongside GRUB 2.  You can fix it by uninstalling GRUB 1.
+This should be done inside the guest before conversion.  For more
+information, see:
+
+L<https://access.redhat.com/kb/7143727>
+
+L<https://redhat.atlassian.net/browse/RHEL-261245>
+
 =head2 Debian: "vsyscall attempted with vsyscall=none"
 
 When run on a recent Debian host virt-v2v may fail to convert guests
