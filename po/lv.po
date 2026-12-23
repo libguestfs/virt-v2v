@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
 "enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-04-29 12:01+0100\n"
-"PO-Revision-Date: 2026-12-15 09:48+0000\n"
+"PO-Revision-Date: 2026-12-22 03:43+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/virt-v2v-master/lv/>\n"
@@ -1575,7 +1575,7 @@ msgstr "nevar parsēt --mac parametru \"%s\""
 
 #: v2v/v2v.ml:134 inspector/inspector.ml:125 in-place/in_place.ml:131
 msgid "cannot parse --mac ip %s: doesn’t look like “%s” is an IP address"
-msgstr "nevar parsēt --mac ip %s: neizskatās, ka “%s” ir IP adrese"
+msgstr "nevar parsēt --mac ip %s: neizskatās, ka „%s” ir IP adrese"
 
 #: v2v/v2v.ml:148 inspector/inspector.ml:139 in-place/in_place.ml:145
 msgid "cannot parse --mac ip prefix length field as an integer: %s"
