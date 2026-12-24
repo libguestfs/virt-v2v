@@ -69,6 +69,17 @@ val chown_for_libvirt_rhbz_1045069 : string -> unit
     qemu can access them.  Note that root normally ignores
     permissions so can still access the resource. *)
 
+val tool_supports_flag : string -> string -> bool
+(** Return true if our tool supports a flag option.
+
+    The flag could be a short ["-f"] or long ["--foo"] option, and is
+    tested against the output of [tool --short-options] or
+    [tool --long-options].  So this will only work for tools like
+    [nbdkit] and [nbdcopy] which support testing options this way.
+
+    The result is memoized for the lifetime of the process so
+    you can call this as often as you want. *)
+
 val nbdcopy_supports_blkhash : unit -> bool
 (** Return true if [nbdcopy] supports the [--blkhash] flag. *)
 
